@@ -229,6 +229,256 @@
       "source_paths": [
         "SEASON_01_CONCEPT.md"
       ]
+    },
+    {
+      "id": "char.e01.presidential_aide",
+      "type": "Character",
+      "name": "Помощник президента",
+      "status": "WORKING_DRAFT",
+      "source_paths": [
+        "development/WORKING_DRAFTS/E01_SECONDARY_CAST_BIBLE.md",
+        "episodes/01_SEVEN_MINUTES/SCENE_MAP.md"
+      ]
+    },
+    {
+      "id": "char.e01.government_driver",
+      "type": "Character",
+      "name": "Водитель правительственной машины",
+      "status": "WORKING_DRAFT",
+      "source_paths": [
+        "development/WORKING_DRAFTS/E01_SECONDARY_CAST_BIBLE.md",
+        "episodes/01_SEVEN_MINUTES/SCENE_MAP.md"
+      ]
+    },
+    {
+      "id": "char.e01.young_tv_producer",
+      "type": "Character",
+      "name": "Молодой продюсер государственного телевидения",
+      "status": "WORKING_DRAFT",
+      "source_paths": [
+        "development/WORKING_DRAFTS/E01_SECONDARY_CAST_BIBLE.md",
+        "episodes/01_SEVEN_MINUTES/SCENE_MAP.md"
+      ]
+    },
+    {
+      "id": "char.e01.arman_colleague",
+      "type": "Character",
+      "name": "Коллега Армана в редакции",
+      "status": "WORKING_DRAFT",
+      "source_paths": [
+        "development/WORKING_DRAFTS/E01_SECONDARY_CAST_BIBLE.md",
+        "episodes/01_SEVEN_MINUTES/SCENE_MAP.md"
+      ]
+    },
+    {
+      "id": "char.e01.bekenov_ally",
+      "type": "Character",
+      "name": "Союзник Бекенова",
+      "status": "WORKING_DRAFT",
+      "source_paths": [
+        "development/WORKING_DRAFTS/E01_SECONDARY_CAST_BIBLE.md",
+        "episodes/01_SEVEN_MINUTES/SCENE_MAP.md"
+      ]
+    },
+    {
+      "id": "char.e01.old_apparatchik",
+      "type": "Character",
+      "name": "Старый аппаратчик",
+      "status": "WORKING_DRAFT",
+      "source_paths": [
+        "development/WORKING_DRAFTS/E01_SECONDARY_CAST_BIBLE.md",
+        "episodes/01_SEVEN_MINUTES/SCENE_MAP.md"
+      ]
+    },
+    {
+      "id": "char.e01.debate_assistant",
+      "type": "Character",
+      "name": "Ассистент теледебатов",
+      "status": "WORKING_DRAFT",
+      "source_paths": [
+        "development/WORKING_DRAFTS/E01_SECONDARY_CAST_BIBLE.md",
+        "episodes/01_SEVEN_MINUTES/SCENE_MAP.md"
+      ]
+    },
+    {
+      "id": "char.e01.cec_sysadmin",
+      "type": "Character",
+      "name": "Системный администратор ЦИК",
+      "status": "WORKING_DRAFT",
+      "source_paths": [
+        "development/WORKING_DRAFTS/E01_SECONDARY_CAST_BIBLE.md",
+        "episodes/01_SEVEN_MINUTES/SCENE_MAP.md"
+      ]
+    },
+    {
+      "id": "char.e01.regional_journalist",
+      "type": "Character",
+      "name": "Региональный журналист",
+      "status": "WORKING_DRAFT",
+      "source_paths": [
+        "development/WORKING_DRAFTS/E01_SECONDARY_CAST_BIBLE.md",
+        "episodes/01_SEVEN_MINUTES/SCENE_MAP.md"
+      ]
+    },
+    {
+      "id": "char.e01.young_police_captain",
+      "type": "Character",
+      "name": "Молодой капитан полиции",
+      "status": "WORKING_DRAFT",
+      "source_paths": [
+        "development/WORKING_DRAFTS/E01_SECONDARY_CAST_BIBLE.md",
+        "episodes/01_SEVEN_MINUTES/SCENE_MAP.md"
+      ]
+    },
+    {
+      "id": "char.e01.lada_driver",
+      "type": "Character",
+      "name": "Водитель белой «Лады»",
+      "status": "WORKING_DRAFT",
+      "source_paths": [
+        "development/WORKING_DRAFTS/E01_SECONDARY_CAST_BIBLE.md",
+        "episodes/01_SEVEN_MINUTES/SCENE_MAP.md"
+      ]
+    },
+    {
+      "id": "char.e01.lada_daughter",
+      "type": "Character",
+      "name": "Дочь водителя",
+      "status": "WORKING_DRAFT",
+      "source_paths": [
+        "development/WORKING_DRAFTS/E01_SECONDARY_CAST_BIBLE.md",
+        "episodes/01_SEVEN_MINUTES/SCENE_MAP.md"
+      ]
+    },
+    {
+      "id": "char.e01.tv_senior_editor",
+      "type": "Character",
+      "name": "Старший редактор государственного ТВ",
+      "status": "WORKING_DRAFT",
+      "source_paths": [
+        "development/WORKING_DRAFTS/E01_SECONDARY_CAST_BIBLE.md",
+        "episodes/01_SEVEN_MINUTES/SCENE_MAP.md"
+      ]
+    },
+    {
+      "id": "char.e01.tv_cleaner",
+      "type": "Character",
+      "name": "Уборщица государственного ТВ",
+      "status": "WORKING_DRAFT",
+      "source_paths": [
+        "development/WORKING_DRAFTS/E01_SECONDARY_CAST_BIBLE.md",
+        "episodes/01_SEVEN_MINUTES/SCENE_MAP.md"
+      ]
+    },
+    {
+      "id": "char.e01.minister_aide",
+      "type": "Character",
+      "name": "Помощник министра",
+      "status": "WORKING_DRAFT",
+      "source_paths": [
+        "development/WORKING_DRAFTS/E01_SECONDARY_CAST_BIBLE.md",
+        "episodes/01_SEVEN_MINUTES/SCENE_MAP.md"
+      ]
+    },
+    {
+      "id": "char.e01.second_minister",
+      "type": "Character",
+      "name": "Второй министр",
+      "status": "WORKING_DRAFT",
+      "source_paths": [
+        "development/WORKING_DRAFTS/E01_SECONDARY_CAST_BIBLE.md",
+        "episodes/01_SEVEN_MINUTES/SCENE_MAP.md"
+      ]
+    },
+    {
+      "id": "char.e01.finance_minister",
+      "type": "Character",
+      "name": "Министр финансов",
+      "status": "WORKING_DRAFT",
+      "source_paths": [
+        "development/WORKING_DRAFTS/E01_SECONDARY_CAST_BIBLE.md",
+        "episodes/01_SEVEN_MINUTES/SCENE_MAP.md"
+      ]
+    },
+    {
+      "id": "char.e01.bekenov_interviewer",
+      "type": "Character",
+      "name": "Интервьюер Бекенова",
+      "status": "WORKING_DRAFT",
+      "source_paths": [
+        "development/WORKING_DRAFTS/E01_SECONDARY_CAST_BIBLE.md",
+        "episodes/01_SEVEN_MINUTES/SCENE_MAP.md"
+      ]
+    },
+    {
+      "id": "char.e01.debate_moderator",
+      "type": "Character",
+      "name": "Ведущий дебатов",
+      "status": "WORKING_DRAFT",
+      "source_paths": [
+        "development/WORKING_DRAFTS/E01_SECONDARY_CAST_BIBLE.md",
+        "episodes/01_SEVEN_MINUTES/SCENE_MAP.md"
+      ]
+    },
+    {
+      "id": "char.e01.system_candidate",
+      "type": "Character",
+      "name": "Системный кандидат",
+      "status": "WORKING_DRAFT",
+      "source_paths": [
+        "development/WORKING_DRAFTS/E01_SECONDARY_CAST_BIBLE.md",
+        "episodes/01_SEVEN_MINUTES/SCENE_MAP.md"
+      ]
+    },
+    {
+      "id": "char.e01.reform_candidate",
+      "type": "Character",
+      "name": "Реформатор-кандидат",
+      "status": "WORKING_DRAFT",
+      "source_paths": [
+        "development/WORKING_DRAFTS/E01_SECONDARY_CAST_BIBLE.md",
+        "episodes/01_SEVEN_MINUTES/SCENE_MAP.md"
+      ]
+    },
+    {
+      "id": "char.e01.police_commander",
+      "type": "Character",
+      "name": "Командир полиции",
+      "status": "WORKING_DRAFT",
+      "source_paths": [
+        "development/WORKING_DRAFTS/E01_SECONDARY_CAST_BIBLE.md",
+        "episodes/01_SEVEN_MINUTES/SCENE_MAP.md"
+      ]
+    },
+    {
+      "id": "char.e01.moscow_analyst",
+      "type": "Character",
+      "name": "Московский аналитик",
+      "status": "WORKING_DRAFT",
+      "source_paths": [
+        "development/WORKING_DRAFTS/E01_SECONDARY_CAST_BIBLE.md",
+        "episodes/01_SEVEN_MINUTES/SCENE_MAP.md"
+      ]
+    },
+    {
+      "id": "char.e01.washington_analyst",
+      "type": "Character",
+      "name": "Вашингтонский аналитик",
+      "status": "WORKING_DRAFT",
+      "source_paths": [
+        "development/WORKING_DRAFTS/E01_SECONDARY_CAST_BIBLE.md",
+        "episodes/01_SEVEN_MINUTES/SCENE_MAP.md"
+      ]
+    },
+    {
+      "id": "char.e01.bank_employee",
+      "type": "Character",
+      "name": "Банковский сотрудник",
+      "status": "WORKING_DRAFT",
+      "source_paths": [
+        "development/WORKING_DRAFTS/E01_SECONDARY_CAST_BIBLE.md",
+        "episodes/01_SEVEN_MINUTES/SCENE_MAP.md"
+      ]
     }
   ]
 }
