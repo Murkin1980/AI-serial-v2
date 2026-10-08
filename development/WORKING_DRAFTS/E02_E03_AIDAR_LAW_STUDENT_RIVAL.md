@@ -1,7 +1,7 @@
 # WORKING DRAFT — E02 ↔ E03: Айдар и Шынара-оппонент
 
-**Статус:** BRAINSTORM / WORKING DRAFT  
-**Канон:** НЕТ  
+**Статус:** PROMOTED TO SCREENPLAY DRAFT V1  
+**Канон:** частично промотировано в `episodes/03_LAWYERS/SCREENPLAY_DRAFT_V1.md`; финальный канон — только после OWNER REVIEW  
 **Дата:** 2026-10-08  
 **Затрагивает:** E01 «Семь минут», E02 «Технократы», E03 «Юристы»  
 **Правило:** не переносить в основной сценарий без явного OWNER APPROVAL / PROMOTE TO CANON.
@@ -312,3 +312,11 @@
 - «фиксируй в канон»;
 - «переноси в сценарий»;
 - «финальная версия».
+
+
+## Promotion record
+
+Promoted on 2026-10-08 into:
+`episodes/03_LAWYERS/SCREENPLAY_DRAFT_V1.md`
+
+Исходный draft сохраняется как история разработки. Не использовать его вместо текущего screenplay source.
