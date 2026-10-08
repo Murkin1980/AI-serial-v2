@@ -1,0 +1,40 @@
+flowchart TD
+  ROOT["ROOT / Общая история<br/>CANON"]
+  E01["E01 Семь минут<br/>CANON"]
+  B01["B-01 Технократы<br/>CANON_CONCEPT"]
+  B02["B-02 Юристы<br/>CANON_CONCEPT"]
+  E02["E02 Технократы<br/>CANON_CONCEPT"]
+  E03["E03 Юристы<br/>SCRIPT_DRAFT"]
+
+  AR["Арман<br/>CANON"]
+  BEK["Марат Бекенов<br/>CANON"]
+  AID["Айдар<br/>CANON_CONCEPT"]
+  SHY["Шынара<br/>SCRIPT_DRAFT"]
+
+  LAW["Защита инвестора / СП<br/>SCRIPT_DRAFT"]
+  CASE["Первый спор СП<br/>SCRIPT_DRAFT"]
+  LOB["Лоббистская экосистема<br/>SCRIPT_DRAFT"]
+  DISC["Disclosure regime<br/>SCRIPT_DRAFT"]
+
+  ROOT --> E01
+  ROOT --> B01
+  ROOT --> B02
+  B01 --> E02
+  B02 --> E03
+
+  AR --> E01
+  AR --> E02
+  AR --> E03
+  BEK --> E01
+  AID --> E02
+  SHY --> E03
+
+  AID -. "FIRST_APPEARS_IN / DRAFT" .-> E01
+  SHY -. "FIRST_APPEARS_IN / DRAFT" .-> E01
+  AID -. "KNOWS / SCRIPT_DRAFT" .- SHY
+
+  LAW --> CASE
+  CASE --> LOB
+  LOB --> DISC
+  SHY --> LAW
+  AR --> CASE
