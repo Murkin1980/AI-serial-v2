@@ -260,6 +260,281 @@
         "development/WORKING_DRAFTS/E03_INVESTOR_JV_PRIVILEGE.md",
         "episodes/03_LAWYERS/SCREENPLAY_DRAFT_V1.md"
       ]
+    },
+    {
+      "id": "rel.char_e01_presidential_aide.appears.e01",
+      "from": "char.e01.presidential_aide",
+      "type": "APPEARS_IN",
+      "to": "ep.s01e01.seven_minutes",
+      "status": "WORKING_DRAFT",
+      "source_paths": [
+        "development/WORKING_DRAFTS/E01_SECONDARY_CAST_BIBLE.md",
+        "episodes/01_SEVEN_MINUTES/SCENE_MAP.md"
+      ]
+    },
+    {
+      "id": "rel.char_e01_government_driver.appears.e01",
+      "from": "char.e01.government_driver",
+      "type": "APPEARS_IN",
+      "to": "ep.s01e01.seven_minutes",
+      "status": "WORKING_DRAFT",
+      "source_paths": [
+        "development/WORKING_DRAFTS/E01_SECONDARY_CAST_BIBLE.md",
+        "episodes/01_SEVEN_MINUTES/SCENE_MAP.md"
+      ]
+    },
+    {
+      "id": "rel.char_e01_young_tv_producer.appears.e01",
+      "from": "char.e01.young_tv_producer",
+      "type": "APPEARS_IN",
+      "to": "ep.s01e01.seven_minutes",
+      "status": "WORKING_DRAFT",
+      "source_paths": [
+        "development/WORKING_DRAFTS/E01_SECONDARY_CAST_BIBLE.md",
+        "episodes/01_SEVEN_MINUTES/SCENE_MAP.md"
+      ]
+    },
+    {
+      "id": "rel.char_e01_arman_colleague.appears.e01",
+      "from": "char.e01.arman_colleague",
+      "type": "APPEARS_IN",
+      "to": "ep.s01e01.seven_minutes",
+      "status": "WORKING_DRAFT",
+      "source_paths": [
+        "development/WORKING_DRAFTS/E01_SECONDARY_CAST_BIBLE.md",
+        "episodes/01_SEVEN_MINUTES/SCENE_MAP.md"
+      ]
+    },
+    {
+      "id": "rel.char_e01_bekenov_ally.appears.e01",
+      "from": "char.e01.bekenov_ally",
+      "type": "APPEARS_IN",
+      "to": "ep.s01e01.seven_minutes",
+      "status": "WORKING_DRAFT",
+      "source_paths": [
+        "development/WORKING_DRAFTS/E01_SECONDARY_CAST_BIBLE.md",
+        "episodes/01_SEVEN_MINUTES/SCENE_MAP.md"
+      ]
+    },
+    {
+      "id": "rel.char_e01_old_apparatchik.appears.e01",
+      "from": "char.e01.old_apparatchik",
+      "type": "APPEARS_IN",
+      "to": "ep.s01e01.seven_minutes",
+      "status": "WORKING_DRAFT",
+      "source_paths": [
+        "development/WORKING_DRAFTS/E01_SECONDARY_CAST_BIBLE.md",
+        "episodes/01_SEVEN_MINUTES/SCENE_MAP.md"
+      ]
+    },
+    {
+      "id": "rel.char_e01_debate_assistant.appears.e01",
+      "from": "char.e01.debate_assistant",
+      "type": "APPEARS_IN",
+      "to": "ep.s01e01.seven_minutes",
+      "status": "WORKING_DRAFT",
+      "source_paths": [
+        "development/WORKING_DRAFTS/E01_SECONDARY_CAST_BIBLE.md",
+        "episodes/01_SEVEN_MINUTES/SCENE_MAP.md"
+      ]
+    },
+    {
+      "id": "rel.char_e01_cec_sysadmin.appears.e01",
+      "from": "char.e01.cec_sysadmin",
+      "type": "APPEARS_IN",
+      "to": "ep.s01e01.seven_minutes",
+      "status": "WORKING_DRAFT",
+      "source_paths": [
+        "development/WORKING_DRAFTS/E01_SECONDARY_CAST_BIBLE.md",
+        "episodes/01_SEVEN_MINUTES/SCENE_MAP.md"
+      ]
+    },
+    {
+      "id": "rel.char_e01_regional_journalist.appears.e01",
+      "from": "char.e01.regional_journalist",
+      "type": "APPEARS_IN",
+      "to": "ep.s01e01.seven_minutes",
+      "status": "WORKING_DRAFT",
+      "source_paths": [
+        "development/WORKING_DRAFTS/E01_SECONDARY_CAST_BIBLE.md",
+        "episodes/01_SEVEN_MINUTES/SCENE_MAP.md"
+      ]
+    },
+    {
+      "id": "rel.char_e01_young_police_captain.appears.e01",
+      "from": "char.e01.young_police_captain",
+      "type": "APPEARS_IN",
+      "to": "ep.s01e01.seven_minutes",
+      "status": "WORKING_DRAFT",
+      "source_paths": [
+        "development/WORKING_DRAFTS/E01_SECONDARY_CAST_BIBLE.md",
+        "episodes/01_SEVEN_MINUTES/SCENE_MAP.md"
+      ]
+    },
+    {
+      "id": "rel.char_e01_lada_driver.appears.e01",
+      "from": "char.e01.lada_driver",
+      "type": "APPEARS_IN",
+      "to": "ep.s01e01.seven_minutes",
+      "status": "WORKING_DRAFT",
+      "source_paths": [
+        "development/WORKING_DRAFTS/E01_SECONDARY_CAST_BIBLE.md",
+        "episodes/01_SEVEN_MINUTES/SCENE_MAP.md"
+      ]
+    },
+    {
+      "id": "rel.char_e01_lada_daughter.appears.e01",
+      "from": "char.e01.lada_daughter",
+      "type": "APPEARS_IN",
+      "to": "ep.s01e01.seven_minutes",
+      "status": "WORKING_DRAFT",
+      "source_paths": [
+        "development/WORKING_DRAFTS/E01_SECONDARY_CAST_BIBLE.md",
+        "episodes/01_SEVEN_MINUTES/SCENE_MAP.md"
+      ]
+    },
+    {
+      "id": "rel.char_e01_tv_senior_editor.appears.e01",
+      "from": "char.e01.tv_senior_editor",
+      "type": "APPEARS_IN",
+      "to": "ep.s01e01.seven_minutes",
+      "status": "WORKING_DRAFT",
+      "source_paths": [
+        "development/WORKING_DRAFTS/E01_SECONDARY_CAST_BIBLE.md",
+        "episodes/01_SEVEN_MINUTES/SCENE_MAP.md"
+      ]
+    },
+    {
+      "id": "rel.char_e01_tv_cleaner.appears.e01",
+      "from": "char.e01.tv_cleaner",
+      "type": "APPEARS_IN",
+      "to": "ep.s01e01.seven_minutes",
+      "status": "WORKING_DRAFT",
+      "source_paths": [
+        "development/WORKING_DRAFTS/E01_SECONDARY_CAST_BIBLE.md",
+        "episodes/01_SEVEN_MINUTES/SCENE_MAP.md"
+      ]
+    },
+    {
+      "id": "rel.char_e01_minister_aide.appears.e01",
+      "from": "char.e01.minister_aide",
+      "type": "APPEARS_IN",
+      "to": "ep.s01e01.seven_minutes",
+      "status": "WORKING_DRAFT",
+      "source_paths": [
+        "development/WORKING_DRAFTS/E01_SECONDARY_CAST_BIBLE.md",
+        "episodes/01_SEVEN_MINUTES/SCENE_MAP.md"
+      ]
+    },
+    {
+      "id": "rel.char_e01_second_minister.appears.e01",
+      "from": "char.e01.second_minister",
+      "type": "APPEARS_IN",
+      "to": "ep.s01e01.seven_minutes",
+      "status": "WORKING_DRAFT",
+      "source_paths": [
+        "development/WORKING_DRAFTS/E01_SECONDARY_CAST_BIBLE.md",
+        "episodes/01_SEVEN_MINUTES/SCENE_MAP.md"
+      ]
+    },
+    {
+      "id": "rel.char_e01_finance_minister.appears.e01",
+      "from": "char.e01.finance_minister",
+      "type": "APPEARS_IN",
+      "to": "ep.s01e01.seven_minutes",
+      "status": "WORKING_DRAFT",
+      "source_paths": [
+        "development/WORKING_DRAFTS/E01_SECONDARY_CAST_BIBLE.md",
+        "episodes/01_SEVEN_MINUTES/SCENE_MAP.md"
+      ]
+    },
+    {
+      "id": "rel.char_e01_bekenov_interviewer.appears.e01",
+      "from": "char.e01.bekenov_interviewer",
+      "type": "APPEARS_IN",
+      "to": "ep.s01e01.seven_minutes",
+      "status": "WORKING_DRAFT",
+      "source_paths": [
+        "development/WORKING_DRAFTS/E01_SECONDARY_CAST_BIBLE.md",
+        "episodes/01_SEVEN_MINUTES/SCENE_MAP.md"
+      ]
+    },
+    {
+      "id": "rel.char_e01_debate_moderator.appears.e01",
+      "from": "char.e01.debate_moderator",
+      "type": "APPEARS_IN",
+      "to": "ep.s01e01.seven_minutes",
+      "status": "WORKING_DRAFT",
+      "source_paths": [
+        "development/WORKING_DRAFTS/E01_SECONDARY_CAST_BIBLE.md",
+        "episodes/01_SEVEN_MINUTES/SCENE_MAP.md"
+      ]
+    },
+    {
+      "id": "rel.char_e01_system_candidate.appears.e01",
+      "from": "char.e01.system_candidate",
+      "type": "APPEARS_IN",
+      "to": "ep.s01e01.seven_minutes",
+      "status": "WORKING_DRAFT",
+      "source_paths": [
+        "development/WORKING_DRAFTS/E01_SECONDARY_CAST_BIBLE.md",
+        "episodes/01_SEVEN_MINUTES/SCENE_MAP.md"
+      ]
+    },
+    {
+      "id": "rel.char_e01_reform_candidate.appears.e01",
+      "from": "char.e01.reform_candidate",
+      "type": "APPEARS_IN",
+      "to": "ep.s01e01.seven_minutes",
+      "status": "WORKING_DRAFT",
+      "source_paths": [
+        "development/WORKING_DRAFTS/E01_SECONDARY_CAST_BIBLE.md",
+        "episodes/01_SEVEN_MINUTES/SCENE_MAP.md"
+      ]
+    },
+    {
+      "id": "rel.char_e01_police_commander.appears.e01",
+      "from": "char.e01.police_commander",
+      "type": "APPEARS_IN",
+      "to": "ep.s01e01.seven_minutes",
+      "status": "WORKING_DRAFT",
+      "source_paths": [
+        "development/WORKING_DRAFTS/E01_SECONDARY_CAST_BIBLE.md",
+        "episodes/01_SEVEN_MINUTES/SCENE_MAP.md"
+      ]
+    },
+    {
+      "id": "rel.char_e01_moscow_analyst.appears.e01",
+      "from": "char.e01.moscow_analyst",
+      "type": "APPEARS_IN",
+      "to": "ep.s01e01.seven_minutes",
+      "status": "WORKING_DRAFT",
+      "source_paths": [
+        "development/WORKING_DRAFTS/E01_SECONDARY_CAST_BIBLE.md",
+        "episodes/01_SEVEN_MINUTES/SCENE_MAP.md"
+      ]
+    },
+    {
+      "id": "rel.char_e01_washington_analyst.appears.e01",
+      "from": "char.e01.washington_analyst",
+      "type": "APPEARS_IN",
+      "to": "ep.s01e01.seven_minutes",
+      "status": "WORKING_DRAFT",
+      "source_paths": [
+        "development/WORKING_DRAFTS/E01_SECONDARY_CAST_BIBLE.md",
+        "episodes/01_SEVEN_MINUTES/SCENE_MAP.md"
+      ]
+    },
+    {
+      "id": "rel.char_e01_bank_employee.appears.e01",
+      "from": "char.e01.bank_employee",
+      "type": "APPEARS_IN",
+      "to": "ep.s01e01.seven_minutes",
+      "status": "WORKING_DRAFT",
+      "source_paths": [
+        "development/WORKING_DRAFTS/E01_SECONDARY_CAST_BIBLE.md",
+        "episodes/01_SEVEN_MINUTES/SCENE_MAP.md"
+      ]
     }
   ]
 }
