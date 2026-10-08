@@ -1,0 +1,265 @@
+{
+  "schema_version": "1.0",
+  "updated": "2026-10-08",
+  "relations": [
+    {
+      "id": "rel.season01.part.series",
+      "from": "season.s01",
+      "type": "DERIVES_FROM",
+      "to": "series.ai_serial",
+      "status": "CANON",
+      "source_paths": [
+        "SEASON_01_CONCEPT.md"
+      ]
+    },
+    {
+      "id": "rel.e01.branch.root",
+      "from": "ep.s01e01.seven_minutes",
+      "type": "PART_OF_BRANCH",
+      "to": "branch.root",
+      "status": "CANON",
+      "source_paths": [
+        "AI_SERIAL_BIBLE.md",
+        "BRANCH_TREE.md"
+      ]
+    },
+    {
+      "id": "rel.b01.diverges.root",
+      "from": "branch.b01.technocrats",
+      "type": "DIVERGES_FROM",
+      "to": "branch.root",
+      "status": "CANON_CONCEPT",
+      "year": 2006,
+      "source_paths": [
+        "BRANCH_TREE.md"
+      ]
+    },
+    {
+      "id": "rel.b02.diverges.root",
+      "from": "branch.b02.lawyers",
+      "type": "DIVERGES_FROM",
+      "to": "branch.root",
+      "status": "CANON_CONCEPT",
+      "year": 2007,
+      "source_paths": [
+        "BRANCH_TREE.md"
+      ]
+    },
+    {
+      "id": "rel.e02.branch.b01",
+      "from": "ep.s01e02.technocrats",
+      "type": "PART_OF_BRANCH",
+      "to": "branch.b01.technocrats",
+      "status": "CANON_CONCEPT",
+      "source_paths": [
+        "episodes/02_TECHNOCRATS.md"
+      ]
+    },
+    {
+      "id": "rel.e03.branch.b02",
+      "from": "ep.s01e03.lawyers",
+      "type": "PART_OF_BRANCH",
+      "to": "branch.b02.lawyers",
+      "status": "SCRIPT_DRAFT",
+      "source_paths": [
+        "episodes/03_LAWYERS/SCREENPLAY_DRAFT_V1.md"
+      ]
+    },
+    {
+      "id": "rel.arman.appears.e01",
+      "from": "char.arman_seitov",
+      "type": "APPEARS_IN",
+      "to": "ep.s01e01.seven_minutes",
+      "status": "CANON",
+      "source_paths": [
+        "AI_SERIAL_BIBLE.md"
+      ]
+    },
+    {
+      "id": "rel.arman.appears.e02",
+      "from": "char.arman_seitov",
+      "type": "APPEARS_IN",
+      "to": "ep.s01e02.technocrats",
+      "status": "CANON_CONCEPT",
+      "source_paths": [
+        "characters/SEASON_01_CHARACTER_ROSTER.md",
+        "episodes/02_TECHNOCRATS.md"
+      ]
+    },
+    {
+      "id": "rel.arman.appears.e03",
+      "from": "char.arman_seitov",
+      "type": "APPEARS_IN",
+      "to": "ep.s01e03.lawyers",
+      "status": "SCRIPT_DRAFT",
+      "source_paths": [
+        "episodes/03_LAWYERS/SCREENPLAY_DRAFT_V1.md"
+      ]
+    },
+    {
+      "id": "rel.arman.family.mother",
+      "from": "char.arman_seitov",
+      "type": "FAMILY_OF",
+      "to": "char.arman_mother",
+      "status": "CANON",
+      "source_paths": [
+        "AI_SERIAL_BIBLE.md"
+      ]
+    },
+    {
+      "id": "rel.bekenov.central.e01",
+      "from": "char.marat_bekenov",
+      "type": "CENTRAL_TO",
+      "to": "ep.s01e01.seven_minutes",
+      "status": "CANON",
+      "source_paths": [
+        "AI_SERIAL_BIBLE.md"
+      ]
+    },
+    {
+      "id": "rel.aidar.central.e02",
+      "from": "char.aidar",
+      "type": "CENTRAL_TO",
+      "to": "ep.s01e02.technocrats",
+      "status": "CANON_CONCEPT",
+      "source_paths": [
+        "episodes/02_TECHNOCRATS.md"
+      ]
+    },
+    {
+      "id": "rel.shynara.central.e03",
+      "from": "char.shynara",
+      "type": "CENTRAL_TO",
+      "to": "ep.s01e03.lawyers",
+      "status": "SCRIPT_DRAFT",
+      "source_paths": [
+        "episodes/03_LAWYERS/SCREENPLAY_DRAFT_V1.md"
+      ]
+    },
+    {
+      "id": "rel.aidar.first.e01",
+      "from": "char.aidar",
+      "type": "FIRST_APPEARS_IN",
+      "to": "ep.s01e01.seven_minutes",
+      "status": "WORKING_DRAFT",
+      "source_paths": [
+        "development/WORKING_DRAFTS/E01_E02_AIDAR_BEKENOV_LINK.md",
+        "development/WORKING_DRAFTS/SEASON_01_PILOT_ENSEMBLE_SEEDING.md"
+      ]
+    },
+    {
+      "id": "rel.shynara.first.e01",
+      "from": "char.shynara",
+      "type": "FIRST_APPEARS_IN",
+      "to": "ep.s01e01.seven_minutes",
+      "status": "WORKING_DRAFT",
+      "source_paths": [
+        "development/WORKING_DRAFTS/E02_E03_AIDAR_LAW_STUDENT_RIVAL.md",
+        "development/WORKING_DRAFTS/SEASON_01_PILOT_ENSEMBLE_SEEDING.md"
+      ]
+    },
+    {
+      "id": "rel.aidar.knows.shynara",
+      "from": "char.aidar",
+      "type": "KNOWS",
+      "to": "char.shynara",
+      "status": "SCRIPT_DRAFT",
+      "source_paths": [
+        "episodes/03_LAWYERS/SCREENPLAY_DRAFT_V1.md"
+      ]
+    },
+    {
+      "id": "rel.aidar.opposes.shynara",
+      "from": "char.aidar",
+      "type": "OPPONENT_OF",
+      "to": "char.shynara",
+      "status": "SCRIPT_DRAFT",
+      "notes": "Интеллектуальный/институциональный конфликт, не личная вражда.",
+      "source_paths": [
+        "episodes/03_LAWYERS/SCREENPLAY_DRAFT_V1.md"
+      ]
+    },
+    {
+      "id": "rel.law.causes.firstcase",
+      "from": "law.e03.investor_jv_protection",
+      "type": "ENABLES",
+      "to": "event.e03.first_jv_case",
+      "status": "SCRIPT_DRAFT",
+      "source_paths": [
+        "episodes/03_LAWYERS/SCREENPLAY_DRAFT_V1.md"
+      ]
+    },
+    {
+      "id": "rel.firstcase.causes.lobbying",
+      "from": "event.e03.first_jv_case",
+      "type": "CAUSES",
+      "to": "event.e03.lobbying_ecosystem",
+      "status": "SCRIPT_DRAFT",
+      "source_paths": [
+        "episodes/03_LAWYERS/SCREENPLAY_DRAFT_V1.md"
+      ]
+    },
+    {
+      "id": "rel.lobbying.causes.disclosure",
+      "from": "event.e03.lobbying_ecosystem",
+      "type": "CAUSES",
+      "to": "event.e03.disclosure_regime",
+      "status": "SCRIPT_DRAFT",
+      "source_paths": [
+        "episodes/03_LAWYERS/SCREENPLAY_DRAFT_V1.md"
+      ]
+    },
+    {
+      "id": "rel.arman.investigates.firstcase",
+      "from": "char.arman_seitov",
+      "type": "INVESTIGATES",
+      "to": "event.e03.first_jv_case",
+      "status": "SCRIPT_DRAFT",
+      "source_paths": [
+        "episodes/03_LAWYERS/SCREENPLAY_DRAFT_V1.md"
+      ]
+    },
+    {
+      "id": "rel.shynara.interprets.law",
+      "from": "char.shynara",
+      "type": "INTERPRETS",
+      "to": "law.e03.investor_jv_protection",
+      "status": "SCRIPT_DRAFT",
+      "source_paths": [
+        "episodes/03_LAWYERS/SCREENPLAY_DRAFT_V1.md"
+      ]
+    },
+    {
+      "id": "rel.draft.aidar_bekenov.seeds.e01",
+      "from": "draft.e01e02.aidar_bekenov",
+      "type": "SEEDS",
+      "to": "ep.s01e01.seven_minutes",
+      "status": "WORKING_DRAFT",
+      "source_paths": [
+        "development/WORKING_DRAFTS/E01_E02_AIDAR_BEKENOV_LINK.md"
+      ]
+    },
+    {
+      "id": "rel.draft.aidar_shynara.promoted.e03",
+      "from": "draft.e02e03.aidar_shynara",
+      "type": "PROMOTED_TO",
+      "to": "ep.s01e03.lawyers",
+      "status": "SCRIPT_DRAFT",
+      "source_paths": [
+        "development/WORKING_DRAFTS/E02_E03_AIDAR_LAW_STUDENT_RIVAL.md",
+        "episodes/03_LAWYERS/SCREENPLAY_DRAFT_V1.md"
+      ]
+    },
+    {
+      "id": "rel.draft.jv.promoted.e03",
+      "from": "draft.e03.investor_jv",
+      "type": "PROMOTED_TO",
+      "to": "ep.s01e03.lawyers",
+      "status": "SCRIPT_DRAFT",
+      "source_paths": [
+        "development/WORKING_DRAFTS/E03_INVESTOR_JV_PRIVILEGE.md",
+        "episodes/03_LAWYERS/SCREENPLAY_DRAFT_V1.md"
+      ]
+    }
+  ]
+}
