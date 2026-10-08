@@ -297,8 +297,25 @@ SEASON
 
 ---
 
-# 8. Workflow серии
+# 8. WORKING DRAFT GATE
 
+До начала production действует обязательный staging workflow:
+
+```text
+BRAINSTORM
+→ WORKING DRAFT
+→ OWNER REVIEW
+→ CANON PROMOTION
+→ PRODUCTION
+```
+
+Полные правила: `development/SCRIPT_DEVELOPMENT_WORKFLOW.md`.
+
+Нельзя запускать Scene Map / Storyboard / Asset generation по свежей идее, пока она не промотирована в канон.
+
+# 9. Workflow серии
+
+0. Working Draft → Owner Review → Canon Promotion
 1. Season timeline
 2. Episode concept
 3. Character roster update
@@ -316,7 +333,7 @@ SEASON
 Нельзя переходить к storyboard, пока Scene Map не утверждён.
 Нельзя детализировать camera coverage, пока не утверждена драматургическая функция сцены.
 
-# 9. Era / Period Accuracy Gate
+# 10. Era / Period Accuracy Gate
 
 Перед описанием окружения, реквизита, техники, одежды и интерфейсов для любой сцены обязательно проверить временные рамки сценария.
 
@@ -368,7 +385,7 @@ SEASON
 Если есть сомнение по конкретному предмету — сначала проверить историческую доступность, потом включать его в сцену.
 
 
-# 10. AI Animation / Previs Pipeline
+# 11. AI Animation / Previs Pipeline
 
 Этот слой расширяет production workflow сериала и не заменяет существующие Scene / Shot / Storyboard / Assets этапы.
 
@@ -495,7 +512,7 @@ Approved Take
 
 ---
 
-# 11. Updated workflow серии
+# 12. Updated workflow серии
 
 С учётом AI animation / previs pipeline полный workflow:
 
