@@ -258,17 +258,27 @@
 
 ## 11. Правило канона
 
+> SCRIPT DEVELOPMENT WORKFLOW: `development/SCRIPT_DEVELOPMENT_WORKFLOW.md`
+>
+> Новая идея из чата или мозгового штурма не меняет канон автоматически.
+> До явного owner approval она хранится в `development/WORKING_DRAFTS/`.
+> В основной сценарий и production она переносится только через CANON PROMOTION.
+
+
+
 При конфликте материалов действует приоритет:
 
-1. утверждённый пользователем сценарий;
+1. owner-approved production screenplay / episode source;
 2. Series Bible;
 3. актуальный Season Concept;
 4. актуальный Branch Tree;
-5. утверждённый beat sheet / episode file;
-6. рабочие черновики;
-7. `BRAINSTORM_ARCHIVE.md` — архив идей; идеи из него не становятся каноном автоматически.
+5. утверждённый beat sheet / scene map;
+6. PROMOTED working drafts;
+7. active `development/WORKING_DRAFTS/` — только для разработки, не канон;
+8. `BRAINSTORM_ARCHIVE.md` — исторический архив идей.
 
 Новые детали постоянных персонажей не добавлять без явного утверждения.
+Свежую идею нельзя переносить в основной сценарий только потому, что она понравилась в обсуждении.
 
 
 ---
