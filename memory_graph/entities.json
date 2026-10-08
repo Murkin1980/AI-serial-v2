@@ -1,0 +1,234 @@
+{
+  "schema_version": "1.0",
+  "updated": "2026-10-08",
+  "entities": [
+    {
+      "id": "series.ai_serial",
+      "type": "Series",
+      "name": "AI Serial",
+      "status": "CANON",
+      "source_paths": [
+        "AI_SERIAL_BIBLE.md",
+        "SEASON_01_CONCEPT.md"
+      ]
+    },
+    {
+      "id": "season.s01",
+      "type": "Season",
+      "name": "Season 01",
+      "status": "CANON",
+      "source_paths": [
+        "SEASON_01_CONCEPT.md"
+      ]
+    },
+    {
+      "id": "branch.root",
+      "type": "Branch",
+      "name": "Общая история / ROOT",
+      "status": "CANON",
+      "source_paths": [
+        "BRANCH_TREE.md"
+      ]
+    },
+    {
+      "id": "branch.b01.technocrats",
+      "type": "Branch",
+      "name": "Технократы",
+      "status": "CANON_CONCEPT",
+      "year": 2006,
+      "source_paths": [
+        "BRANCH_TREE.md",
+        "episodes/02_TECHNOCRATS.md"
+      ]
+    },
+    {
+      "id": "branch.b02.lawyers",
+      "type": "Branch",
+      "name": "Юристы",
+      "status": "CANON_CONCEPT",
+      "year": 2007,
+      "source_paths": [
+        "BRANCH_TREE.md",
+        "episodes/03_LAWYERS.md"
+      ]
+    },
+    {
+      "id": "ep.s01e01.seven_minutes",
+      "type": "Episode",
+      "name": "Семь минут",
+      "status": "CANON",
+      "source_paths": [
+        "AI_SERIAL_BIBLE.md",
+        "episodes/01_SEVEN_MINUTES/SCENE_MAP.md"
+      ]
+    },
+    {
+      "id": "ep.s01e02.technocrats",
+      "type": "Episode",
+      "name": "Технократы",
+      "status": "CANON_CONCEPT",
+      "source_paths": [
+        "episodes/02_TECHNOCRATS.md"
+      ]
+    },
+    {
+      "id": "ep.s01e03.lawyers",
+      "type": "Episode",
+      "name": "Юристы",
+      "status": "SCRIPT_DRAFT",
+      "source_paths": [
+        "episodes/03_LAWYERS.md",
+        "episodes/03_LAWYERS/SCREENPLAY_DRAFT_V1.md"
+      ]
+    },
+    {
+      "id": "char.arman_seitov",
+      "type": "Character",
+      "name": "Арман Сейтов",
+      "status": "CANON",
+      "source_paths": [
+        "AI_SERIAL_BIBLE.md",
+        "characters/ARMAN_SEITOV.md"
+      ]
+    },
+    {
+      "id": "char.arman_mother",
+      "type": "Character",
+      "name": "Мать Армана",
+      "status": "CANON",
+      "source_paths": [
+        "AI_SERIAL_BIBLE.md",
+        "characters/MOTHER_OF_ARMAN.md"
+      ]
+    },
+    {
+      "id": "char.marat_bekenov",
+      "type": "Character",
+      "name": "Марат Бекенов",
+      "status": "CANON",
+      "source_paths": [
+        "AI_SERIAL_BIBLE.md"
+      ]
+    },
+    {
+      "id": "char.aidar",
+      "type": "Character",
+      "name": "Айдар",
+      "status": "CANON_CONCEPT",
+      "source_paths": [
+        "SEASON_01_CONCEPT.md",
+        "episodes/02_TECHNOCRATS.md"
+      ]
+    },
+    {
+      "id": "char.shynara",
+      "type": "Character",
+      "name": "Шынара",
+      "status": "SCRIPT_DRAFT",
+      "source_paths": [
+        "episodes/03_LAWYERS/SCREENPLAY_DRAFT_V1.md",
+        "development/WORKING_DRAFTS/E02_E03_AIDAR_LAW_STUDENT_RIVAL.md"
+      ]
+    },
+    {
+      "id": "draft.e01e02.aidar_bekenov",
+      "type": "WorkingDraft",
+      "name": "Айдар ↔ штаб Бекенова",
+      "status": "WORKING_DRAFT",
+      "source_paths": [
+        "development/WORKING_DRAFTS/E01_E02_AIDAR_BEKENOV_LINK.md"
+      ]
+    },
+    {
+      "id": "draft.e02e03.aidar_shynara",
+      "type": "WorkingDraft",
+      "name": "Айдар ↔ Шынара",
+      "status": "SCRIPT_DRAFT",
+      "source_paths": [
+        "development/WORKING_DRAFTS/E02_E03_AIDAR_LAW_STUDENT_RIVAL.md"
+      ]
+    },
+    {
+      "id": "draft.e03.investor_jv",
+      "type": "WorkingDraft",
+      "name": "Инвестор → СП → юридический институт",
+      "status": "SCRIPT_DRAFT",
+      "source_paths": [
+        "development/WORKING_DRAFTS/E03_INVESTOR_JV_PRIVILEGE.md"
+      ]
+    },
+    {
+      "id": "draft.s01.pilot_seeding",
+      "type": "WorkingDraft",
+      "name": "Pilot ensemble seeding",
+      "status": "WORKING_DRAFT",
+      "source_paths": [
+        "development/WORKING_DRAFTS/SEASON_01_PILOT_ENSEMBLE_SEEDING.md"
+      ]
+    },
+    {
+      "id": "law.e03.investor_jv_protection",
+      "type": "LawPolicy",
+      "name": "Инвестиционная защита, распространяемая на СП",
+      "status": "SCRIPT_DRAFT",
+      "source_paths": [
+        "episodes/03_LAWYERS/SCREENPLAY_DRAFT_V1.md"
+      ]
+    },
+    {
+      "id": "event.e03.first_jv_case",
+      "type": "Event",
+      "name": "Первый выигранный спор СП против государства",
+      "status": "SCRIPT_DRAFT",
+      "source_paths": [
+        "episodes/03_LAWYERS/SCREENPLAY_DRAFT_V1.md"
+      ]
+    },
+    {
+      "id": "event.e03.lobbying_ecosystem",
+      "type": "Event",
+      "name": "Появление профессиональной лоббистской экосистемы",
+      "status": "SCRIPT_DRAFT",
+      "source_paths": [
+        "episodes/03_LAWYERS/SCREENPLAY_DRAFT_V1.md",
+        "development/WORKING_DRAFTS/E03_INVESTOR_JV_PRIVILEGE.md"
+      ]
+    },
+    {
+      "id": "event.e03.disclosure_regime",
+      "type": "Event",
+      "name": "Возникновение режима прозрачности лоббизма",
+      "status": "SCRIPT_DRAFT",
+      "source_paths": [
+        "episodes/03_LAWYERS/SCREENPLAY_DRAFT_V1.md"
+      ]
+    },
+    {
+      "id": "source.bible",
+      "type": "CanonSource",
+      "name": "AI_SERIAL_BIBLE.md",
+      "status": "CANON",
+      "source_paths": [
+        "AI_SERIAL_BIBLE.md"
+      ]
+    },
+    {
+      "id": "source.branch_tree",
+      "type": "CanonSource",
+      "name": "BRANCH_TREE.md",
+      "status": "CANON",
+      "source_paths": [
+        "BRANCH_TREE.md"
+      ]
+    },
+    {
+      "id": "source.season01",
+      "type": "CanonSource",
+      "name": "SEASON_01_CONCEPT.md",
+      "status": "CANON",
+      "source_paths": [
+        "SEASON_01_CONCEPT.md"
+      ]
+    }
+  ]
+}
