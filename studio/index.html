@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101217">
+<title>AI Serial Studio — рабочий черновик</title>
+<style>
+:root{font-family:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;color:#f1f2f4;background:#101217;font-size:17px;line-height:1.55}
+*{box-sizing:border-box}body{margin:0}button{font:inherit}a{color:inherit}
+.layout{display:grid;grid-template-columns:240px minmax(0,1fr);min-height:100vh}
+.sidebar{padding:25px 16px;background:#17191f;border-right:1px solid #30343e}
+.logo{font-size:1.2rem;font-weight:800;letter-spacing:.08em}.subtitle{font-size:.74rem;color:#a2a7b5;margin-bottom:30px}
+.nav{display:grid;gap:7px}.nav button{background:transparent;border:0;color:#c1c5d0;text-align:left;padding:11px 13px;border-radius:10px;cursor:pointer}
+.nav button[aria-current="page"],.nav button:hover{background:#313746;color:#fff}
+main{padding:30px clamp(16px,4vw,58px);max-width:1500px;width:100%;margin:auto}
+header{display:flex;align-items:flex-start;justify-content:space-between;gap:16px}
+h1{font-size:clamp(1.7rem,3vw,2.4rem);margin:5px 0 8px;line-height:1.2}h2{font-size:1.22rem;margin:0 0 16px}
+.muted{color:#a5a9b6}.eyebrow{color:#dab68c;font-size:.78rem;letter-spacing:.15em;text-transform:uppercase}
+.pill{display:inline-block;border:1px solid #55505a;border-radius:30px;padding:4px 10px;color:#e3c39d;font-size:.74rem;white-space:nowrap}
+.lead{max-width:820px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;margin:26px 0}
+.card{border:1px solid #333845;background:#1c2028;border-radius:14px;padding:20px;min-height:175px}
+.card h3{font-size:1.1rem;line-height:1.35;margin:9px 0}.card p{color:#b7bbc5;margin:6px 0 0;font-size:.92rem}
+.card .top{font-size:.78rem;letter-spacing:.09em;color:#d8b891}.card button{margin-top:16px;border:1px solid #5d6677;border-radius:8px;background:#272c37;color:white;padding:7px 12px;cursor:pointer}
+.card button:hover{background:#384052}
+.section{margin-top:35px}.row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.note{border-left:3px solid #c8a477;background:#24252a;padding:14px 18px;border-radius:0 8px 8px 0;color:#ddd}
+.scene{border-bottom:1px solid #393d49;padding:14px 0}.scene strong{display:block}
+.frame{height:125px;background:linear-gradient(135deg,#313948,#222730);border-radius:8px;border:1px dashed #656b77;display:grid;place-items:center;color:#b4bdc9}
+button:focus-visible{outline:3px solid #e2b673;outline-offset:2px}
+.footer{color:#8f96a6;font-size:.8rem;border-top:1px solid #333844;padding-top:16px;margin-top:35px}
+@media(max-width:900px){.layout{display:block}.sidebar{padding:15px;border-right:0;border-bottom:1px solid #30343e}.subtitle{margin-bottom:10px}.nav{display:flex;overflow-x:auto;gap:5px}.nav button{white-space:nowrap;font-size:.9rem}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}main{padding:24px 17px}}
+@media(max-width:550px){.grid{grid-template-columns:1fr}.card{min-height:0}header{display:block}.pill{margin-top:8px}}
+</style>
+</head><body>
+<div class="layout">
+<aside class="sidebar"><div class="logo">AI SERIAL</div><div class="subtitle">WRITERS & PRODUCTION STUDIO</div>
+<nav class="nav" aria-label="Разделы студии" id="nav"></nav></aside>
+<main><header><div><div class="eyebrow">Закрытая сценарная мастерская · макет</div><h1 id="title">Студия</h1><p class="muted lead" id="intro"></p></div><span class="pill">DRAFT UI · без синхронизации</span></header>
+<div id="content"></div>
+<p class="footer">Прототип интерфейса. Канон хранится в AI_SERIAL_BIBLE.md и SEASON_01_CONCEPT.md; никакое изменение в этом макете не меняет репозиторий.</p></main>
+</div>
+<script>
+const screens=[
+{id:"home",label:"Обзор",title:"Сезон 01 · рабочая студия",intro:"Один проект, один канон, несколько альтернативных исторических ветвей. Материалы ниже — демонстрационный индекс.",html:`<div class="grid"><article class="card"><div class="top">ЭПИЗОД 01 · CANON</div><h3>Семь минут</h3><p>Утверждённый пилот. Ошибка запускает цепь политических реакций.</p><button data-go="scripts">Сцены и сценарий →</button></article><article class="card"><div class="top">ЭПИЗОД 02 · CONCEPT</div><h3>Технократы</h3><p>Развилка 2006 года. Новая сеть специалистов и институты.</p><button data-go="timeline">Историческая ветвь →</button></article><article class="card"><div class="top">ЭПИЗОД 03 · CONCEPT</div><h3>Юристы</h3><p>Развилка 2007 года. Юридический прецедент меняет стимулы.</p><button data-go="characters">Персонажи →</button></article></div><div class="section"><h2>Правило студии</h2><p class="note">CANON и WORKING DRAFT не смешиваются. У каждого персонажа, события и ветви — стабильный идентификатор и ссылка на источник.</p></div>`},
+{id:"scripts",label:"Сценарии",title:"Сценарии и сцены",intro:"Здесь позже появится редактор сценариев, связанный с карточками сцен и версионированием Git.",html:`<div class="section"><h2>Эпизод 01 · «Семь минут»</h2><div class="scene"><strong>TEASER</strong><span class="muted">Маленькая случайность. Информационный сбой.</span></div><div class="scene"><strong>ACT 1</strong><span class="muted">Арман получает сигнал и принимает решение.</span></div><div class="scene"><strong>ACT 2</strong><span class="muted">Слух становится самосбывающимся.</span></div><div class="scene"><strong>ACT 3–6 / FINAL</strong><span class="muted">Каскад решений и точка невозврата.</span></div><p class="note">Это демонстрационный outline, не полный текст сценария. Источник: Series Bible.</p></div>`},
+{id:"storyboard",label:"Раскадровка",title:"Раскадровка",intro:"Кадры должны ссылаться на scene ID, а не храниться отдельным несвязанным набором файлов.",html:`<div class="grid">${["Кадр 001 · улица","Кадр 002 · автомобиль","Кадр 003 · студия"].map(x=>`<article class="card"><div class="frame">Место под изображение</div><h3>${x}</h3><p>Placeholder · без генерации</p></article>`).join("")}</div>`},
+{id:"characters",label:"Персонажи",title:"Персонажи",intro:"Единая идентичность персонажа, множество появлений в ветвях.",html:`<div class="grid"><article class="card"><div class="top">СКВОЗНОЙ · CANON</div><h3>Арман Сейтов</h3><p>29 лет в пилоте, журналист из Алматы. Наблюдатель и участник.</p></article><article class="card"><div class="top">СЕМЬЯ · CANON</div><h3>Мать Армана</h3><p>Живёт с Арманом. Имя и возраст не закреплены.</p></article><article class="card"><div class="top">ПИЛОТ · CANON</div><h3>Марат Бекенов</h3><p>46 лет, региональный аким. Не постоянный персонаж сериала.</p></article></div>`},
+{id:"timeline",label:"Дерево истории",title:"Дерево альтернативной истории",intro:"До развилки — общая линия; после развилки каждая история живёт по собственной причинной цепочке.",html:`<div class="section"><div class="note">ROOT · общая история 2000–2010 → отдельные точки: «Технократы» (2006), «Юристы» (2007). Даты для иных ветвей должны проверяться по канону.</div><div class="grid"><article class="card"><div class="top">ROOT</div><h3>Общая линия</h3><p>История до соответствующей точки расхождения</p></article><article class="card"><div class="top">BRANCH · 2006</div><h3>Технократы</h3><p>Новая траектория институтов</p></article><article class="card"><div class="top">BRANCH · 2007</div><h3>Юристы</h3><p>Независимая альтернативная ветвь</p></article></div></div>`},
+{id:"graph",label:"Граф памяти",title:"Граф памяти",intro:"Граф — индекс связей поверх документов, а не отдельный источник канона.",html:`<div class="card"><h3>Стабильные ID и источники</h3><p>Сущности: эпизод, персонаж, событие, сцена, институт, ветвь. Связи: участвует, вызывает, принадлежит ветви, ссылается на источник.</p><p class="note">В будущем визуализация читает memory_graph/entities.json и relations.json. Сейчас живой импорт не подключён.</p></div>`},
+{id:"references",label:"Визуальные материалы",title:"Визуальная студия",intro:"Мудборды, референсы эпохи, стиль персонажей и окружения, тестовые аниматики.",html:`<div class="grid"><article class="card"><h3>Персонажи</h3><p>Образы и их утверждённые версии</p></article><article class="card"><h3>Локации</h3><p>Алматы / Астана, 2000-е</p></article><article class="card"><h3>Аниматики</h3><p>Кадры, движения камеры, тайминг</p></article></div>`},
+{id:"ideas",label:"Брейншторм",title:"Банк рабочих идей",intro:"Идеи получают статус и источник; утверждение не происходит автоматически.",html:`<div class="card"><h3>Поток согласования</h3><p>INBOX → REVIEW → APPROVED / HOLD / REJECTED → обновление источника и графа через GitHub review.</p><p class="note">В демонстрационной версии нет записи в GitHub и нет локального сохранения: черновики не вводите как реальные данные.</p></div>`}
+];
+const nav=document.getElementById("nav"),content=document.getElementById("content");
+function render(id){const s=screens.find(x=>x.id===id)||screens[0]; document.getElementById("title").textContent=s.title;document.getElementById("intro").textContent=s.intro;content.innerHTML=s.html;for(const b of nav.children)b.setAttribute("aria-current",b.dataset.go===s.id?"page":"false");history.replaceState(null,"","#"+s.id);}
+screens.forEach(s=>{const b=document.createElement("button");b.textContent=s.label;b.dataset.go=s.id;nav.appendChild(b)});
+document.addEventListener("click",e=>{const b=e.target.closest("[data-go]");if(b){render(b.dataset.go);window.scrollTo({top:0,behavior:"smooth"})}});
+render(location.hash.slice(1)||"home");
+</script></body></html>
