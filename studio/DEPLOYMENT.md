@@ -1,18 +1,28 @@
-# Studio deployment decision
+# Studio deployment decision — public expert demo
 
 Decision: EXTEND_EXISTING, no new GitHub repository.
 
-Suggested deployment: Cloudflare Pages preview project from the existing `AI-serial-v2` repo.
-- Root directory: `studio`
-- Build command: blank / none
-- Output directory: `.` (static files in root)
+## Two separate surfaces
+1. **Public read-only demo:** `studio/` — open to invited experts by ordinary URL, without login. The URL may be forwarded or indexed, so treat everything included as public.
+2. **Private editorial source:** main repository files (screenplays, brainstorm drafts, working assets, memory graph); never served by the public site without explicit selection and review.
+
+## Cloudflare
+Use Cloudflare Pages (or Worker static assets) connected to existing `AI-serial-v2` repository.
+- Root: `studio`
+- Build command: none
+- Output: `.`
 - Preview branch: `feature/ai-serial-studio-scaffold`
-- Production: DO NOT enable until material confidentiality review and Cloudflare Access protection are configured.
+- No Cloudflare Access on the **public demo**, per project-owner preference.
+- Avoid deploying entire repository as web root. Publish only reviewed assets in `studio/`.
+- Domain is undecided. Production deployment is separate from GitHub PR and requires configured Cloudflare project.
 
-Security gate:
-1. Private GitHub repository is **not** access control for a Cloudflare Pages URL.
-2. Do not bundle unpublished scripts or character assets until authentication and access rules are tested from signed-out sessions.
-3. Never put GitHub write tokens in browser JavaScript.
-4. Production writes require backend permissions and human review, never a front-end-only API key.
+## Publish checklist
+- Public content allowlist: project introduction, season overview, approved public synopses, explicitly approved character cards, selected storyboard samples, and historical branching concept.
+- Do not expose full scripts, unpublished ideas, private comments, source markdown or raw memory graph by default.
+- Review metadata, thumbnails, assets, paths and client-side JavaScript for leaks.
+- No GitHub tokens, internal URLs or private source paths accessible through client-side requests.
+- Validate public site from signed-out mobile browser.
+- Optional expert feedback: start with a public contact channel or form only after spam/privacy safeguards; do not expose write APIs for canon.
+- Publish content from approved snapshots, not automatic raw GitHub synchronization.
 
-The current scaffold is a safe static read-only demo using public-to-project facts and placeholder content, not an editorial CMS.
+Current scaffold: static navigation prototype with sample/placeholder cards; no database and no actual feedback collection.
