@@ -1,8 +1,7 @@
 # Марат Бекенов — CHARACTER PROFILE
 
 > Production-side detailed character description.
-> Source character dossier: `characters/MARAT_BEKENOV.md`
-> Keep this file beside the approved visual master in the same folder.
+> Canonical dossier: `characters/MARAT_BEKENOV.md`
 
 # Марат Бекенов
 
@@ -89,5 +88,4 @@
 
 AI Serial visual language:
 cinematic 2D/3D hybrid, graphic-novel rendering, restrained ink contour, halftone texture, realistic anatomy, no superhero aesthetics.
-
 
