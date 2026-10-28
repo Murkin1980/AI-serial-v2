@@ -255,12 +255,17 @@
     {
       "id": "char.e01.young_tv_producer",
       "type": "Character",
-      "name": "Молодой продюсер государственного телевидения",
-      "status": "WORKING_DRAFT",
+      "name": "Данияр Нуртаев",
+      "status": "CANON",
       "source_paths": [
         "development/WORKING_DRAFTS/E01_SECONDARY_CAST_BIBLE.md",
-        "episodes/01_SEVEN_MINUTES/SCENE_MAP.md"
-      ]
+        "episodes/01_SEVEN_MINUTES/SCENE_MAP.md",
+        "characters/DANIYAR_NURTAEV.md",
+        "characters/SEASON_01_CHARACTER_ROSTER.md",
+        "production/characters/daniyar_nurtayev/README.md"
+      ],
+      "age": 26,
+      "role": "Молодой продюсер / сотрудник редакции государственного телевидения"
     },
     {
       "id": "char.e01.arman_colleague",
@@ -504,6 +509,18 @@
       "source_paths": [
         "characters/MARAT_BEKENOV.md",
         "production/characters/marat_bekenov/README.md"
+      ]
+    },
+    {
+      "id": "asset.daniyar_nurtayev.master_character_sheet",
+      "type": "Asset",
+      "name": "Daniyar Nurtayev Master Character Sheet",
+      "status": "CANON",
+      "scope": "VISUAL_IDENTITY",
+      "asset_path": "production/characters/daniyar_nurtayev/DANIYAR_NURTAYEV_MASTER_CHARACTER_SHEET.jpg",
+      "source_paths": [
+        "characters/DANIYAR_NURTAEV.md",
+        "production/characters/daniyar_nurtayev/README.md"
       ]
     }
   ]
