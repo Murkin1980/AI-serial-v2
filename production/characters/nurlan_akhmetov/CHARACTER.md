@@ -1,8 +1,7 @@
 # Нурлан Ахметов — CHARACTER PROFILE
 
 > Production-side detailed character description.
-> Source character dossier: `characters/NURLAN_AKHMETOV.md`
-> Keep this file beside the approved visual master in the same folder.
+> Canonical dossier: `characters/NURLAN_AKHMETOV.md`
 
 # Нурлан Ахметов
 
@@ -129,4 +128,3 @@ Winter state:
 
 AI Serial visual language:
 cinematic 2D/3D hybrid, graphic-novel realism, restrained ink contour, subtle halftone texture, realistic anatomy, no superhero aesthetics.
-
