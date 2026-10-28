@@ -136,7 +136,7 @@
 
 Зарезервированный production path для изображения:
 
-`production/characters/arman_seitov/ARMAN_SEITOV_MASTER_CHARACTER_SHEET.png`
+`production/characters/arman_seitov/ARMAN_SEITOV_MASTER_CHARACTER_SHEET.jpg`
 
 До загрузки бинарного PNG в GitHub этот путь считается целевым именем approved asset и не должен использоваться для другой версии.
 
