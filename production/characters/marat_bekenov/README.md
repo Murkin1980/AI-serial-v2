@@ -6,7 +6,7 @@
 
 ## Reserved master asset
 
-`MARAT_BEKENOV_MASTER_CHARACTER_SHEET.png`
+`MARAT_BEKENOV_MASTER_CHARACTER_SHEET.jpg`
 
 The approved sheet contains:
 
