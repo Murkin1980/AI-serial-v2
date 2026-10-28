@@ -288,7 +288,7 @@
       "from": "char.e01.young_tv_producer",
       "type": "APPEARS_IN",
       "to": "ep.s01e01.seven_minutes",
-      "status": "WORKING_DRAFT",
+      "status": "CANON",
       "source_paths": [
         "development/WORKING_DRAFTS/E01_SECONDARY_CAST_BIBLE.md",
         "episodes/01_SEVEN_MINUTES/SCENE_MAP.md"
@@ -558,6 +558,18 @@
       "source_paths": [
         "characters/MARAT_BEKENOV.md",
         "production/characters/marat_bekenov/README.md"
+      ]
+    },
+    {
+      "id": "rel.daniyar.visual_master",
+      "from": "char.e01.young_tv_producer",
+      "type": "SOURCE_OF_TRUTH_FOR",
+      "to": "asset.daniyar_nurtayev.master_character_sheet",
+      "status": "CANON",
+      "notes": "Approved visual identity master for Daniyar Nurtayev.",
+      "source_paths": [
+        "characters/DANIYAR_NURTAEV.md",
+        "production/characters/daniyar_nurtayev/README.md"
       ]
     }
   ]
