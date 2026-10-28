@@ -488,7 +488,7 @@
       "name": "Arman Seitov Master Character Sheet",
       "status": "CANON",
       "scope": "VISUAL_IDENTITY",
-      "asset_path": "production/characters/arman_seitov/ARMAN_SEITOV_MASTER_CHARACTER_SHEET.png",
+      "asset_path": "production/characters/arman_seitov/ARMAN_SEITOV_MASTER_CHARACTER_SHEET.jpg",
       "source_paths": [
         "characters/ARMAN_SEITOV.md",
         "production/characters/arman_seitov/README.md"
