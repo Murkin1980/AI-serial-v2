@@ -6,7 +6,7 @@
 
 ## Reserved master asset
 
-`ARMAN_SEITOV_MASTER_CHARACTER_SHEET.png`
+`ARMAN_SEITOV_MASTER_CHARACTER_SHEET.jpg`
 
 The approved sheet contains:
 
