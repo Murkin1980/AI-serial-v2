@@ -365,7 +365,7 @@
       "from": "char.e01.young_police_captain",
       "type": "APPEARS_IN",
       "to": "ep.s01e01.seven_minutes",
-      "status": "WORKING_DRAFT",
+      "status": "CANON",
       "source_paths": [
         "development/WORKING_DRAFTS/E01_SECONDARY_CAST_BIBLE.md",
         "episodes/01_SEVEN_MINUTES/SCENE_MAP.md"
@@ -582,6 +582,30 @@
       "source_paths": [
         "characters/ERMEK_SARSENOV.md",
         "production/characters/ermek_sarsenov/README.md"
+      ]
+    },
+    {
+      "id": "rel.nurlan.visual_master",
+      "from": "char.e01.young_police_captain",
+      "type": "SOURCE_OF_TRUTH_FOR",
+      "to": "asset.nurlan_akhmetov.master_character_sheet",
+      "status": "CANON",
+      "notes": "Approved main visual identity master for Nurlan Akhmetov.",
+      "source_paths": [
+        "characters/NURLAN_AKHMETOV.md",
+        "production/characters/nurlan_akhmetov/README.md"
+      ]
+    },
+    {
+      "id": "rel.nurlan.winter_costume",
+      "from": "char.e01.young_police_captain",
+      "type": "SOURCE_OF_TRUTH_FOR",
+      "to": "asset.nurlan_akhmetov.winter_uniform_reference",
+      "status": "CANON",
+      "notes": "Approved winter costume reference; large back marking not canonized pending historical confirmation.",
+      "source_paths": [
+        "characters/NURLAN_AKHMETOV.md",
+        "production/characters/nurlan_akhmetov/README.md"
       ]
     }
   ]
