@@ -107,7 +107,9 @@
       "name": "Марат Бекенов",
       "status": "CANON",
       "source_paths": [
-        "AI_SERIAL_BIBLE.md"
+        "AI_SERIAL_BIBLE.md",
+        "characters/MARAT_BEKENOV.md",
+        "production/characters/marat_bekenov/README.md"
       ]
     },
     {
@@ -490,6 +492,18 @@
       "source_paths": [
         "characters/ARMAN_SEITOV.md",
         "production/characters/arman_seitov/README.md"
+      ]
+    },
+    {
+      "id": "asset.marat_bekenov.master_character_sheet",
+      "type": "Asset",
+      "name": "Marat Bekenov Master Character Sheet",
+      "status": "CANON",
+      "scope": "VISUAL_IDENTITY",
+      "asset_path": "production/characters/marat_bekenov/MARAT_BEKENOV_MASTER_CHARACTER_SHEET.png",
+      "source_paths": [
+        "characters/MARAT_BEKENOV.md",
+        "production/characters/marat_bekenov/README.md"
       ]
     }
   ]
