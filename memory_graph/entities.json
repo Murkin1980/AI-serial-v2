@@ -335,12 +335,16 @@
     {
       "id": "char.e01.young_police_captain",
       "type": "Character",
-      "name": "Молодой капитан полиции",
-      "status": "WORKING_DRAFT",
+      "name": "Нурлан Ахметов",
+      "status": "CANON",
       "source_paths": [
         "development/WORKING_DRAFTS/E01_SECONDARY_CAST_BIBLE.md",
-        "episodes/01_SEVEN_MINUTES/SCENE_MAP.md"
-      ]
+        "episodes/01_SEVEN_MINUTES/SCENE_MAP.md",
+        "characters/NURLAN_AKHMETOV.md",
+        "production/characters/nurlan_akhmetov/README.md"
+      ],
+      "age": 30,
+      "role": "Молодой капитан полиции; интерпретирует неоднозначный приказ у ЦИК"
     },
     {
       "id": "char.e01.lada_driver",
@@ -538,6 +542,30 @@
       "source_paths": [
         "characters/ERMEK_SARSENOV.md",
         "production/characters/ermek_sarsenov/README.md"
+      ]
+    },
+    {
+      "id": "asset.nurlan_akhmetov.master_character_sheet",
+      "type": "Asset",
+      "name": "Nurlan Akhmetov Master Character Sheet",
+      "status": "CANON",
+      "scope": "VISUAL_IDENTITY",
+      "asset_path": "production/characters/nurlan_akhmetov/NURLAN_AKHMETOV_MASTER_CHARACTER_SHEET.jpg",
+      "source_paths": [
+        "characters/NURLAN_AKHMETOV.md",
+        "production/characters/nurlan_akhmetov/README.md"
+      ]
+    },
+    {
+      "id": "asset.nurlan_akhmetov.winter_uniform_reference",
+      "type": "Asset",
+      "name": "Nurlan Akhmetov Winter Uniform Reference",
+      "status": "CANON",
+      "scope": "COSTUME_REFERENCE",
+      "asset_path": "production/characters/nurlan_akhmetov/NURLAN_AKHMETOV_WINTER_UNIFORM_REFERENCE.jpg",
+      "source_paths": [
+        "characters/NURLAN_AKHMETOV.md",
+        "production/characters/nurlan_akhmetov/README.md"
       ]
     }
   ]
