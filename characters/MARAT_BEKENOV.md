@@ -29,7 +29,7 @@
 
 Зарезервированный production path:
 
-`production/characters/marat_bekenov/MARAT_BEKENOV_MASTER_CHARACTER_SHEET.png`
+`production/characters/marat_bekenov/MARAT_BEKENOV_MASTER_CHARACTER_SHEET.jpg`
 
 До загрузки бинарного PNG этот путь считается целевым именем approved asset и не должен использоваться для другой версии.
 
