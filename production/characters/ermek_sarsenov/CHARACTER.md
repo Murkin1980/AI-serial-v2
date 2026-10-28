@@ -1,8 +1,7 @@
 # Ермек Сарсенов — CHARACTER PROFILE
 
 > Production-side detailed character description.
-> Source character dossier: `characters/ERMEK_SARSENOV.md`
-> Keep this file beside the approved visual master in the same folder.
+> Canonical dossier: `characters/ERMEK_SARSENOV.md`
 
 # Ермек Сарсенов
 
@@ -101,4 +100,3 @@
 
 AI Serial visual language:
 cinematic 2D/3D hybrid, graphic-novel realism, restrained ink contour, subtle halftone texture, realistic aging and anatomy, no superhero aesthetics.
-
