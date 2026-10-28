@@ -290,12 +290,17 @@
     {
       "id": "char.e01.old_apparatchik",
       "type": "Character",
-      "name": "Старый аппаратчик",
-      "status": "WORKING_DRAFT",
+      "name": "Ермек Сарсенов",
+      "status": "CANON",
       "source_paths": [
         "development/WORKING_DRAFTS/E01_SECONDARY_CAST_BIBLE.md",
-        "episodes/01_SEVEN_MINUTES/SCENE_MAP.md"
-      ]
+        "episodes/01_SEVEN_MINUTES/SCENE_MAP.md",
+        "characters/ERMEK_SARSENOV.md",
+        "characters/SEASON_01_CHARACTER_ROSTER.md",
+        "production/characters/ermek_sarsenov/README.md"
+      ],
+      "age": 63,
+      "role": "Институциональная память / интеллектуальный контрапункт Арману"
     },
     {
       "id": "char.e01.debate_assistant",
@@ -521,6 +526,18 @@
       "source_paths": [
         "characters/DANIYAR_NURTAEV.md",
         "production/characters/daniyar_nurtayev/README.md"
+      ]
+    },
+    {
+      "id": "asset.ermek_sarsenov.master_character_sheet",
+      "type": "Asset",
+      "name": "Ermek Sarsenov Master Character Sheet",
+      "status": "CANON",
+      "scope": "VISUAL_IDENTITY",
+      "asset_path": "production/characters/ermek_sarsenov/ERMEK_SARSENOV_MASTER_CHARACTER_SHEET.png",
+      "source_paths": [
+        "characters/ERMEK_SARSENOV.md",
+        "production/characters/ermek_sarsenov/README.md"
       ]
     }
   ]
