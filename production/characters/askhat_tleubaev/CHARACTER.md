@@ -1,8 +1,7 @@
 # Асхат Тлеубаев — CHARACTER PROFILE
 
 > Production-side detailed character description.
-> Source character dossier: `characters/ASKHAT_TLEUBAEV.md`
-> Keep this file beside the approved visual master in the same folder.
+> Canonical dossier: `characters/ASKHAT_TLEUBAEV.md`
 
 # Асхат Тлеубаев
 
@@ -152,4 +151,3 @@ Winter state меняет только верхнюю одежду.
 
 AI Serial visual language:
 cinematic 2D/3D hybrid, graphic-novel realism, restrained ink contour, subtle halftone texture, realistic anatomy, believable Central Asian facial identity, no superhero aesthetics.
-
