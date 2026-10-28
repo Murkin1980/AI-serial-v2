@@ -390,11 +390,24 @@
     {
       "id": "char.e01.lada_daughter",
       "type": "Character",
-      "name": "Дочь водителя",
-      "status": "WORKING_DRAFT",
+      "name": "Алина Ибраева",
+      "status": "CANON",
       "source_paths": [
         "development/WORKING_DRAFTS/E01_SECONDARY_CAST_BIBLE.md",
-        "episodes/01_SEVEN_MINUTES/SCENE_MAP.md"
+        "episodes/01_SEVEN_MINUTES/SCENE_MAP.md",
+        "characters/ALINA_IBRAEVA.md",
+        "production/characters/alina_ibraeva/CHARACTER.md"
+      ],
+      "age": 6,
+      "role": "Дочь Руслана Ибраева / causal reveal child",
+      "identity_anchors": [
+        "brown eyes",
+        "light-brown / dark-blond shoulder-length hair",
+        "side part",
+        "blue clip on anatomical left",
+        "red clip on anatomical right",
+        "oval face and soft cheeks",
+        "mixed Kazakh + Eastern European appearance"
       ]
     },
     {
@@ -652,6 +665,27 @@
       "source_paths": [
         "characters/RUSLAN_IBRAEV.md",
         "production/characters/ruslan_ibraev/CHARACTER.md"
+      ]
+    },
+    {
+      "id": "asset.alina_ibraeva.master_character_sheet",
+      "type": "Asset",
+      "name": "Alina Ibraeva Master Character Sheet",
+      "status": "CANON",
+      "scope": "VISUAL_IDENTITY",
+      "asset_path": "production/characters/alina_ibraeva/ALINA_IBRAEVA_MASTER_CHARACTER_SHEET.jpg",
+      "identity_anchors": [
+        "brown eyes",
+        "light-brown / dark-blond shoulder-length hair",
+        "side part",
+        "blue clip on anatomical left",
+        "red clip on anatomical right",
+        "oval face and soft cheeks",
+        "mixed Kazakh + Eastern European appearance"
+      ],
+      "source_paths": [
+        "characters/ALINA_IBRAEVA.md",
+        "production/characters/alina_ibraeva/CHARACTER.md"
       ]
     }
   ]
