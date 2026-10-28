@@ -536,3 +536,292 @@ Approved Take
 18. Edit map
 
 Storyboard и shot intent остаются источником правды; AI generation не должен самовольно менять драматургическую функцию сцены.
+
+
+# Blender Previs → ComfyUI → Video Generation Pipeline
+
+## Purpose
+
+Для сложных AI-video шотов Blender используется не как обязательный финальный renderer, а как **motion / geometry control layer**.
+
+Цель rough previs:
+- зафиксировать blocking;
+- задать траектории персонажей;
+- задать движение транспорта;
+- проверить столкновения и расстояния;
+- задать camera path;
+- задать timing ключевых действий;
+- сохранить spatial continuity между соседними шотами.
+
+Финальное качество геометрии и материалов Blender не требуется, если rough scene уже корректно задаёт движение и пространство.
+
+## Core pipeline
+
+```
+APPROVED ASSETS
+characters / environments / vehicles / props
+            ↓
+        SHOT LIST
+            ↓
+    COMPLEXITY ROUTING
+       ↓            ↓
+    SIMPLE        COMPLEX
+       ↓            ↓
+ reference      Blender rough previs
+ frames             ↓
+       \        control extraction
+        \       depth / pose / edges /
+         \      normals / motion video
+          \          ↓
+             COMFYUI
+                ↓
+       VIDEO MODEL ROUTING
+   Seedance / other approved model
+                ↓
+           VIDEO TAKE
+                ↓
+             REVIEW
+                ↓
+        FIX / REGENERATE
+                ↓
+          APPROVED TAKE
+```
+
+## Blender rough previs rule
+
+Для complex shot допускается использовать:
+- low-poly персонажей;
+- proxy meshes;
+- простые boxes вместо мебели;
+- rough vehicle geometry;
+- flat / diagnostic materials;
+- simplified environment;
+- basic lights;
+- viewport render или playblast.
+
+Главное — не красота Blender-сцены, а:
+- правильная геометрия;
+- правильный blocking;
+- правильная камера;
+- правильные дистанции;
+- правильный timing;
+- правильная последовательность действий.
+
+## Control extraction
+
+Из Blender/previs допускается извлекать и использовать как control inputs:
+
+- depth sequence;
+- pose / skeleton sequence;
+- edge / canny sequence;
+- lineart;
+- normals;
+- mask / segmentation layers;
+- raw previs video as motion reference;
+- camera motion reference;
+- first frame;
+- last frame.
+
+Не все control layers обязательны одновременно.
+
+Для каждого shot выбирается минимальный набор, который реально улучшает стабильность.
+
+## ComfyUI role
+
+ComfyUI является **production router / orchestration layer** между approved assets, rough previs и video generation model.
+
+ComfyUI workflow может:
+- загрузить character master;
+- загрузить environment master;
+- загрузить vehicle / prop reference;
+- загрузить Blender previs;
+- извлечь control layers;
+- собрать first / last frame;
+- передать motion/reference inputs в выбранную video model;
+- сохранить generation metadata;
+- сохранить промежуточные frames;
+- сохранить take ID;
+- вернуть output в shot folder.
+
+Workflow JSON должен храниться в GitHub рядом с production manifests или в централизованной папке workflows.
+
+## Shot routing rule
+
+### Simple shot
+
+Blender не используется, если shot можно стабильно получить через:
+- character master;
+- environment master;
+- storyboard frame;
+- first / last frame;
+- reference image;
+- short prompt.
+
+Примеры:
+- статичный диалог;
+- reaction shot;
+- close-up;
+- атмосферный establishing shot;
+- простое движение камеры;
+- человек сидит / стоит / смотрит.
+
+### Complex shot
+
+Blender previs рекомендуется или обязателен, если есть:
+- сложная траектория камеры;
+- транспорт;
+- ДТП;
+- несколько движущихся персонажей;
+- crowd blocking;
+- полиция / толпа;
+- передача предметов;
+- точное движение рук;
+- взаимодействие персонажа с автомобилем;
+- сложное открытие двери;
+- coordinated movement;
+- важные пространственные расстояния;
+- stunt / physical action;
+- shot, где ошибка геометрии ломает монтажную continuity.
+
+## Pilot examples
+
+### E01-S002 — ДТП
+
+Blender defines:
+- black government Mercedes;
+- white Lada;
+- road geometry;
+- approach speeds;
+- braking;
+- collision positions;
+- camera path.
+
+Then:
+- previs → depth / motion reference;
+- approved vehicle masters + ENV road reference;
+- ComfyUI → video model;
+- review collision readability and continuity.
+
+### E01-S038–S041 — ЦИК / полиция / толпа
+
+Blender defines:
+- CEC square layout;
+- police line;
+- Nurlan position;
+- crowd zones;
+- bottle trajectory;
+- shield movement;
+- fall / panic chain;
+- camera movement.
+
+Then:
+- previs → depth / pose / masks / motion reference;
+- character masters + ENV-18;
+- ComfyUI → video model;
+- review crowd continuity and causal readability.
+
+## Continuity rule across short clips
+
+Соседние video clips не должны генерироваться как независимые ролики без общего контроля.
+
+Для связанных shots использовать:
+- approved character masters;
+- approved environment master;
+- same costume state;
+- same prop state;
+- same vehicle state;
+- matching lighting state;
+- previous approved shot last frame as next shot reference where useful;
+- first/last frame controls;
+- consistent camera-side / screen direction;
+- shared Blender spatial master for complex sequences.
+
+## Reproducibility metadata
+
+Для каждого generated take фиксировать:
+
+- Shot ID;
+- source assets;
+- Blender file + version / commit;
+- previs file;
+- control layers used;
+- ComfyUI workflow JSON;
+- ComfyUI workflow version / commit;
+- video model;
+- model version;
+- prompt;
+- negative prompt if used;
+- seed if available;
+- generation ID;
+- reference images;
+- reference video;
+- first frame;
+- last frame;
+- duration;
+- FPS;
+- resolution;
+- take number;
+- review verdict;
+- approved output path.
+
+## Repository structure addition
+
+```
+production/
+  workflows/
+    comfyui/
+      README.md
+      <workflow_name>.json
+  previs/
+    E01/
+      E01-S###/
+        scene.blend
+        PREVIS.mp4
+        depth/
+        pose/
+        edges/
+        masks/
+  shots/
+    E01-S###/
+      SHOT_MANIFEST.yaml
+      storyboard/
+      refs/
+      takes/
+      approved/
+```
+
+## Critical rule
+
+**Do not overbuild Blender.**
+
+Если rough proxy scene уже задаёт нужное движение, геометрию и камеру — она достаточна.
+
+AI video model отвечает за финальную визуальную интерпретацию.
+
+Blender отвечает за:
+- space;
+- motion;
+- camera;
+- timing;
+- blocking.
+
+ComfyUI отвечает за:
+- routing;
+- preprocessing;
+- control assembly;
+- model invocation;
+- metadata capture.
+
+Video model отвечает за:
+- final appearance;
+- temporal synthesis;
+- rendering of approved visual language.
+
+## Production decision
+
+Для AI Serial утверждён принцип:
+
+> **Simple shots → direct reference-based generation.**  
+> **Complex shots → Blender rough previs → ComfyUI control pipeline → video generation.**
+
+Это является стандартным routing rule пилота и может расширяться для следующих эпизодов без замены общей production architecture.
