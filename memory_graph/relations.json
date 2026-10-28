@@ -266,7 +266,7 @@
       "from": "char.e01.presidential_aide",
       "type": "APPEARS_IN",
       "to": "ep.s01e01.seven_minutes",
-      "status": "WORKING_DRAFT",
+      "status": "CANON",
       "source_paths": [
         "development/WORKING_DRAFTS/E01_SECONDARY_CAST_BIBLE.md",
         "episodes/01_SEVEN_MINUTES/SCENE_MAP.md"
@@ -606,6 +606,18 @@
       "source_paths": [
         "characters/NURLAN_AKHMETOV.md",
         "production/characters/nurlan_akhmetov/README.md"
+      ]
+    },
+    {
+      "id": "rel.askhat.visual_master",
+      "from": "char.e01.presidential_aide",
+      "type": "SOURCE_OF_TRUTH_FOR",
+      "to": "asset.askhat_tleubaev.master_character_sheet",
+      "status": "CANON",
+      "notes": "Approved visual identity master. Glasses and right-cheek mole are hard continuity anchors.",
+      "source_paths": [
+        "characters/ASKHAT_TLEUBAEV.md",
+        "production/characters/askhat_tleubaev/README.md"
       ]
     }
   ]
