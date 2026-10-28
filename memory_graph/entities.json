@@ -253,11 +253,22 @@
     {
       "id": "char.e01.government_driver",
       "type": "Character",
-      "name": "Водитель правительственной машины",
-      "status": "WORKING_DRAFT",
+      "name": "Виктор Ковалёв",
+      "status": "CANON",
       "source_paths": [
         "development/WORKING_DRAFTS/E01_SECONDARY_CAST_BIBLE.md",
-        "episodes/01_SEVEN_MINUTES/SCENE_MAP.md"
+        "episodes/01_SEVEN_MINUTES/SCENE_MAP.md",
+        "characters/VIKTOR_KOVALEV.md",
+        "production/characters/viktor_kovalev/README.md"
+      ],
+      "age": 53,
+      "role": "Правительственный водитель",
+      "identity_anchors": [
+        "light gray-green eyes",
+        "visible crown thinning / receding hair",
+        "broad face and heavier jaw",
+        "natural red tone around cheeks and nose",
+        "Russian / Eastern European appearance"
       ]
     },
     {
@@ -590,6 +601,25 @@
       "source_paths": [
         "characters/ASKHAT_TLEUBAEV.md",
         "production/characters/askhat_tleubaev/README.md"
+      ]
+    },
+    {
+      "id": "asset.viktor_kovalev.master_character_sheet",
+      "type": "Asset",
+      "name": "Viktor Kovalev Master Character Sheet",
+      "status": "CANON",
+      "scope": "VISUAL_IDENTITY",
+      "asset_path": "production/characters/viktor_kovalev/VIKTOR_KOVALEV_MASTER_CHARACTER_SHEET.jpg",
+      "identity_anchors": [
+        "light gray-green eyes",
+        "visible crown thinning / receding hair",
+        "broad face and heavier jaw",
+        "natural red tone around cheeks and nose",
+        "Russian / Eastern European appearance"
+      ],
+      "source_paths": [
+        "characters/VIKTOR_KOVALEV.md",
+        "production/characters/viktor_kovalev/README.md"
       ]
     }
   ]
