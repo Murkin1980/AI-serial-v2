@@ -547,6 +547,18 @@
         "characters/ARMAN_SEITOV.md",
         "production/characters/arman_seitov/README.md"
       ]
+    },
+    {
+      "id": "rel.bekenov.visual_master",
+      "from": "char.marat_bekenov",
+      "type": "SOURCE_OF_TRUTH_FOR",
+      "to": "asset.marat_bekenov.master_character_sheet",
+      "status": "CANON",
+      "notes": "Approved visual identity master for Marat Bekenov.",
+      "source_paths": [
+        "characters/MARAT_BEKENOV.md",
+        "production/characters/marat_bekenov/README.md"
+      ]
     }
   ]
 }
