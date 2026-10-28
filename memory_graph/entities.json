@@ -479,6 +479,18 @@
         "development/WORKING_DRAFTS/E01_SECONDARY_CAST_BIBLE.md",
         "episodes/01_SEVEN_MINUTES/SCENE_MAP.md"
       ]
+    },
+    {
+      "id": "asset.arman_seitov.master_character_sheet",
+      "type": "Asset",
+      "name": "Arman Seitov Master Character Sheet",
+      "status": "CANON",
+      "scope": "VISUAL_IDENTITY",
+      "asset_path": "production/characters/arman_seitov/ARMAN_SEITOV_MASTER_CHARACTER_SHEET.png",
+      "source_paths": [
+        "characters/ARMAN_SEITOV.md",
+        "production/characters/arman_seitov/README.md"
+      ]
     }
   ]
 }
