@@ -32,7 +32,7 @@ No shot generator may redesign an approved recurring character, environment, veh
 - `char.e01.regional_journalist` — региональный журналист
 - `char.e01.young_police_captain` — Нурлан Ахметов — MAIN MASTER approved; WINTER costume reference approved with back-marking correction lock
 - `char.e01.lada_driver` — водитель белой «Лады»
-- `char.e01.lada_daughter` — дочь водителя
+- `char.e01.lada_daughter` — Алина Ибраева — visual master approved; butterfly tracked as separate prop asset
 
 ## Tier B — compact but stable reference needed
 
