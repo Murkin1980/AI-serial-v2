@@ -334,11 +334,28 @@
     {
       "id": "char.e01.cec_sysadmin",
       "type": "Character",
-      "name": "Системный администратор ЦИК",
-      "status": "WORKING_DRAFT",
+      "name": "Лейла Магомедова",
+      "status": "CANON",
       "source_paths": [
         "development/WORKING_DRAFTS/E01_SECONDARY_CAST_BIBLE.md",
-        "episodes/01_SEVEN_MINUTES/SCENE_MAP.md"
+        "episodes/01_SEVEN_MINUTES/SCENE_MAP.md",
+        "characters/LEILA_MAGOMEDOVA.md",
+        "production/characters/leila_magomedova/CHARACTER.md"
+      ],
+      "age": 32,
+      "role": "Системный администратор Центральной избирательной комиссии",
+      "languages": [
+        "Kazakh (fluent)",
+        "Russian"
+      ],
+      "identity_anchors": [
+        "dark-brown eyes",
+        "long straight nose",
+        "defined cheekbones",
+        "shoulder-length dark hair",
+        "side part",
+        "thin rectangular glasses",
+        "fair/light-olive skin"
       ]
     },
     {
@@ -686,6 +703,27 @@
       "source_paths": [
         "characters/ALINA_IBRAEVA.md",
         "production/characters/alina_ibraeva/CHARACTER.md"
+      ]
+    },
+    {
+      "id": "asset.leila_magomedova.master_character_sheet",
+      "type": "Asset",
+      "name": "Leila Magomedova Master Character Sheet",
+      "status": "CANON",
+      "scope": "VISUAL_IDENTITY",
+      "asset_path": "production/characters/leila_magomedova/LEILA_MAGOMEDOVA_MASTER_CHARACTER_SHEET.jpg",
+      "identity_anchors": [
+        "dark-brown eyes",
+        "long straight nose",
+        "defined cheekbones",
+        "shoulder-length dark hair",
+        "side part",
+        "thin rectangular glasses",
+        "fair/light-olive skin"
+      ],
+      "source_paths": [
+        "characters/LEILA_MAGOMEDOVA.md",
+        "production/characters/leila_magomedova/CHARACTER.md"
       ]
     }
   ]
