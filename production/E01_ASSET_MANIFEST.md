@@ -24,7 +24,7 @@ No shot generator may redesign an approved recurring character, environment, veh
 ## Tier A — must receive full character sheet
 
 - `char.e01.presidential_aide` — Асхат Тлеубаев — visual master approved; hard anchors: rectangular glasses + mole on character's right cheek
-- `char.e01.government_driver` — правительственный водитель
+- `char.e01.government_driver` — Виктор Ковалёв — visual master approved; distinct Russian/Eastern European identity
 - `char.e01.arman_colleague` — коллега Армана
 - `char.e01.bekenov_ally` — союзник Бекенова
 - `char.e01.debate_assistant` — ассистент дебатов
