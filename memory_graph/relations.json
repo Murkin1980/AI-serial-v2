@@ -643,6 +643,18 @@
         "characters/RUSLAN_IBRAEV.md",
         "production/characters/ruslan_ibraev/CHARACTER.md"
       ]
+    },
+    {
+      "id": "rel.alina.visual_master",
+      "from": "char.e01.lada_daughter",
+      "type": "SOURCE_OF_TRUTH_FOR",
+      "to": "asset.alina_ibraeva.master_character_sheet",
+      "status": "CANON",
+      "notes": "Approved visual identity master for Alina Ibraeva. Butterfly prop is tracked separately.",
+      "source_paths": [
+        "characters/ALINA_IBRAEVA.md",
+        "production/characters/alina_ibraeva/CHARACTER.md"
+      ]
     }
   ]
 }
