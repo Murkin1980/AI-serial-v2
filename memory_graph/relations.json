@@ -631,6 +631,18 @@
         "characters/VIKTOR_KOVALEV.md",
         "production/characters/viktor_kovalev/README.md"
       ]
+    },
+    {
+      "id": "rel.ruslan.visual_master",
+      "from": "char.e01.lada_driver",
+      "type": "SOURCE_OF_TRUTH_FOR",
+      "to": "asset.ruslan_ibraev.master_character_sheet",
+      "status": "CANON",
+      "notes": "Approved visual identity master for Ruslan Ibraev.",
+      "source_paths": [
+        "characters/RUSLAN_IBRAEV.md",
+        "production/characters/ruslan_ibraev/CHARACTER.md"
+      ]
     }
   ]
 }
