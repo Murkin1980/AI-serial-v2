@@ -1,8 +1,7 @@
 # Арман Сейтов — CHARACTER PROFILE
 
 > Production-side detailed character description.
-> Source character dossier: `characters/ARMAN_SEITOV.md`
-> Keep this file beside the approved visual master in the same folder.
+> Canonical dossier: `characters/ARMAN_SEITOV.md`
 
 # Арман Сейтов
 
@@ -189,5 +188,4 @@
 
 AI Serial visual language:
 cinematic 2D/3D hybrid, graphic-novel rendering, выразительный ink contour, restrained halftone texture, реалистичная анатомия, без superhero aesthetics.
-
 
