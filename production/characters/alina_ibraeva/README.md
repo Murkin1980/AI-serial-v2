@@ -3,7 +3,7 @@
 **Character ID:** `char.e01.lada_daughter`  
 **Canonical name:** Алина Ибраева  
 **Age:** 6  
-**Role:** Ruslan Ibraev's daughter  
+**Role:** Ruslan Ibraev's daughter / causal reveal child  
 **Visual status:** APPROVED VISUAL MASTER  
 **Approved:** 2026-10-29
 
@@ -14,29 +14,26 @@
 ## Hard identity anchors
 
 - brown eyes;
-- oval child face and soft cheeks;
-- shoulder-length light-brown / dark-blond hair;
+- light-brown / dark-blond shoulder-length hair;
 - side part;
-- blue hair clip on left;
-- red hair clip on right;
-- mixed Kazakh + Eastern European appearance;
-- age-appropriate six-year-old body proportions.
+- blue hair clip on anatomical left;
+- red hair clip on anatomical right;
+- oval face and soft cheeks;
+- mixed Kazakh + Eastern European appearance.
 
 ## Costume lock
 
 - burgundy winter jacket;
 - patterned warm sweater;
-- dark winter trousers;
+- dark winter pants;
 - dark winter boots.
 
-## Prop separation
+## Family continuity
 
-The butterfly toy shown on the sheet is NOT an identity anchor.
+Must plausibly read as Ruslan Ibraev's daughter without duplicating his adult face.
 
-It must have its own approved prop master and stable prop ID.
+## Butterfly rule
 
-## Continuity warning
+The butterfly visible on the sheet is a story prop, not part of Alina's identity master.
 
-Do not age her up.
-Do not stylize as anime/Disney/Pixar.
-Do not make her mystical, creepy or emotionally pre-signaled as a victim.
+Its design must be controlled by a separate prop master.
