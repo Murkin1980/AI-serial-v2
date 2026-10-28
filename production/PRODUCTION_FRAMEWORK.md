@@ -825,3 +825,57 @@ Video model отвечает за:
 > **Complex shots → Blender rough previs → ComfyUI control pipeline → video generation.**
 
 Это является стандартным routing rule пилота и может расширяться для следующих эпизодов без замены общей production architecture.
+
+
+# Character Folder Contract
+
+Every approved character folder under `production/characters/<slug>/` MUST contain:
+
+```
+production/characters/<slug>/
+  README.md
+  CHARACTER.md
+  *_MASTER_CHARACTER_SHEET.*
+  [optional costume / expression / age-state references]
+```
+
+## README.md
+Short production index:
+- stable character ID;
+- canonical name;
+- age / role;
+- approved asset filenames;
+- hard identity anchors;
+- continuity warnings.
+
+## CHARACTER.md
+Detailed character description placed physically beside the image assets.
+
+It must include, where applicable:
+- canonical role and episode function;
+- age;
+- ethnicity / visual type if approved;
+- face and body description;
+- hairstyle;
+- costume;
+- hard identity anchors;
+- visual anchors;
+- personality;
+- behavioral traits;
+- speech pattern;
+- dramatic function;
+- relationships;
+- continuity locks;
+- costume states;
+- aging rules;
+- production notes;
+- prohibitions / anti-reference.
+
+## Rule
+
+A character visual asset is not considered production-complete until its folder contains both:
+1. approved master image;
+2. detailed `CHARACTER.md`.
+
+The root `characters/*.md` dossier remains the canonical narrative source.
+The production-side `CHARACTER.md` is the colocated production copy used by image/video generation pipelines.
