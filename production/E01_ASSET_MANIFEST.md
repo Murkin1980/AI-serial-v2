@@ -337,6 +337,7 @@ production/
   characters/
     <character_slug>/
       README.md
+      CHARACTER.md
       *_MASTER_CHARACTER_SHEET.*
   environments/
     <env_id>_<slug>/
