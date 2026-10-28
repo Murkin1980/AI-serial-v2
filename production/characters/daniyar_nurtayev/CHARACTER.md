@@ -1,8 +1,7 @@
 # Данияр Нуртаев — CHARACTER PROFILE
 
 > Production-side detailed character description.
-> Source character dossier: `characters/DANIYAR_NURTAEV.md`
-> Keep this file beside the approved visual master in the same folder.
+> Canonical dossier: `characters/DANIYAR_NURTAEV.md`
 
 # Данияр Нуртаев
 
@@ -91,4 +90,3 @@
 
 AI Serial visual language:
 cinematic 2D/3D hybrid, graphic-novel realism, restrained ink contour, subtle halftone texture, realistic anatomy, no superhero aesthetics.
-
