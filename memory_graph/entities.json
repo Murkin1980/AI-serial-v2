@@ -500,7 +500,7 @@
       "name": "Marat Bekenov Master Character Sheet",
       "status": "CANON",
       "scope": "VISUAL_IDENTITY",
-      "asset_path": "production/characters/marat_bekenov/MARAT_BEKENOV_MASTER_CHARACTER_SHEET.png",
+      "asset_path": "production/characters/marat_bekenov/MARAT_BEKENOV_MASTER_CHARACTER_SHEET.jpg",
       "source_paths": [
         "characters/MARAT_BEKENOV.md",
         "production/characters/marat_bekenov/README.md"
