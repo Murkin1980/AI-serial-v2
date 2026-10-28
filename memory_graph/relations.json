@@ -655,6 +655,18 @@
         "characters/ALINA_IBRAEVA.md",
         "production/characters/alina_ibraeva/CHARACTER.md"
       ]
+    },
+    {
+      "id": "rel.leila.visual_master",
+      "from": "char.e01.cec_sysadmin",
+      "type": "SOURCE_OF_TRUTH_FOR",
+      "to": "asset.leila_magomedova.master_character_sheet",
+      "status": "CANON",
+      "notes": "Approved visual identity master for Leila Magomedova.",
+      "source_paths": [
+        "characters/LEILA_MAGOMEDOVA.md",
+        "production/characters/leila_magomedova/CHARACTER.md"
+      ]
     }
   ]
 }
