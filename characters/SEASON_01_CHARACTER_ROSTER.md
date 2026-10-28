@@ -97,7 +97,7 @@
 
 **Тип:** RECURRING / FUNCTIONAL  
 **Статус:** WORKING  
-**Character sheet:** пока не создан.
+**Character sheet:** `characters/MARAT_BEKENOV.md`.
 
 ### Серии
 - Серия 1 — «Семь минут» — CANON.
