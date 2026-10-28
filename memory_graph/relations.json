@@ -277,7 +277,7 @@
       "from": "char.e01.government_driver",
       "type": "APPEARS_IN",
       "to": "ep.s01e01.seven_minutes",
-      "status": "WORKING_DRAFT",
+      "status": "CANON",
       "source_paths": [
         "development/WORKING_DRAFTS/E01_SECONDARY_CAST_BIBLE.md",
         "episodes/01_SEVEN_MINUTES/SCENE_MAP.md"
@@ -618,6 +618,18 @@
       "source_paths": [
         "characters/ASKHAT_TLEUBAEV.md",
         "production/characters/askhat_tleubaev/README.md"
+      ]
+    },
+    {
+      "id": "rel.viktor.visual_master",
+      "from": "char.e01.government_driver",
+      "type": "SOURCE_OF_TRUTH_FOR",
+      "to": "asset.viktor_kovalev.master_character_sheet",
+      "status": "CANON",
+      "notes": "Approved visual identity master for Viktor Kovalev.",
+      "source_paths": [
+        "characters/VIKTOR_KOVALEV.md",
+        "production/characters/viktor_kovalev/README.md"
       ]
     }
   ]
