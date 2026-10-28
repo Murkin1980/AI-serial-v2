@@ -235,11 +235,19 @@
     {
       "id": "char.e01.presidential_aide",
       "type": "Character",
-      "name": "Помощник президента",
-      "status": "WORKING_DRAFT",
+      "name": "Асхат Тлеубаев",
+      "status": "CANON",
       "source_paths": [
         "development/WORKING_DRAFTS/E01_SECONDARY_CAST_BIBLE.md",
-        "episodes/01_SEVEN_MINUTES/SCENE_MAP.md"
+        "episodes/01_SEVEN_MINUTES/SCENE_MAP.md",
+        "characters/ASKHAT_TLEUBAEV.md",
+        "production/characters/askhat_tleubaev/README.md"
+      ],
+      "age": 44,
+      "role": "Помощник президента / старший сотрудник президентского аппарата",
+      "identity_anchors": [
+        "thin rectangular glasses",
+        "small mole on character's right cheek"
       ]
     },
     {
@@ -566,6 +574,22 @@
       "source_paths": [
         "characters/NURLAN_AKHMETOV.md",
         "production/characters/nurlan_akhmetov/README.md"
+      ]
+    },
+    {
+      "id": "asset.askhat_tleubaev.master_character_sheet",
+      "type": "Asset",
+      "name": "Askhat Tleubaev Master Character Sheet",
+      "status": "CANON",
+      "scope": "VISUAL_IDENTITY",
+      "asset_path": "production/characters/askhat_tleubaev/ASKHAT_TLEUBAEV_MASTER_CHARACTER_SHEET.jpg",
+      "identity_anchors": [
+        "thin rectangular glasses",
+        "small mole on character's right cheek"
+      ],
+      "source_paths": [
+        "characters/ASKHAT_TLEUBAEV.md",
+        "production/characters/askhat_tleubaev/README.md"
       ]
     }
   ]
