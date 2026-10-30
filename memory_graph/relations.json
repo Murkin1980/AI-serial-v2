@@ -679,6 +679,18 @@
         "characters/YURI_PAK.md",
         "production/characters/yuri_pak/CHARACTER.md"
       ]
+    },
+    {
+      "id": "rel.nezhat.visual_master",
+      "from": "char.e01.regional_journalist",
+      "type": "SOURCE_OF_TRUTH_FOR",
+      "to": "asset.nezhat.master_character_sheet",
+      "status": "CANON",
+      "notes": "Approved visual identity master for Nezhat. Forehead scar is intentional and immutable unless explicitly revised.",
+      "source_paths": [
+        "characters/NEZHAT.md",
+        "production/characters/nezhat/CHARACTER.md"
+      ]
     }
   ]
 }
