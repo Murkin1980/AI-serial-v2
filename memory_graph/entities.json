@@ -289,11 +289,24 @@
     {
       "id": "char.e01.arman_colleague",
       "type": "Character",
-      "name": "Коллега Армана в редакции",
-      "status": "WORKING_DRAFT",
+      "name": "Юрий Пак",
+      "status": "CANON",
       "source_paths": [
         "development/WORKING_DRAFTS/E01_SECONDARY_CAST_BIBLE.md",
-        "episodes/01_SEVEN_MINUTES/SCENE_MAP.md"
+        "episodes/01_SEVEN_MINUTES/SCENE_MAP.md",
+        "characters/YURI_PAK.md",
+        "production/characters/yuri_pak/CHARACTER.md"
+      ],
+      "age": 33,
+      "role": "Коллега Армана / журналист",
+      "identity_anchors": [
+        "Korean Kazakh / Koryo-saram facial identity",
+        "dark-brown eyes",
+        "short black hair with side part",
+        "elongated moderately narrow face",
+        "straight dark eyebrows",
+        "clean-shaven",
+        "restrained slightly skeptical expression"
       ]
     },
     {
@@ -724,6 +737,27 @@
       "source_paths": [
         "characters/LEILA_MAGOMEDOVA.md",
         "production/characters/leila_magomedova/CHARACTER.md"
+      ]
+    },
+    {
+      "id": "asset.yuri_pak.master_character_sheet",
+      "type": "Asset",
+      "name": "Yuri Pak Master Character Sheet",
+      "status": "CANON",
+      "scope": "VISUAL_IDENTITY",
+      "asset_path": "production/characters/yuri_pak/YURI_PAK_MASTER_CHARACTER_SHEET.jpg",
+      "identity_anchors": [
+        "Korean Kazakh / Koryo-saram facial identity",
+        "dark-brown eyes",
+        "short black hair with side part",
+        "elongated moderately narrow face",
+        "straight dark eyebrows",
+        "clean-shaven",
+        "restrained slightly skeptical expression"
+      ],
+      "source_paths": [
+        "characters/YURI_PAK.md",
+        "production/characters/yuri_pak/CHARACTER.md"
       ]
     }
   ]
