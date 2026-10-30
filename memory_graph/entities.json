@@ -374,11 +374,24 @@
     {
       "id": "char.e01.regional_journalist",
       "type": "Character",
-      "name": "Региональный журналист",
-      "status": "WORKING_DRAFT",
+      "name": "Нежат",
+      "status": "CANON",
       "source_paths": [
         "development/WORKING_DRAFTS/E01_SECONDARY_CAST_BIBLE.md",
-        "episodes/01_SEVEN_MINUTES/SCENE_MAP.md"
+        "episodes/01_SEVEN_MINUTES/SCENE_MAP.md",
+        "characters/NEZHAT.md",
+        "production/characters/nezhat/CHARACTER.md"
+      ],
+      "age": 40,
+      "role": "Региональный журналист",
+      "identity_anchors": [
+        "Uyghur facial identity",
+        "dark-brown observant eyes",
+        "short dark hair",
+        "moderately receding hairline",
+        "oval / slightly elongated face",
+        "calm investigative expression",
+        "small old scar on anatomical right side of forehead"
       ]
     },
     {
@@ -758,6 +771,26 @@
       "source_paths": [
         "characters/YURI_PAK.md",
         "production/characters/yuri_pak/CHARACTER.md"
+      ]
+    },
+    {
+      "id": "asset.nezhat.master_character_sheet",
+      "type": "Asset",
+      "name": "Nezhat Master Character Sheet",
+      "status": "CANON",
+      "scope": "VISUAL_IDENTITY",
+      "asset_path": "production/characters/nezhat/NEZHAT_MASTER_CHARACTER_SHEET.jpg",
+      "identity_anchors": [
+        "Uyghur facial identity",
+        "dark-brown observant eyes",
+        "short dark hair",
+        "moderately receding hairline",
+        "oval / slightly elongated face",
+        "small old scar on anatomical right side of forehead"
+      ],
+      "source_paths": [
+        "characters/NEZHAT.md",
+        "production/characters/nezhat/CHARACTER.md"
       ]
     }
   ]
