@@ -667,6 +667,18 @@
         "characters/LEILA_MAGOMEDOVA.md",
         "production/characters/leila_magomedova/CHARACTER.md"
       ]
+    },
+    {
+      "id": "rel.yuri.visual_master",
+      "from": "char.e01.arman_colleague",
+      "type": "SOURCE_OF_TRUTH_FOR",
+      "to": "asset.yuri_pak.master_character_sheet",
+      "status": "CANON",
+      "notes": "Approved visual identity master for Yuri Pak.",
+      "source_paths": [
+        "characters/YURI_PAK.md",
+        "production/characters/yuri_pak/CHARACTER.md"
+      ]
     }
   ]
 }
