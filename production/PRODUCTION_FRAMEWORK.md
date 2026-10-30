@@ -879,3 +879,23 @@ A character visual asset is not considered production-complete until its folder 
 
 The root `characters/*.md` dossier remains the canonical narrative source.
 The production-side `CHARACTER.md` is the colocated production copy used by image/video generation pipelines.
+
+
+## Automatic Approved-Character Registration Rule
+
+When the owner submits a character sheet and the production review verdict is **APPROVED**, registration is automatic.
+
+No separate “фиксируй” command is required.
+
+Immediately after APPROVED:
+1. create or update the canonical dossier under `characters/`;
+2. create/update `production/characters/<slug>/README.md`;
+3. create/update colocated `production/characters/<slug>/CHARACTER.md`;
+4. reserve or synchronize the stable `*_MASTER_CHARACTER_SHEET.*` path;
+5. register hard identity / costume / prop anchors;
+6. update `production/E01_ASSET_MANIFEST.md` or the relevant episode manifest;
+7. update `memory_graph/entities.json`;
+8. update `memory_graph/relations.json`;
+9. if the binary was manually uploaded under a temporary filename, rename it to the stable master filename as soon as it appears in the folder.
+
+**APPROVED = register immediately.**
