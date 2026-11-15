@@ -1,34 +1,30 @@
-# AI Serial Studio — current release state
+# AI Serial Studio deployment
 
-Decision: EXTEND_EXISTING. This folder remains a read-only, dependency-free static UI in PR #1.
+Decision: EXTEND_EXISTING. Target: `studio.salamat-mebel.kz` on Cloudflare. This site is private to approved Google email addresses; the repository remains the source of truth.
 
-## Data contract
+## Architecture
 
-`index.html` embeds a reviewed snapshot of the private repository at commit `24b40c2b423bc22870af31504a0063d69e378931` (15 November 2026). Character cards are included only when a production profile exists, explicitly says APPROVED VISUAL MASTER, and the master image exists at that commit. Links point to that immutable commit. Episode states distinguish the canonical pilot from canon concepts; a screenplay draft is only a linked private file. Missing video and shot artifacts are reported as unconfirmed, never given invented completion percentages.
+- `studio/index.html` contains a reviewed snapshot of repository commit `24b40c2b423bc22870af31504a0063d69e378931`.
+- Twelve approved master sheets are included under `studio/assets/`. Draft scripts are not embedded.
+- `studio/worker.js` checks a signed Cloudflare Access JWT before serving **any** asset or API route. It checks the Access audience, issuer, signature, expiry, and owner email before allowing access management.
+- `wrangler.json` uses `run_worker_first: true` and disables `workers.dev` and preview URLs. Deploy only after Google IdP and owner policy are active.
+- Cloudflare Access app `AI Serial Studio`: `f151ca99-d59f-4d88-ab78-b758fb380c1d`; audience is set in Wrangler. Its policy list is currently empty, so access is denied.
+- Reusable allow policy `AI Serial Studio — approved Google accounts`: `d93d489f-b277-47ec-96ad-0d722520bccd`; initial owner `muriktl@gmail.com`.
 
-This is a snapshot, not live sync. After approved material changes, regenerate and review the snapshot, then deploy successfully. The dashboard must show the new commit before claiming freshness.
+## Remaining one-time credentials
 
-## Security and deployment gate
+1. Create a Google OAuth **Web application** client. Authorized origin: `https://winter-silence-e8b7.cloudflareaccess.com`. Redirect URI: `https://winter-silence-e8b7.cloudflareaccess.com/cdn-cgi/access/callback`. Add it to Cloudflare Zero Trust as a Google identity provider. Do not put the client secret in Git or chat.
+2. Restrict the Studio Access app to that Google IdP and attach the reusable allow policy. Do not attach a public/bypass rule.
+3. Create a Cloudflare account-scoped API token with `Access: Apps and Policies Write`; bind it to this Worker only as the encrypted secret `CF_ACCESS_POLICY_TOKEN`. The connector currently lacks token-management permission. This permission is broader than a single policy; the Worker limits itself in code to the fixed policy ID, but token custody matters. Never put its value in the browser or repository.
+4. Deploy the Worker plus static assets from this branch. Configure custom domain `studio.salamat-mebel.kz`. No DNS record currently exists. Do not enable an alternate public Pages URL.
 
-The repository is private. GitHub blob URLs require a signed-in account with repository access; direct image rendering from those URLs is not a working public media solution. Do not publish this HTML to an open Pages URL: even names, roles, episode labels and file paths embedded in it become public. The existing Cloudflare account has other Pages and Workers resources, but no AI Serial Studio project. Do not reuse unrelated business sites or assume a production domain.
+## Owner workflow
 
-For an owner-only mobile site, configure Cloudflare Access on the entire deployment (including preview and static assets), test from a signed-out Android browser, then deploy the reviewed `studio/` output. A private repo and unguessable preview URL are not access controls. If an open expert demo is required, create an explicit owner-approved public allowlist and export only selected material into a separate build output. Never include unpublished scripts, working drafts, or private image bytes by default.
+Owner signs in with Google, opens **Доступ**, enters an exact Google email, and clicks **Разрешить**. The Worker checks the owner's signed Access identity and updates only the fixed reusable Cloudflare policy. A visitor with any other address receives no site access. Removing an email prevents future sign-ins; revoke existing application tokens for immediate termination if needed. The account policy, not a separate database, is the access source of truth.
 
-## Next implementation gates
+## Release checks
 
-- Add a build-time generator and CI deployment trigger after the access policy and publication allowlist are agreed; fail the build on unknown status or missing approved files.
-- To render Character Sheets inside the UI, copy only explicitly cleared images into the protected build output. Keep their original file and commit links.
-- Add scene-level shot manifests, storyboard, video, review and editing states when real artifacts exist. Large video should use the agreed external storage with immutable pointers in Git.
-- Preserve the separate `development/WORKING_DRAFTS` promotion workflow; no UI action may silently write canon.
-
-## Local review
-
-Serve `studio/` with a static HTTP server or open `index.html`. Check narrow Android viewport and desktop, every pinned GitHub link, the embedded manifest's commit, and that no secrets or full private screenplay text are present. A successful local render is not a published release.
-
-## Selected owner access (15 November 2026)
-
-Target custom domain: `studio.salamat-mebel.kz` (the active Cloudflare zone is `salamat-mebel.kz`).
-
-Owner selected Google-account sign-in through Cloudflare Access. The account currently has only a one-time-PIN identity provider; a Google IdP must be configured with an OAuth Web application client. Google OAuth authorized JavaScript origin: `https://winter-silence-e8b7.cloudflareaccess.com`; redirect URI: `https://winter-silence-e8b7.cloudflareaccess.com/cdn-cgi/access/callback`. Store the client secret only in Google/Cloudflare, never in Git or a chat message. Limit the Access allow policy to named owner emails (the existing MCC owner policy uses `muriktl@gmail.com`), then add other viewers explicitly.
-
-Before uploading the private snapshot, protect the production `ai-serial-studio.pages.dev`, all preview/commit aliases and the custom hostname, or use an architecture that has no unprotected alternate origin. A protected custom hostname alone does not protect the Pages default URL. Test signed out, then test a permitted Google account and a non-permitted account. Do not claim the site is live until those checks pass.
+- A signed-out request to the custom domain, assets, API and any alternate hostname must not return site content.
+- The owner Google account can load images and add/remove a test address. A different allowed Google account can view, but cannot use the admin API. An unlisted account is denied.
+- Confirm the expected commit, all 12 images, GitHub links, Android and desktop layout, and a successful deployment. No live URL is claimed until these pass.
+- The embedded snapshot must be regenerated and reviewed after approved repository changes; no automatic freshness is claimed.
