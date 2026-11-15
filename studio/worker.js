@@ -35,21 +35,9 @@ async function identity(request, aud) {
     return valid && typeof claims.email === 'string' ? claims.email.toLowerCase() : null;
   } catch { return null; }
 }
-async function policy(env) {
-  if (!env.CF_ACCESS_POLICY_TOKEN || !env.CF_ACCOUNT_ID) throw Error('Admin API is not configured');
-  const url = 'https://api.cloudflare.com/client/v4/accounts/' + env.CF_ACCOUNT_ID + '/access/policies/' + POLICY;
-  const headers = { Authorization: 'Bearer ' + env.CF_ACCESS_POLICY_TOKEN, 'Content-Type': 'application/json' };
-  const response = await fetch(url, { headers });
-  const data = await response.json();
-  if (!response.ok || !data.success || data.result.id !== POLICY) throw Error('Could not read access policy');
-  return { url, headers, value: data.result };
-}
-function addresses(value) {
-  if (value.decision !== 'allow' || !Array.isArray(value.include) ||
-      value.include.some(x => !x.email || Object.keys(x).length !== 1 || !EMAIL.test(x.email.email))) {
-    throw Error('Unexpected policy shape; refusing to change it');
-  }
-  return [...new Set(value.include.map(x => x.email.email.toLowerCase()))];
+async function listEmails(env) {
+  const result = await env.ALLOWLIST.list({ prefix: 'allow:', limit: 1000 });
+  return result.keys.map(x => x.name.slice(6)).sort();
 }
 export default {
   async fetch(request, env) {
@@ -58,36 +46,33 @@ export default {
     try { email = await identity(request, env.ACCESS_AUD); }
     catch { return json({ error: 'Authentication unavailable' }, 503); }
     if (!email) return json({ error: 'Google sign-in required' }, 401);
-    if (url.pathname !== '/api/access') return env.ASSETS.fetch(request);
-    if (email !== OWNER) return json({ error: 'Owner access required' }, 403);
-    if (!['GET', 'POST', 'DELETE'].includes(request.method)) return json({ error: 'Method not allowed' }, 405);
-    if (request.method !== 'GET' &&
-      (request.headers.get('Origin') !== 'https://studio.salamat-mebel.kz' ||
-       !request.headers.get('Content-Type')?.startsWith('application/json'))) {
-      return json({ error: 'Invalid request origin or content type' }, 403);
-    }
     try {
-      const { url: endpoint, headers, value } = await policy(env);
-      const current = addresses(value);
-      if (request.method === 'GET') return json({ owner: OWNER, emails: current.sort() });
+      const allowed = email === OWNER || await env.ALLOWLIST.get('allow:' + email);
+      if (!allowed) return json({ error: 'Address is not approved' }, 403);
+      if (url.pathname !== '/api/access') {
+        if (!['GET', 'HEAD'].includes(request.method)) return json({ error: 'Method not allowed' }, 405);
+        return env.ASSETS.fetch(request);
+      }
+      if (email !== OWNER) return json({ error: 'Owner access required' }, 403);
+      if (!['GET', 'POST', 'DELETE'].includes(request.method)) return json({ error: 'Method not allowed' }, 405);
+      if (request.method !== 'GET' &&
+        (request.headers.get('Origin') !== 'https://studio.salamat-mebel.kz' ||
+         !request.headers.get('Content-Type')?.startsWith('application/json'))) {
+        return json({ error: 'Invalid request origin or content type' }, 403);
+      }
+      if (request.method === 'GET') return json({ owner: OWNER, emails: await listEmails(env) });
       const input = await request.json();
       const target = typeof input.email === 'string' ? input.email.trim().toLowerCase() : '';
       if (!EMAIL.test(target) || target.length > 254) return json({ error: 'Invalid email' }, 400);
       if (target === OWNER && request.method === 'DELETE') return json({ error: 'Owner cannot be removed' }, 400);
-      let next;
-      if (request.method === 'POST') next = [...new Set([...current, target])];
-      else next = current.filter(x => x !== target);
-      if (next.length > 100) return json({ error: 'Email list limit reached' }, 400);
-      if (next.length === current.length && next.every(x => current.includes(x))) return json({ owner: OWNER, emails: current.sort() });
-      const updated = await fetch(endpoint, { method: 'PUT', headers, body: JSON.stringify({
-        name: value.name, decision: 'allow', include: next.map(x => ({ email: { email: x } })),
-        session_duration: value.session_duration || '24h'
-      }) });
-      const result = await updated.json();
-      if (!updated.ok || !result.success || result.result.id !== POLICY) throw Error('Could not update access policy');
-      return json({ owner: OWNER, emails: addresses(result.result).sort() });
-    } catch (err) {
-      return json({ error: err.message || 'Access management unavailable' }, 503);
+      if (request.method === 'POST') {
+        const all = await listEmails(env);
+        if (!all.includes(target) && all.length >= 100) return json({ error: 'Email list limit reached' }, 400);
+        await env.ALLOWLIST.put('allow:' + target, 'approved');
+      } else await env.ALLOWLIST.delete('allow:' + target);
+      return json({ owner: OWNER, emails: await listEmails(env) });
+    } catch {
+      return json({ error: 'Access management unavailable' }, 503);
     }
   }
 };
