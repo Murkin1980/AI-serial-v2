@@ -24,3 +24,11 @@ For an owner-only mobile site, configure Cloudflare Access on the entire deploym
 ## Local review
 
 Serve `studio/` with a static HTTP server or open `index.html`. Check narrow Android viewport and desktop, every pinned GitHub link, the embedded manifest's commit, and that no secrets or full private screenplay text are present. A successful local render is not a published release.
+
+## Selected owner access (15 November 2026)
+
+Target custom domain: `studio.salamat-mebel.kz` (the active Cloudflare zone is `salamat-mebel.kz`).
+
+Owner selected Google-account sign-in through Cloudflare Access. The account currently has only a one-time-PIN identity provider; a Google IdP must be configured with an OAuth Web application client. Google OAuth authorized JavaScript origin: `https://winter-silence-e8b7.cloudflareaccess.com`; redirect URI: `https://winter-silence-e8b7.cloudflareaccess.com/cdn-cgi/access/callback`. Store the client secret only in Google/Cloudflare, never in Git or a chat message. Limit the Access allow policy to named owner emails (the existing MCC owner policy uses `muriktl@gmail.com`), then add other viewers explicitly.
+
+Before uploading the private snapshot, protect the production `ai-serial-studio.pages.dev`, all preview/commit aliases and the custom hostname, or use an architecture that has no unprotected alternate origin. A protected custom hostname alone does not protect the Pages default URL. Test signed out, then test a permitted Google account and a non-permitted account. Do not claim the site is live until those checks pass.
