@@ -12,5 +12,11 @@
   "vars": {
     "CF_ACCOUNT_ID": "ca7e89e2e4e294af2c7db130838cf0e0",
     "ACCESS_AUD": "af220965e99434dc0381cdc85e26d8502cbb72f9dcefd3c350900ea46a2e075d"
-  }
+  },
+  "kv_namespaces": [
+    {
+      "binding": "ALLOWLIST",
+      "id": "17e24b63ee644291903b20f532683eb0"
+    }
+  ]
 }
