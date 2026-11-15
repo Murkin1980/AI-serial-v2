@@ -1,30 +1,23 @@
 # AI Serial Studio deployment
 
-Decision: EXTEND_EXISTING. Target: `studio.salamat-mebel.kz` on Cloudflare. This site is private to approved Google email addresses; the repository remains the source of truth.
+Decision: EXTEND_EXISTING. Target `studio.salamat-mebel.kz`, Cloudflare Worker with protected static assets.
 
-## Architecture
+## Architecture and data
 
-- `studio/index.html` contains a reviewed snapshot of repository commit `24b40c2b423bc22870af31504a0063d69e378931`.
-- Twelve approved master sheets are included under `studio/assets/`. Draft scripts are not embedded.
-- `studio/worker.js` checks a signed Cloudflare Access JWT before serving **any** asset or API route. It checks the Access audience, issuer, signature, expiry, and owner email before allowing access management.
-- `wrangler.json` uses `run_worker_first: true` and disables `workers.dev` and preview URLs. Deploy only after Google IdP and owner policy are active.
-- Cloudflare Access app `AI Serial Studio`: `f151ca99-d59f-4d88-ab78-b758fb380c1d`; audience is set in Wrangler. Its policy list is currently empty, so access is denied.
-- Reusable allow policy `AI Serial Studio — approved Google accounts`: `d93d489f-b277-47ec-96ad-0d722520bccd`; initial owner `muriktl@gmail.com`.
+- The UI is a reviewed GitHub snapshot pinned to `24b40c2b423bc22870af31504a0063d69e378931`. Twelve approved Character Sheets are copied into `studio/assets/`. Draft screenplay bodies are not embedded.
+- `studio/worker.js` validates the Cloudflare Access JWT signature, issuer, audience and expiration before **every** asset and API request. `wrangler.json` sets `run_worker_first: true`, `workers_dev: false`, and `preview_urls: false`. Do not deploy `studio/` as an unprotected Pages site.
+- Google authenticates identity through the Access app `AI Serial Studio` (`f151ca99-d59f-4d88-ab78-b758fb380c1d`). The Worker then checks the dedicated KV allowlist `ai-serial-studio-allowlist` (`17e24b63ee644291903b20f532683eb0`). Only approved exact email addresses can see any site content.
+- Owner `muriktl@gmail.com` alone may call `/api/access` to add/remove emails from the site. The owner cannot remove itself. No Cloudflare account API token is used in the Worker. KV changes may take a short time to propagate globally.
+- The earlier reusable policy `AI Serial Studio — approved Google accounts` is not attached and no longer controls Studio access. It can be retired after release review.
 
-## Remaining one-time credentials
+## Remaining Google setup
 
-1. Create a Google OAuth **Web application** client. Authorized origin: `https://winter-silence-e8b7.cloudflareaccess.com`. Redirect URI: `https://winter-silence-e8b7.cloudflareaccess.com/cdn-cgi/access/callback`. Add it to Cloudflare Zero Trust as a Google identity provider. Do not put the client secret in Git or chat.
-2. Restrict the Studio Access app to that Google IdP and attach the reusable allow policy. Do not attach a public/bypass rule.
-3. Create a Cloudflare account-scoped API token with `Access: Apps and Policies Write`; bind it to this Worker only as the encrypted secret `CF_ACCESS_POLICY_TOKEN`. The connector currently lacks token-management permission. This permission is broader than a single policy; the Worker limits itself in code to the fixed policy ID, but token custody matters. Never put its value in the browser or repository.
-4. Deploy the Worker plus static assets from this branch. Configure custom domain `studio.salamat-mebel.kz`. No DNS record currently exists. Do not enable an alternate public Pages URL.
+The Cloudflare account currently has only One-Time PIN, not the Google identity provider. In Google Cloud create an OAuth Web application client with origin `https://winter-silence-e8b7.cloudflareaccess.com` and redirect `https://winter-silence-e8b7.cloudflareaccess.com/cdn-cgi/access/callback`. Add the client ID and secret **directly** in Cloudflare Zero Trust → Integrations → Identity providers → Google. Never place the client secret in Git or chat.
 
-## Owner workflow
+Then configure the Studio Access app to allow an authenticated Google identity (Google as its **only** IdP). The Worker allowlist remains the final per-email gate. The Access app currently has no policy, so it denies everyone. Do not attach an email-code provider or bypass policy.
 
-Owner signs in with Google, opens **Доступ**, enters an exact Google email, and clicks **Разрешить**. The Worker checks the owner's signed Access identity and updates only the fixed reusable Cloudflare policy. A visitor with any other address receives no site access. Removing an email prevents future sign-ins; revoke existing application tokens for immediate termination if needed. The account policy, not a separate database, is the access source of truth.
+## Release
 
-## Release checks
+Deploy the Worker and its `studio/` assets from this branch, bind the existing KV namespace, then attach the custom domain `studio.salamat-mebel.kz`. No DNS record exists yet. Keep workers.dev and preview routes disabled. Test signed-out and unapproved Google accounts on the root, an image and `/api/access`; all must be denied. Test an approved viewer (site only) and owner (site plus add/remove). Verify Android and desktop rendering, 12 images and pinned GitHub links.
 
-- A signed-out request to the custom domain, assets, API and any alternate hostname must not return site content.
-- The owner Google account can load images and add/remove a test address. A different allowed Google account can view, but cannot use the admin API. An unlisted account is denied.
-- Confirm the expected commit, all 12 images, GitHub links, Android and desktop layout, and a successful deployment. No live URL is claimed until these pass.
-- The embedded snapshot must be regenerated and reviewed after approved repository changes; no automatic freshness is claimed.
+Do not claim deployment or freshness until successful live checks. The static GitHub snapshot requires explicit regeneration after approved content changes.
