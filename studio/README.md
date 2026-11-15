@@ -1,36 +1,11 @@
-# AI Serial Studio — scaffold
+# AI Serial Studio
 
-Status: EXPERIMENT / UI SCAFFOLD. Decision: EXTEND_EXISTING.
+Protected read-only production dashboard for AI Serial in the existing private repository. The owner-only **Доступ** section manages the Cloudflare Access email allowlist. GitHub remains the source of canon.
 
-Private editorial workspace for AI Serial, maintained in the existing `AI-serial-v2` repository. This folder is an isolated static, dependency-free prototype. It does **not** write canon or store authoritative scripts.
+## Current state
 
-## Run locally
-Open `studio/index.html` in a modern browser, or serve the folder with `python -m http.server 8000 -d studio`.
+The dashboard indexes 14 character profiles, including 12 approved visual masters displayed as local protected assets, plus three documented episodes and pinned GitHub source links. It separates confirmed production states from missing artifacts and does not invent readiness percentages.
 
-## Sections
-- Overview / season and episode cards
-- Screenplays and scenes
-- Storyboards (placeholder frames)
-- Characters
-- Branching historical timeline
-- Memory graph
-- Visual references
-- Brainstorm inbox
+`studio/index.html` is a static snapshot. `studio/worker.js` gates every request and provides the owner-only allowlist API. See [DEPLOYMENT.md](DEPLOYMENT.md) for required Google IdP and API-token configuration before deployment.
 
-## Content contract
-- Source of truth: `../AI_SERIAL_BIBLE.md` and `../SEASON_01_CONCEPT.md`, relevant episode scripts and docs.
-- Identity and relationships: `../memory_graph/entities.json`, `../memory_graph/relations.json`.
-- Draft content may never silently promote to CANON.
-- Stage 1 is read-only demonstration and uses a small embedded manifest; it must not be confused with live repo synchronization.
-- Later content adapter may import GitHub Markdown/JSON during build into a static manifest; writes require an explicit editorial workflow, review, and permission gate.
-- No secrets or personal data in static bundles.
-
-## Cloudflare
-**No new repository required.** Use a Cloudflare Pages project (or Worker static assets) tied to this existing GitHub repository, project root `studio`, output directory `.`, no build command (static HTML). For preview from this branch, configure branch preview deployments; do not enable public production deployment with unreleased materials until access control is verified. Repository privacy does not make a deployed URL private. Prefer Cloudflare Access at the site edge before uploading scripts/visuals.
-
-## Acceptance before deploy
-- Mobile readability >= 16px body, accessible navigation
-- No credentials or draft scripts exposed publicly
-- Access control verified using a signed-out browser
-- Draft/CANON states explicitly shown
-- Preview smoke tests on mobile/desktop
+Do not serve `studio/` through an unprotected static host: the HTML and image files are private project material.
