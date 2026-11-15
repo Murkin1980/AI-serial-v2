@@ -1,28 +1,26 @@
-# Studio deployment decision — public expert demo
+# AI Serial Studio — current release state
 
-Decision: EXTEND_EXISTING, no new GitHub repository.
+Decision: EXTEND_EXISTING. This folder remains a read-only, dependency-free static UI in PR #1.
 
-## Two separate surfaces
-1. **Public read-only demo:** `studio/` — open to invited experts by ordinary URL, without login. The URL may be forwarded or indexed, so treat everything included as public.
-2. **Private editorial source:** main repository files (screenplays, brainstorm drafts, working assets, memory graph); never served by the public site without explicit selection and review.
+## Data contract
 
-## Cloudflare
-Use Cloudflare Pages (or Worker static assets) connected to existing `AI-serial-v2` repository.
-- Root: `studio`
-- Build command: none
-- Output: `.`
-- Preview branch: `feature/ai-serial-studio-scaffold`
-- No Cloudflare Access on the **public demo**, per project-owner preference.
-- Avoid deploying entire repository as web root. Publish only reviewed assets in `studio/`.
-- Domain is undecided. Production deployment is separate from GitHub PR and requires configured Cloudflare project.
+`index.html` embeds a reviewed snapshot of the private repository at commit `24b40c2b423bc22870af31504a0063d69e378931` (15 November 2026). Character cards are included only when a production profile exists, explicitly says APPROVED VISUAL MASTER, and the master image exists at that commit. Links point to that immutable commit. Episode states distinguish the canonical pilot from canon concepts; a screenplay draft is only a linked private file. Missing video and shot artifacts are reported as unconfirmed, never given invented completion percentages.
 
-## Publish checklist
-- Public content allowlist: project introduction, season overview, approved public synopses, explicitly approved character cards, selected storyboard samples, and historical branching concept.
-- Do not expose full scripts, unpublished ideas, private comments, source markdown or raw memory graph by default.
-- Review metadata, thumbnails, assets, paths and client-side JavaScript for leaks.
-- No GitHub tokens, internal URLs or private source paths accessible through client-side requests.
-- Validate public site from signed-out mobile browser.
-- Optional expert feedback: start with a public contact channel or form only after spam/privacy safeguards; do not expose write APIs for canon.
-- Publish content from approved snapshots, not automatic raw GitHub synchronization.
+This is a snapshot, not live sync. After approved material changes, regenerate and review the snapshot, then deploy successfully. The dashboard must show the new commit before claiming freshness.
 
-Current scaffold: static navigation prototype with sample/placeholder cards; no database and no actual feedback collection.
+## Security and deployment gate
+
+The repository is private. GitHub blob URLs require a signed-in account with repository access; direct image rendering from those URLs is not a working public media solution. Do not publish this HTML to an open Pages URL: even names, roles, episode labels and file paths embedded in it become public. The existing Cloudflare account has other Pages and Workers resources, but no AI Serial Studio project. Do not reuse unrelated business sites or assume a production domain.
+
+For an owner-only mobile site, configure Cloudflare Access on the entire deployment (including preview and static assets), test from a signed-out Android browser, then deploy the reviewed `studio/` output. A private repo and unguessable preview URL are not access controls. If an open expert demo is required, create an explicit owner-approved public allowlist and export only selected material into a separate build output. Never include unpublished scripts, working drafts, or private image bytes by default.
+
+## Next implementation gates
+
+- Add a build-time generator and CI deployment trigger after the access policy and publication allowlist are agreed; fail the build on unknown status or missing approved files.
+- To render Character Sheets inside the UI, copy only explicitly cleared images into the protected build output. Keep their original file and commit links.
+- Add scene-level shot manifests, storyboard, video, review and editing states when real artifacts exist. Large video should use the agreed external storage with immutable pointers in Git.
+- Preserve the separate `development/WORKING_DRAFTS` promotion workflow; no UI action may silently write canon.
+
+## Local review
+
+Serve `studio/` with a static HTTP server or open `index.html`. Check narrow Android viewport and desktop, every pinned GitHub link, the embedded manifest's commit, and that no secrets or full private screenplay text are present. A successful local render is not a published release.
