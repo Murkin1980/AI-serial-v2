@@ -1,0 +1,15 @@
+{
+  "name": "ai-serial-studio",
+  "main": "studio/worker.js",
+  "compatibility_date": "2026-11-15",
+  "workers_dev": false,
+  "preview_urls": false,
+  "assets": {
+    "directory": "studio",
+    "binding": "ASSETS",
+    "run_worker_first": true
+  },
+  "vars": {
+    "CF_ACCOUNT_ID": "ca7e89e2e4e294af2c7db130838cf0e0"
+  }
+}
