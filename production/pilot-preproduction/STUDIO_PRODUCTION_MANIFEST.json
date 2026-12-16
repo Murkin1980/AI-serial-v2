@@ -1,0 +1,1869 @@
+{
+  "schema_version": "1.0",
+  "checkpoint": "CP-D08",
+  "commit": "352f2ce81303f54220692ade1e8e3b42beb5707f",
+  "episode": "E01 — Семь минут",
+  "episode_status": "CANON",
+  "title": "AI SERIAL — Pilot Director Preproduction Manifest",
+  "description": "Machine-readable manifest for future display in the existing AI Serial Studio. Prepared against the existing Studio manifest contract; does NOT change the site interface and no deployment performed.",
+  "scenes": [
+    {
+      "scene_id": "E01-S001",
+      "act": "TEASER",
+      "time": "07:43",
+      "location": "Правительственный комплекс, Astana / автомобиль",
+      "characters": "помощник президента (Асхат Тлеубаев), водитель (Виктор Ковалёв)",
+      "dramatic_function": "ввести документ, маршрут, обычное рабочее утро; первое микрорешение — изменить маршрут",
+      "status": "BREAKDOWN_COMPLETE",
+      "segments": [
+        {
+          "segment_id": "E01-S001-SH01",
+          "shot_id": "E01-S001-SH01",
+          "shot_type": "establishing",
+          "duration_seconds": 14,
+          "location": "Правительственный комплекс, Astana / автомобиль",
+          "characters": "помощник президента (Асхат Тлеубаев), водитель (Виктор Ковалёв)",
+          "action": "Служебная дверь открывается; помощник с папкой выходит к чёрному Mercedes; садится на заднее сиденье",
+          "dialogue": "",
+          "camera_movement": "static",
+          "status": "READY_FOR_PRODUCTION",
+          "executor": "Arena (preproduction) / video generation pipeline"
+        },
+        {
+          "segment_id": "E01-S001-SH02",
+          "shot_id": "E01-S001-SH02",
+          "shot_type": "medium",
+          "duration_seconds": 12,
+          "location": "Правительственный комплекс, Astana / автомобиль",
+          "characters": "помощник президента (Асхат Тлеубаев), водитель (Виктор Ковалёв)",
+          "action": "Телефон звонит; помощник отвечает, слушает, говорит «Да», «Понял»; кладёт телефон; говорит водителю «Через старый мост»; водитель: «Там пробка»; помощник повторяет",
+          "dialogue": "«Да.» / «Понял.» / «Через старый мост.» / «Там пробка.»",
+          "camera_movement": "static",
+          "status": "READY_FOR_PRODUCTION",
+          "executor": "Arena (preproduction) / video generation pipeline"
+        }
+      ]
+    },
+    {
+      "scene_id": "E01-S002",
+      "act": "TEASER",
+      "time": "07:51",
+      "location": "Перекрёсток на маршруте через старый мост",
+      "characters": "помощник президента, водитель, водитель белой Lada (Руслан Ибраев), дочь (Алина Ибраева), водитель второго авто",
+      "dramatic_function": "физический butterfly event — лёгкое ДТП, пробка; причина пока не раскрыта",
+      "status": "BREAKDOWN_COMPLETE",
+      "segments": [
+        {
+          "segment_id": "E01-S002-SH01",
+          "shot_id": "E01-S002-SH01",
+          "shot_type": "establishing",
+          "duration_seconds": 10,
+          "location": "Перекрёсток на маршруте через старый мост",
+          "characters": "помощник президента, водитель, водитель белой Lada (Руслан Ибраев), дочь (Алина Ибраева), водитель второго авто",
+          "action": "Утренний поток медленно движется; чёрный Mercedes движется по маршруту через старый мост; часы помощника показывают время",
+          "dialogue": "",
+          "camera_movement": "tracking",
+          "status": "READY_FOR_PRODUCTION",
+          "executor": "Arena (preproduction) / video generation pipeline"
+        },
+        {
+          "segment_id": "E01-S002-SH02",
+          "shot_id": "E01-S002-SH02",
+          "shot_type": "medium",
+          "duration_seconds": 8,
+          "location": "Перекрёсток на маршруте через старый мост",
+          "characters": "помощник президента, водитель, водитель белой Lada (Руслан Ибраев), дочь (Алина Ибраева), водитель второго авто",
+          "action": "Белая Lada оказывается дальше линии; второй автомобиль резко тормозит; лёгкое столкновение; звук удара; машины останавливаются",
+          "dialogue": "",
+          "camera_movement": "static",
+          "status": "READY_FOR_PRODUCTION",
+          "executor": "Arena (preproduction) / video generation pipeline"
+        },
+        {
+          "segment_id": "E01-S002-SH03",
+          "shot_id": "E01-S002-SH03",
+          "shot_type": "close-up",
+          "duration_seconds": 8,
+          "location": "Перекрёсток на маршруте через старый мост",
+          "characters": "помощник президента, водитель, водитель белой Lada (Руслан Ибраев), дочь (Алина Ибраева), водитель второго авто",
+          "action": "Водители выходят и говорят одновременно; поток блокируется; водитель Mercedes оценивает ситуацию; помощник смотрит на часы",
+          "dialogue": "фрагменты разговора участников",
+          "camera_movement": "static",
+          "status": "READY_FOR_PRODUCTION",
+          "executor": "Arena (preproduction) / video generation pipeline"
+        }
+      ]
+    },
+    {
+      "scene_id": "E01-S003",
+      "act": "TEASER",
+      "time": "07:58",
+      "location": "Государственное телевидение, редакционная зона",
+      "characters": "редактор (старший редактор ТВ), сотрудник доставки (за кадром), фоновые сотрудники",
+      "dramatic_function": "документ попадает в новую систему; конверт «ОТКРЫТЬ В 11:45» ложится на стол редактора",
+      "status": "BREAKDOWN_COMPLETE",
+      "segments": [
+        {
+          "segment_id": "E01-S003-SH01",
+          "shot_id": "E01-S003-SH01",
+          "shot_type": "medium",
+          "duration_seconds": 10,
+          "location": "Государственное телевидение, редакционная зона",
+          "characters": "редактор (старший редактор ТВ), сотрудник доставки (за кадром), фоновые сотрудники",
+          "action": "Конверт «ОТКРЫТЬ В 11:45» оказывается на столе редактора; редактор бегло проверяет маркировку",
+          "dialogue": "«Это на эфир.» / «Оставь.»",
+          "camera_movement": "static",
+          "status": "READY_FOR_PRODUCTION",
+          "executor": "Arena (preproduction) / video generation pipeline"
+        },
+        {
+          "segment_id": "E01-S003-SH02",
+          "shot_id": "E01-S003-SH02",
+          "shot_type": "insert",
+          "duration_seconds": 6,
+          "location": "Государственное телевидение, редакционная зона",
+          "characters": "редактор (старший редактор ТВ), сотрудник доставки (за кадром), фоновые сотрудники",
+          "action": "Редактор кладёт конверт на край рабочего стола и возвращается к текущей работе",
+          "dialogue": "",
+          "camera_movement": "static",
+          "status": "READY_FOR_PRODUCTION",
+          "executor": "Arena (preproduction) / video generation pipeline"
+        }
+      ]
+    },
+    {
+      "scene_id": "E01-S004",
+      "act": "TEASER",
+      "time": "08:02",
+      "location": "Государственное телевидение, editorial zone, рабочий стол",
+      "characters": "уборщица (TV cleaner), возможно один фоновый сотрудник далеко в кадре",
+      "dramatic_function": "первое полностью случайное человеческое действие — конверт скользит и падает на пол, кладётся на соседний стол",
+      "status": "BREAKDOWN_COMPLETE",
+      "segments": [
+        {
+          "segment_id": "E01-S004-SH01",
+          "shot_id": "E01-S004-SH01",
+          "shot_type": "medium",
+          "duration_seconds": 12,
+          "location": "Государственное телевидение, editorial zone, рабочий стол",
+          "characters": "уборщица (TV cleaner), возможно один фоновый сотрудник далеко в кадре",
+          "action": "Уборщица протирает край стола, сдвигает стопку бумаг; конверт медленно скользит и падает на пол; она наклоняется, поднимает его",
+          "dialogue": "можно «Ой.» — лучше без слов",
+          "camera_movement": "static",
+          "status": "READY_FOR_PRODUCTION",
+          "executor": "Arena (preproduction) / video generation pipeline"
+        },
+        {
+          "segment_id": "E01-S004-SH02",
+          "shot_id": "E01-S004-SH02",
+          "shot_type": "insert",
+          "duration_seconds": 8,
+          "location": "Государственное телевидение, editorial zone, рабочий стол",
+          "characters": "уборщица (TV cleaner), возможно один фоновый сотрудник далеко в кадре",
+          "action": "Уборщица смотрит, на какой стол положить; не раздумывает; кладёт на соседний стол; продолжает уборку; уходит из кадра",
+          "dialogue": "",
+          "camera_movement": "static",
+          "status": "READY_FOR_PRODUCTION",
+          "executor": "Arena (preproduction) / video generation pipeline"
+        }
+      ]
+    },
+    {
+      "scene_id": "E01-S005",
+      "act": "TEASER",
+      "time": "08:07–08:08",
+      "location": "Государственное телевидение, стол молодого продюсера",
+      "characters": "молодой продюсер (Данияр Нуртаев), фоновые коллеги, голос Армана в конце",
+      "dramatic_function": "информация выходит из закрытого контура; продюсер открывает конверт, читает, звонит Арману",
+      "status": "BREAKDOWN_COMPLETE",
+      "segments": [
+        {
+          "segment_id": "E01-S005-SH01",
+          "shot_id": "E01-S005-SH01",
+          "shot_type": "medium",
+          "duration_seconds": 10,
+          "location": "Государственное телевидение, стол молодого продюсера",
+          "characters": "молодой продюсер (Данияр Нуртаев), фоновые коллеги, голос Армана в конце",
+          "action": "Продюсер замечает конверт на своём столе; берёт его автоматически; видит маркировку «ОТКРЫТЬ В 11:45»; смотрит на текущее время",
+          "dialogue": "",
+          "camera_movement": "static",
+          "status": "READY_FOR_PRODUCTION",
+          "executor": "Arena (preproduction) / video generation pipeline"
+        },
+        {
+          "segment_id": "E01-S005-SH02",
+          "shot_id": "E01-S005-SH02",
+          "shot_type": "close-up",
+          "duration_seconds": 12,
+          "location": "Государственное телевидение, стол молодого продюсера",
+          "characters": "молодой продюсер (Данияр Нуртаев), фоновые коллеги, голос Армана в конце",
+          "action": "Продюсер открывает конверт, достаёт документ; читает заголовок; листает; находит строку «Я принял решение не участвовать...»; замирает, оглядывается",
+          "dialogue": "",
+          "camera_movement": "dolly",
+          "status": "READY_FOR_PRODUCTION",
+          "executor": "Arena (preproduction) / video generation pipeline"
+        },
+        {
+          "segment_id": "E01-S005-SH03",
+          "shot_id": "E01-S005-SH03",
+          "shot_type": "close-up",
+          "duration_seconds": 10,
+          "location": "Государственное телевидение, стол молодого продюсера",
+          "characters": "молодой продюсер (Данияр Нуртаев), фоновые коллеги, голос Армана в конце",
+          "action": "Продюсер проверяет часы; берёт телефон; ищет номер; звонит Арману; говорит очень тихо «Ты только никому»; пауза; «Он уходит»",
+          "dialogue": "«Ты только никому.» / «Он уходит.»",
+          "camera_movement": "static",
+          "status": "READY_FOR_PRODUCTION",
+          "executor": "Arena (preproduction) / video generation pipeline"
+        }
+      ]
+    },
+    {
+      "scene_id": "E01-S006",
+      "act": "TEASER",
+      "time": "08:09",
+      "location": "Алматы, спальня / небольшая квартира Армана",
+      "characters": "Арман Сейтов, голос молодого продюсера",
+      "dramatic_function": "ввод сквозного героя; сон → пробуждение → звонок с новостью; TITLE CARD «СЕМЬ МИНУТ»",
+      "status": "BREAKDOWN_COMPLETE",
+      "segments": [
+        {
+          "segment_id": "E01-S006-SH01",
+          "shot_id": "E01-S006-SH01",
+          "shot_type": "close-up",
+          "duration_seconds": 8,
+          "location": "Алматы, спальня / небольшая квартира Армана",
+          "characters": "Арман Сейтов, голос молодого продюсера",
+          "action": "Телефон звонит/вибрирует; Арман не открывает глаза; находит телефон рукой; сбрасывает звонок; переворачивается",
+          "dialogue": "",
+          "camera_movement": "static",
+          "status": "READY_FOR_PRODUCTION",
+          "executor": "Arena (preproduction) / video generation pipeline"
+        },
+        {
+          "segment_id": "E01-S006-SH02",
+          "shot_id": "E01-S006-SH02",
+          "shot_type": "medium",
+          "duration_seconds": 14,
+          "location": "Алматы, спальня / небольшая квартира Армана",
+          "characters": "Арман Сейтов, голос молодого продюсера",
+          "action": "Телефон звонит снова; Арман раздражённо отвечает «Что?»; слышит «Он уходит»; не понимает «Кто?»; пауза; «Президент»",
+          "dialogue": "«Что?» / «Он уходит.» / «Кто?» / «Президент.»",
+          "camera_movement": "static",
+          "status": "READY_FOR_PRODUCTION",
+          "executor": "Arena (preproduction) / video generation pipeline"
+        },
+        {
+          "segment_id": "E01-S006-SH03",
+          "shot_id": "E01-S006-SH03",
+          "shot_type": "close-up",
+          "duration_seconds": 8,
+          "location": "Алматы, спальня / небольшая квартира Армана",
+          "characters": "Арман Сейтов, голос молодого продюсера",
+          "action": "Арман открывает глаза полностью; смотрит в пустоту; сон исчез; CUT TO TITLE «СЕМЬ МИНУТ»",
+          "dialogue": "",
+          "camera_movement": "push-in",
+          "status": "READY_FOR_PRODUCTION",
+          "executor": "Arena (preproduction) / video generation pipeline"
+        }
+      ]
+    },
+    {
+      "scene_id": "E01-S007",
+      "act": "ACT 1",
+      "time": "08:17",
+      "location": "Алматы, редакция Армана",
+      "characters": "Арман Сейтов, коллеги (Юрий Пак), голоса чиновников по телефону",
+      "dramatic_function": "показать неопределённость информации; проверка источников не даёт подтверждения",
+      "status": "BREAKDOWN_COMPLETE",
+      "segments": [
+        {
+          "segment_id": "E01-S007-SH01",
+          "shot_id": "E01-S007-SH01",
+          "shot_type": "medium",
+          "duration_seconds": 14,
+          "location": "Алматы, редакция Армана",
+          "characters": "Арман Сейтов, коллеги (Юрий Пак), голоса чиновников по телефону",
+          "action": "Арман в редакции проверяет источники; берёт телефоны; коллеги вокруг; разговоры с чиновниками; смех/отключение",
+          "dialogue": "«Не звони мне сегодня.»",
+          "camera_movement": "static",
+          "status": "READY_FOR_PRODUCTION",
+          "executor": "Arena (preproduction) / video generation pipeline"
+        },
+        {
+          "segment_id": "E01-S007-SH02",
+          "shot_id": "E01-S007-SH02",
+          "shot_type": "close-up",
+          "duration_seconds": 8,
+          "location": "Алматы, редакция Армана",
+          "characters": "Арман Сейтов, коллеги (Юрий Пак), голоса чиновников по телефону",
+          "action": "Чиновники отключаются или смеются; Арман остаётся со сомнением; ничего не подтверждается",
+          "dialogue": "",
+          "camera_movement": "static",
+          "status": "READY_FOR_PRODUCTION",
+          "executor": "Arena (preproduction) / video generation pipeline"
+        }
+      ]
+    },
+    {
+      "scene_id": "E01-S008",
+      "act": "ACT 1",
+      "time": "08:43",
+      "location": "Алматы, редакция Армана, рабочее место",
+      "characters": "Арман Сейтов, коллега (Юрий Пак)",
+      "dramatic_function": "первое сознательное решение, ускоряющее историю — публикация заметки",
+      "status": "BREAKDOWN_COMPLETE",
+      "segments": [
+        {
+          "segment_id": "E01-S008-SH01",
+          "shot_id": "E01-S008-SH01",
+          "shot_type": "medium",
+          "duration_seconds": 12,
+          "location": "Алматы, редакция Армана, рабочее место",
+          "characters": "Арман Сейтов, коллега (Юрий Пак)",
+          "action": "Арман за рабочим столом; коллега спрашивает «А если неправда?»; Арман решает; готовит заметку; нажимает кнопку «ОПУБЛИКОВАТЬ»",
+          "dialogue": "«А если неправда?»",
+          "camera_movement": "static",
+          "status": "READY_FOR_PRODUCTION",
+          "executor": "Arena (preproduction) / video generation pipeline"
+        },
+        {
+          "segment_id": "E01-S008-SH02",
+          "shot_id": "E01-S008-SH02",
+          "shot_type": "insert",
+          "duration_seconds": 6,
+          "location": "Алматы, редакция Армана, рабочее место",
+          "characters": "Арман Сейтов, коллега (Юрий Пак)",
+          "action": "Кнопка «ОПУБЛИКОВАТЬ» нажимается; заметка уходит в сеть; визуальный мотив — курсор",
+          "dialogue": "",
+          "camera_movement": "static",
+          "status": "READY_FOR_PRODUCTION",
+          "executor": "Arena (preproduction) / video generation pipeline"
+        }
+      ]
+    },
+    {
+      "scene_id": "E01-S009",
+      "act": "ACT 1",
+      "time": "08:44–08:47",
+      "location": "Алматы, редакция / экран",
+      "characters": "редакционная среда, экран с просмотрами",
+      "dramatic_function": "визуализировать распространение сигнала; рост просмотров",
+      "status": "BREAKDOWN_COMPLETE",
+      "segments": [
+        {
+          "segment_id": "E01-S009-SH01",
+          "shot_id": "E01-S009-SH01",
+          "shot_type": "insert",
+          "duration_seconds": 10,
+          "location": "Алматы, редакция / экран",
+          "characters": "редакционная среда, экран с просмотрами",
+          "action": "На экране новостная страница; счётчик просмотров растёт: 17 → 120 → 1400; редакция вокруг",
+          "dialogue": "графика: 17 → 120 → 1400",
+          "camera_movement": "static",
+          "status": "READY_FOR_PRODUCTION",
+          "executor": "Arena (preproduction) / video generation pipeline"
+        }
+      ]
+    },
+    {
+      "scene_id": "E01-S010",
+      "act": "ACT 1",
+      "time": "08:49",
+      "location": "Астана, ведомственный кабинет (министерство)",
+      "characters": "помощник министра",
+      "dramatic_function": "публикация превращается в действие; чиновники начинают реагировать",
+      "status": "BREAKDOWN_COMPLETE",
+      "segments": [
+        {
+          "segment_id": "E01-S010-SH01",
+          "shot_id": "E01-S010-SH01",
+          "shot_type": "medium",
+          "duration_seconds": 10,
+          "location": "Астана, ведомственный кабинет (министерство)",
+          "characters": "помощник министра",
+          "action": "Помощник министра за столом; открывает новостную страницу; видит публикацию Армана; выражение лица меняется",
+          "dialogue": "«Они уже знают.»",
+          "camera_movement": "static",
+          "status": "READY_FOR_PRODUCTION",
+          "executor": "Arena (preproduction) / video generation pipeline"
+        },
+        {
+          "segment_id": "E01-S010-SH02",
+          "shot_id": "E01-S010-SH02",
+          "shot_type": "close-up",
+          "duration_seconds": 6,
+          "location": "Астана, ведомственный кабинет (министерство)",
+          "characters": "помощник министра",
+          "action": "Помощник министра берёт телефон; начинает действовать",
+          "dialogue": "",
+          "camera_movement": "static",
+          "status": "READY_FOR_PRODUCTION",
+          "executor": "Arena (preproduction) / video generation pipeline"
+        }
+      ]
+    },
+    {
+      "scene_id": "E01-S011",
+      "act": "ACT 1",
+      "time": "08:53",
+      "location": "Астана, кабинет второго министра",
+      "characters": "второй министр",
+      "dramatic_function": "реакция на воображаемую реакцию конкурентов; каждый начинает первым",
+      "status": "BREAKDOWN_COMPLETE",
+      "segments": [
+        {
+          "segment_id": "E01-S011-SH01",
+          "shot_id": "E01-S011-SH01",
+          "shot_type": "medium",
+          "duration_seconds": 10,
+          "location": "Астана, кабинет второго министра",
+          "characters": "второй министр",
+          "action": "Второй министр в своём кабинете; видит или слышит о реакции первого; начинает реагировать",
+          "dialogue": "",
+          "camera_movement": "static",
+          "status": "READY_FOR_PRODUCTION",
+          "executor": "Arena (preproduction) / video generation pipeline"
+        }
+      ]
+    },
+    {
+      "scene_id": "E01-S012",
+      "act": "ACT 2",
+      "time": "09:15",
+      "location": "три разных кабинета/комнаты (министерства)",
+      "characters": "чиновники и сотрудники на трёх неофициальных совещаниях",
+      "dramatic_function": "визуально показать параллельное самоорганизующееся заблуждение",
+      "status": "BREAKDOWN_COMPLETE",
+      "segments": [
+        {
+          "segment_id": "E01-S012-SH01",
+          "shot_id": "E01-S012-SH01",
+          "shot_type": "medium",
+          "duration_seconds": 8,
+          "location": "три разных кабинета/комнаты (министерства)",
+          "characters": "чиновники и сотрудники на трёх неофициальных совещаниях",
+          "action": "Кабинет 1: чиновники обсуждают слух; каждый даёт свою интерпретацию",
+          "dialogue": "фрагменты разговоров",
+          "camera_movement": "static",
+          "status": "READY_FOR_PRODUCTION",
+          "executor": "Arena (preproduction) / video generation pipeline"
+        },
+        {
+          "segment_id": "E01-S012-SH02",
+          "shot_id": "E01-S012-SH02",
+          "shot_type": "medium",
+          "duration_seconds": 8,
+          "location": "три разных кабинета/комнаты (министерства)",
+          "characters": "чиновники и сотрудники на трёх неофициальных совещаниях",
+          "action": "Кабинет 2: другая группа чиновников; та же интерпретация по цепочке",
+          "dialogue": "фрагменты разговоров",
+          "camera_movement": "static",
+          "status": "READY_FOR_PRODUCTION",
+          "executor": "Arena (preproduction) / video generation pipeline"
+        },
+        {
+          "segment_id": "E01-S012-SH03",
+          "shot_id": "E01-S012-SH03",
+          "shot_type": "medium",
+          "duration_seconds": 8,
+          "location": "три разных кабинета/комнаты (министерства)",
+          "characters": "чиновники и сотрудники на трёх неофициальных совещаниях",
+          "action": "Кабинет 3: третья группа; слух нарастает",
+          "dialogue": "фрагменты разговоров",
+          "camera_movement": "static",
+          "status": "READY_FOR_PRODUCTION",
+          "executor": "Arena (preproduction) / video generation pipeline"
+        }
+      ]
+    },
+    {
+      "scene_id": "E01-S013",
+      "act": "ACT 2",
+      "time": "09:37",
+      "location": "кабинет/пространство Бекенова (ранний штаб)",
+      "characters": "Марат Бекенов, голос союзника (Союзник Бекенова)",
+      "dramatic_function": "родить кандидата из неправильного предположения; Бекенов впервые допускает мысль о президентстве",
+      "status": "BREAKDOWN_COMPLETE",
+      "segments": [
+        {
+          "segment_id": "E01-S013-SH01",
+          "shot_id": "E01-S013-SH01",
+          "shot_type": "medium",
+          "duration_seconds": 12,
+          "location": "кабинет/пространство Бекенова (ранний штаб)",
+          "characters": "Марат Бекенов, голос союзника (Союзник Бекенова)",
+          "action": "В кабинете Бекенова звонит телефон; Бекенов отвечает; голос союзника: «Тебя нет в списке»; Бекенов: «В каком списке?»",
+          "dialogue": "«Тебя нет в списке.» / «В каком списке?»",
+          "camera_movement": "static",
+          "status": "READY_FOR_PRODUCTION",
+          "executor": "Arena (preproduction) / video generation pipeline"
+        },
+        {
+          "segment_id": "E01-S013-SH02",
+          "shot_id": "E01-S013-SH02",
+          "shot_type": "close-up",
+          "duration_seconds": 8,
+          "location": "кабинет/пространство Бекенова (ранний штаб)",
+          "characters": "Марат Бекенов, голос союзника (Союзник Бекенова)",
+          "action": "Бекенов кладёт телефон; смотрит в пространство; впервые допускает мысль о президентстве",
+          "dialogue": "",
+          "camera_movement": "static",
+          "status": "READY_FOR_PRODUCTION",
+          "executor": "Arena (preproduction) / video generation pipeline"
+        }
+      ]
+    },
+    {
+      "scene_id": "E01-S014",
+      "act": "ACT 2",
+      "time": "10:04",
+      "location": "Москва, аналитический офис посольства",
+      "characters": "сотрудники посольства / аналитики",
+      "dramatic_function": "локальный слух получает международную легитимность через аналитическую записку",
+      "status": "BREAKDOWN_COMPLETE",
+      "segments": [
+        {
+          "segment_id": "E01-S014-SH01",
+          "shot_id": "E01-S014-SH01",
+          "shot_type": "medium",
+          "duration_seconds": 10,
+          "location": "Москва, аналитический офис посольства",
+          "characters": "сотрудники посольства / аналитики",
+          "action": "Сотрудник посольства/аналитик за столом; передает аналитическую записку «ВЫСОКИЙ ПРИОРИТЕТ»; просмотр документа",
+          "dialogue": "",
+          "camera_movement": "static",
+          "status": "READY_FOR_PRODUCTION",
+          "executor": "Arena (preproduction) / video generation pipeline"
+        }
+      ]
+    },
+    {
+      "scene_id": "E01-S015",
+      "act": "ACT 2",
+      "time": "10:21",
+      "location": "Вашингтон, аналитический офис",
+      "characters": "аналитик",
+      "dramatic_function": "кризис теперь существует уже в двух внешних аналитических системах",
+      "status": "BREAKDOWN_COMPLETE",
+      "segments": [
+        {
+          "segment_id": "E01-S015-SH01",
+          "shot_id": "E01-S015-SH01",
+          "shot_type": "medium",
+          "duration_seconds": 10,
+          "location": "Вашингтон, аналитический офис",
+          "characters": "аналитик",
+          "action": "Аналитик в Вашингтоне за рабочим столом/экраном; фиксирует кризис; voice-over или экран",
+          "dialogue": "",
+          "camera_movement": "static",
+          "status": "READY_FOR_PRODUCTION",
+          "executor": "Arena (preproduction) / video generation pipeline"
+        }
+      ]
+    },
+    {
+      "scene_id": "E01-S016",
+      "act": "ACT 3",
+      "time": "12:00",
+      "location": "телестудия / официальный эфир",
+      "characters": "президент (за кадром/на экране), телевизионная установка",
+      "dramatic_function": "официальное событие подтверждает слух, но уже не контролирует его последствия",
+      "status": "BREAKDOWN_COMPLETE",
+      "segments": [
+        {
+          "segment_id": "E01-S016-SH01",
+          "shot_id": "E01-S016-SH01",
+          "shot_type": "establishing",
+          "duration_seconds": 16,
+          "location": "телестудия / официальный эфир",
+          "characters": "президент (за кадром/на экране), телевизионная установка",
+          "action": "Телестудия: официальный эфир; президент произносит обращение",
+          "dialogue": "«Я принял решение не участвовать в следующих президентских выборах.»",
+          "camera_movement": "static",
+          "status": "READY_FOR_PRODUCTION",
+          "executor": "Arena (preproduction) / video generation pipeline"
+        },
+        {
+          "segment_id": "E01-S016-SH02",
+          "shot_id": "E01-S016-SH02",
+          "shot_type": "medium",
+          "duration_seconds": 8,
+          "location": "телестудия / официальный эфир",
+          "characters": "президент (за кадром/на экране), телевизионная установка",
+          "action": "Официальный кадр обращения; реагирование пространства эфира",
+          "dialogue": "",
+          "camera_movement": "static",
+          "status": "READY_FOR_PRODUCTION",
+          "executor": "Arena (preproduction) / video generation pipeline"
+        }
+      ]
+    },
+    {
+      "scene_id": "E01-S017",
+      "act": "ACT 3",
+      "time": "12:00–12:06",
+      "location": "Алматы, редакция Армана",
+      "characters": "Арман Сейтов, коллега (Юрий Пак)",
+      "dramatic_function": "реакция Армана на официальное заявление; его публикация уже не контролируется",
+      "status": "BREAKDOWN_COMPLETE",
+      "segments": [
+        {
+          "segment_id": "E01-S017-SH01",
+          "shot_id": "E01-S017-SH01",
+          "shot_type": "medium",
+          "duration_seconds": 14,
+          "location": "Алматы, редакция Армана",
+          "characters": "Арман Сейтов, коллега (Юрий Пак)",
+          "action": "В редакции Армана смотрят обращение; коллега: «Ты написал это четыре часа назад»; Арман: «Я не знал»; коллега: «Теперь никто не поверит»",
+          "dialogue": "«Ты написал это четыре часа назад.» / «Я не знал.» / «Теперь никто не поверит.»",
+          "camera_movement": "static",
+          "status": "READY_FOR_PRODUCTION",
+          "executor": "Arena (preproduction) / video generation pipeline"
+        }
+      ]
+    },
+    {
+      "scene_id": "E01-S018",
+      "act": "ACT 3",
+      "time": "12:06",
+      "location": "монтаж: рынки, университет, министерство, банк, редакция, посольство",
+      "characters": "разные люди по стране",
+      "dramatic_function": "сигнал становится массовым поведением; страна начинает звонить",
+      "status": "BREAKDOWN_COMPLETE",
+      "segments": [
+        {
+          "segment_id": "E01-S018-SH01",
+          "shot_id": "E01-S018-SH01",
+          "shot_type": "wide",
+          "duration_seconds": 14,
+          "location": "монтаж: рынки, университет, министерство, банк, редакция, посольство",
+          "characters": "разные люди по стране",
+          "action": "Короткие кадры: рынок, университет, министерство, банк, редакция, посольство; люди звонят, обсуждают, реагируют",
+          "dialogue": "фрагменты реакций",
+          "camera_movement": "montage",
+          "status": "READY_FOR_PRODUCTION",
+          "executor": "Arena (preproduction) / video generation pipeline"
+        }
+      ]
+    },
+    {
+      "scene_id": "E01-S019",
+      "act": "ACT 3",
+      "time": "12:14",
+      "location": "министр финансов / кабинет",
+      "characters": "министр финансов",
+      "dramatic_function": "обычное финансовое действие неверно интерпретируется как бегство капитала",
+      "status": "BREAKDOWN_COMPLETE",
+      "segments": [
+        {
+          "segment_id": "E01-S019-SH01",
+          "shot_id": "E01-S019-SH01",
+          "shot_type": "medium",
+          "duration_seconds": 10,
+          "location": "министр финансов / кабинет",
+          "characters": "министр финансов",
+          "action": "Министр финансов в кабинете; рассматривает плановый платёж; действие обычное, но интерпретируется как бегство капитала",
+          "dialogue": "",
+          "camera_movement": "static",
+          "status": "READY_FOR_PRODUCTION",
+          "executor": "Arena (preproduction) / video generation pipeline"
+        }
+      ]
+    },
+    {
+      "scene_id": "E01-S020",
+      "act": "ACT 3",
+      "time": "12:18",
+      "location": "банк, операционный зал",
+      "characters": "сотрудники банка, посетители",
+      "dramatic_function": "ожидание кризиса создаёт реальный спрос на доллары",
+      "status": "BREAKDOWN_COMPLETE",
+      "segments": [
+        {
+          "segment_id": "E01-S020-SH01",
+          "shot_id": "E01-S020-SH01",
+          "shot_type": "wide",
+          "duration_seconds": 10,
+          "location": "банк, операционный зал",
+          "characters": "сотрудники банка, посетители",
+          "action": "В банке сотрудники и посетители меняют валюту/покупают доллары; обменный курс; ожидание кризиса",
+          "dialogue": "",
+          "camera_movement": "tracking",
+          "status": "READY_FOR_PRODUCTION",
+          "executor": "Arena (preproduction) / video generation pipeline"
+        }
+      ]
+    },
+    {
+      "scene_id": "E01-S021",
+      "act": "ACT 3",
+      "time": "12:31",
+      "location": "новостной канал / телестудия",
+      "characters": "ведущий новостей, гости",
+      "dramatic_function": "следствие снова превращается в причину — новостной канал фиксирует валютный спрос",
+      "status": "BREAKDOWN_COMPLETE",
+      "segments": [
+        {
+          "segment_id": "E01-S021-SH01",
+          "shot_id": "E01-S021-SH01",
+          "shot_type": "medium",
+          "duration_seconds": 10,
+          "location": "новостной канал / телестудия",
+          "characters": "ведущий новостей, гости",
+          "action": "Новостной канал: ведущий за столом; выпуск фиксирует валютный спрос; экран с графиками",
+          "dialogue": "",
+          "camera_movement": "static",
+          "status": "READY_FOR_PRODUCTION",
+          "executor": "Arena (preproduction) / video generation pipeline"
+        }
+      ]
+    },
+    {
+      "scene_id": "E01-S022",
+      "act": "ACT 4",
+      "time": "три дня спустя",
+      "location": "монтаж кампаний / новости / штабы",
+      "characters": "кандидаты, штабы, журналисты",
+      "dramatic_function": "показать ветвление системы; появление Марата Бекенова как кандидата",
+      "status": "BREAKDOWN_COMPLETE",
+      "segments": [
+        {
+          "segment_id": "E01-S022-SH01",
+          "shot_id": "E01-S022-SH01",
+          "shot_type": "wide",
+          "duration_seconds": 14,
+          "location": "монтаж кампаний / новости / штабы",
+          "characters": "кандидаты, штабы, журналисты",
+          "action": "Короткие кадры: штабы кандидатов, новости, митинги; визуальное ветвление системы",
+          "dialogue": "новостные репортажи",
+          "camera_movement": "montage",
+          "status": "READY_FOR_PRODUCTION",
+          "executor": "Arena (preproduction) / video generation pipeline"
+        }
+      ]
+    },
+    {
+      "scene_id": "E01-S023",
+      "act": "ACT 4",
+      "time": "интервью",
+      "location": "телестудия / интервью",
+      "characters": "журналист, Марат Бекенов",
+      "dramatic_function": "интервью Бекенова; зритель знает истинный триггер",
+      "status": "BREAKDOWN_COMPLETE",
+      "segments": [
+        {
+          "segment_id": "E01-S023-SH01",
+          "shot_id": "E01-S023-SH01",
+          "shot_type": "over-the-shoulder",
+          "duration_seconds": 12,
+          "location": "телестудия / интервью",
+          "characters": "журналист, Марат Бекенов",
+          "action": "Журналист спрашивает: «Почему вы решили участвовать?»; Бекенов отвечает: «Потому что страна нуждается в выборе.»",
+          "dialogue": "«Почему вы решили участвовать?» / «Потому что страна нуждается в выборе.»",
+          "camera_movement": "static",
+          "status": "READY_FOR_PRODUCTION",
+          "executor": "Arena (preproduction) / video generation pipeline"
+        }
+      ]
+    },
+    {
+      "scene_id": "E01-S024",
+      "act": "ACT 4",
+      "time": "редакция",
+      "location": "Алматы, редакция Армана",
+      "characters": "Арман Сейтов",
+      "dramatic_function": "разрушить миф о заранее написанном сценарии — «Версия 7» таблицы кандидатов",
+      "status": "BREAKDOWN_COMPLETE",
+      "segments": [
+        {
+          "segment_id": "E01-S024-SH01",
+          "shot_id": "E01-S024-SH01",
+          "shot_type": "medium",
+          "duration_seconds": 12,
+          "location": "Алматы, редакция Армана",
+          "characters": "Арман Сейтов",
+          "action": "Арман за столом с таблицей кандидатов «Версия 7»; ручные правки; смотрит на документ",
+          "dialogue": "",
+          "camera_movement": "static",
+          "status": "READY_FOR_PRODUCTION",
+          "executor": "Arena (preproduction) / video generation pipeline"
+        }
+      ]
+    },
+    {
+      "scene_id": "E01-S025",
+      "act": "ACT 4",
+      "time": "редакция / встреча",
+      "location": "Алматы, редакция Армана / нейтральное пространство",
+      "characters": "Арман Сейтов, старый аппаратчик (Ермек Сарсенов)",
+      "dramatic_function": "сформулировать философию сериала через конфликт взглядов",
+      "status": "BREAKDOWN_COMPLETE",
+      "segments": [
+        {
+          "segment_id": "E01-S025-SH01",
+          "shot_id": "E01-S025-SH01",
+          "shot_type": "medium",
+          "duration_seconds": 16,
+          "location": "Алматы, редакция Армана / нейтральное пространство",
+          "characters": "Арман Сейтов, старый аппаратчик (Ермек Сарсенов)",
+          "action": "Арман и старый аппаратчик встречаются; аппаратчик говорит «Есть сотня планов»; «Тот, чей план случайно переживёт остальные»",
+          "dialogue": "«Есть сотня планов.» / «Тот, чей план случайно переживёт остальные.»",
+          "camera_movement": "static",
+          "status": "READY_FOR_PRODUCTION",
+          "executor": "Arena (preproduction) / video generation pipeline"
+        },
+        {
+          "segment_id": "E01-S025-SH02",
+          "shot_id": "E01-S025-SH02",
+          "shot_type": "close-up",
+          "duration_seconds": 8,
+          "location": "Алматы, редакция Армана / нейтральное пространство",
+          "characters": "Арман Сейтов, старый аппаратчик (Ермек Сарсенов)",
+          "action": "Аппаратчик произносит финальную реплику; Арман слушает; смысл сериала сформулирован",
+          "dialogue": "",
+          "camera_movement": "static",
+          "status": "READY_FOR_PRODUCTION",
+          "executor": "Arena (preproduction) / video generation pipeline"
+        }
+      ]
+    },
+    {
+      "scene_id": "E01-S026",
+      "act": "ACT 5",
+      "time": "два месяца спустя",
+      "location": "монтаж / графика рейтингов",
+      "characters": "система кампаний",
+      "dramatic_function": "установить исходную позицию перед новой флуктуацией",
+      "status": "BREAKDOWN_COMPLETE",
+      "segments": [
+        {
+          "segment_id": "E01-S026-SH01",
+          "shot_id": "E01-S026-SH01",
+          "shot_type": "insert",
+          "duration_seconds": 10,
+          "location": "монтаж / графика рейтингов",
+          "characters": "система кампаний",
+          "action": "Короткий монтаж: рейтинги и графикия; состояние гонки перед дебатами",
+          "dialogue": "графика рейтингов",
+          "camera_movement": "static",
+          "status": "READY_FOR_PRODUCTION",
+          "executor": "Arena (preproduction) / video generation pipeline"
+        }
+      ]
+    },
+    {
+      "scene_id": "E01-S027",
+      "act": "ACT 5",
+      "time": "дебаты — подготовка",
+      "location": "телестудия / backstage",
+      "characters": "ассистент дебатов, кандидаты, ведущий",
+      "dramatic_function": "ассистент ошибочно кладёт Бекенову закрытую справку",
+      "status": "BREAKDOWN_COMPLETE",
+      "segments": [
+        {
+          "segment_id": "E01-S027-SH01",
+          "shot_id": "E01-S027-SH01",
+          "shot_type": "medium",
+          "duration_seconds": 10,
+          "location": "телестудия / backstage",
+          "characters": "ассистент дебатов, кандидаты, ведущий",
+          "action": "Backstage: ассистент раздаёт материалы; ошибочно кладёт Бекенову закрытую справку",
+          "dialogue": "",
+          "camera_movement": "static",
+          "status": "READY_FOR_PRODUCTION",
+          "executor": "Arena (preproduction) / video generation pipeline"
+        }
+      ]
+    },
+    {
+      "scene_id": "E01-S028",
+      "act": "ACT 5",
+      "time": "дебаты",
+      "location": "телестудия / дебатная площадка",
+      "characters": "Марат Бекенов, системный кандидат, реформатор, ведущий",
+      "dramatic_function": "случайно полученная информация превращает Бекенова в национальную фигуру",
+      "status": "BREAKDOWN_COMPLETE",
+      "segments": [
+        {
+          "segment_id": "E01-S028-SH01",
+          "shot_id": "E01-S028-SH01",
+          "shot_type": "medium",
+          "duration_seconds": 16,
+          "location": "телестудия / дебатная площадка",
+          "characters": "Марат Бекенов, системный кандидат, реформатор, ведущий",
+          "action": "Дебаты: ведущий задаёт вопрос; Бекенов, используя закрытую информацию, отвечает: «А кому на самом деле достался завод?»",
+          "dialogue": "«А кому на самом деле достался завод?»",
+          "camera_movement": "static",
+          "status": "READY_FOR_PRODUCTION",
+          "executor": "Arena (preproduction) / video generation pipeline"
+        },
+        {
+          "segment_id": "E01-S028-SH02",
+          "shot_id": "E01-S028-SH02",
+          "shot_type": "medium",
+          "duration_seconds": 8,
+          "location": "телестудия / дебатная площадка",
+          "characters": "Марат Бекенов, системный кандидат, реформатор, ведущий",
+          "action": "Кандидаты и ведущий реагируют; Бекенов закрепляет позицию",
+          "dialogue": "",
+          "camera_movement": "static",
+          "status": "READY_FOR_PRODUCTION",
+          "executor": "Arena (preproduction) / video generation pipeline"
+        }
+      ]
+    },
+    {
+      "scene_id": "E01-S029",
+      "act": "ACT 5",
+      "time": "следующий день",
+      "location": "монтаж медийной волны",
+      "characters": "система медийного пространства",
+      "dramatic_function": "закрепить результат маленькой ошибки",
+      "status": "BREAKDOWN_COMPLETE",
+      "segments": [
+        {
+          "segment_id": "E01-S029-SH01",
+          "shot_id": "E01-S029-SH01",
+          "shot_type": "insert",
+          "duration_seconds": 10,
+          "location": "монтаж медийной волны",
+          "characters": "система медийного пространства",
+          "action": "Монтаж медийной волны; рейтинги Бекенова растут: 7% → 11% → 16%; закрепление результата",
+          "dialogue": "графика: 7% → 11% → 16%",
+          "camera_movement": "static",
+          "status": "READY_FOR_PRODUCTION",
+          "executor": "Arena (preproduction) / video generation pipeline"
+        }
+      ]
+    },
+    {
+      "scene_id": "E01-S030",
+      "act": "ACT 6",
+      "time": "день выборов",
+      "location": "монтаж: избирательные участки",
+      "characters": "голосующие, наблюдатели, избиркомы",
+      "dramatic_function": "страна голосует; очереди, наблюдатели, споры, надежда",
+      "status": "BREAKDOWN_COMPLETE",
+      "segments": [
+        {
+          "segment_id": "E01-S030-SH01",
+          "shot_id": "E01-S030-SH01",
+          "shot_type": "wide",
+          "duration_seconds": 14,
+          "location": "монтаж: избирательные участки",
+          "characters": "голосующие, наблюдатели, избиркомы",
+          "action": "Монтаж: избирательные участки, очереди, наблюдатели, споры, надежда",
+          "dialogue": "",
+          "camera_movement": "montage",
+          "status": "READY_FOR_PRODUCTION",
+          "executor": "Arena (preproduction) / video generation pipeline"
+        }
+      ]
+    },
+    {
+      "scene_id": "E01-S031",
+      "act": "ACT 6",
+      "time": "экзитпол",
+      "location": "штаб / редакция / ТВ",
+      "characters": "сотрудники штаба, журналисты",
+      "dramatic_function": "Бекенов выходит во второй тур",
+      "status": "BREAKDOWN_COMPLETE",
+      "segments": [
+        {
+          "segment_id": "E01-S031-SH01",
+          "shot_id": "E01-S031-SH01",
+          "shot_type": "medium",
+          "duration_seconds": 10,
+          "location": "штаб / редакция / ТВ",
+          "characters": "сотрудники штаба, журналисты",
+          "action": "Штаб/редакции/ТВ: сотрудники смотрят экзитпол; результаты; Бекенов выходит во второй тур",
+          "dialogue": "экзитпол данные",
+          "camera_movement": "static",
+          "status": "READY_FOR_PRODUCTION",
+          "executor": "Arena (preproduction) / video generation pipeline"
+        }
+      ]
+    },
+    {
+      "scene_id": "E01-S032",
+      "act": "ACT 6",
+      "time": "день выборов",
+      "location": "Алматы, квартира Армана / телефон",
+      "characters": "Арман Сейтов, мать Армана (по телефону)",
+      "dramatic_function": "человеческая и моральная пауза; семейная линия",
+      "status": "BREAKDOWN_COMPLETE",
+      "segments": [
+        {
+          "segment_id": "E01-S032-SH01",
+          "shot_id": "E01-S032-SH01",
+          "shot_type": "close-up",
+          "duration_seconds": 12,
+          "location": "Алматы, квартира Армана / телефон",
+          "characters": "Арман Сейтов, мать Армана (по телефону)",
+          "action": "Арман в квартире звонит матери; «Похоже, всё получилось.»; мать: «Что получилось?»; Арман не отвечает",
+          "dialogue": "«Похоже, всё получилось.» / «Что получилось?»",
+          "camera_movement": "static",
+          "status": "READY_FOR_PRODUCTION",
+          "executor": "Arena (preproduction) / video generation pipeline"
+        }
+      ]
+    },
+    {
+      "scene_id": "E01-S033",
+      "act": "ACT 6",
+      "time": "02:13",
+      "location": "ЦИК, системный администратор",
+      "characters": "системный администратор ЦИК (Лейла Магомедова)",
+      "dramatic_function": "ошибочная отправка файла с результатами — новая малость запускает финальную цепочку",
+      "status": "BREAKDOWN_COMPLETE",
+      "segments": [
+        {
+          "segment_id": "E01-S033-SH01",
+          "shot_id": "E01-S033-SH01",
+          "shot_type": "medium",
+          "duration_seconds": 10,
+          "location": "ЦИК, системный администратор",
+          "characters": "системный администратор ЦИК (Лейла Магомедова)",
+          "action": "Администратор ЦИК за рабочим столом; ошибочно отправляет файл с результатами; фиксация ошибки",
+          "dialogue": "",
+          "camera_movement": "static",
+          "status": "READY_FOR_PRODUCTION",
+          "executor": "Arena (preproduction) / video generation pipeline"
+        }
+      ]
+    },
+    {
+      "scene_id": "E01-S034",
+      "act": "ACT 6",
+      "time": "02:17",
+      "location": "редакционное пространство (регион)",
+      "characters": "региональный журналист (Нежат)",
+      "dramatic_function": "аномальные результаты становятся публичными",
+      "status": "BREAKDOWN_COMPLETE",
+      "segments": [
+        {
+          "segment_id": "E01-S034-SH01",
+          "shot_id": "E01-S034-SH01",
+          "shot_type": "medium",
+          "duration_seconds": 10,
+          "location": "редакционное пространство (регион)",
+          "characters": "региональный журналист (Нежат)",
+          "action": "Региональный журналист в редакции; публикует аномальные результаты; фиксация публикации",
+          "dialogue": "",
+          "camera_movement": "static",
+          "status": "READY_FOR_PRODUCTION",
+          "executor": "Arena (preproduction) / video generation pipeline"
+        }
+      ]
+    },
+    {
+      "scene_id": "E01-S035",
+      "act": "ACT 6",
+      "time": "02:21+",
+      "location": "форумы, SMS, телефоны, радио (монтаж)",
+      "characters": "люди по стране",
+      "dramatic_function": "информация распространяется без соцсетей — подчеркнуть эпоху и физику распространения",
+      "status": "BREAKDOWN_COMPLETE",
+      "segments": [
+        {
+          "segment_id": "E01-S035-SH01",
+          "shot_id": "E01-S035-SH01",
+          "shot_type": "wide",
+          "duration_seconds": 12,
+          "location": "форумы, SMS, телефоны, радио (монтаж)",
+          "characters": "люди по стране",
+          "action": "Монтаж: форумы, SMS, телефоны, радио; информация распространяется; эпоха и физика распространения",
+          "dialogue": "",
+          "camera_movement": "montage",
+          "status": "READY_FOR_PRODUCTION",
+          "executor": "Arena (preproduction) / video generation pipeline"
+        }
+      ]
+    },
+    {
+      "scene_id": "E01-S036",
+      "act": "ACT 6",
+      "time": "02:46",
+      "location": "площадь у ЦИК",
+      "characters": "первые 30 человек",
+      "dramatic_function": "онлайн/информационная реакция становится физическим пространством",
+      "status": "BREAKDOWN_COMPLETE",
+      "segments": [
+        {
+          "segment_id": "E01-S036-SH01",
+          "shot_id": "E01-S036-SH01",
+          "shot_type": "establishing",
+          "duration_seconds": 10,
+          "location": "площадь у ЦИК",
+          "characters": "первые 30 человек",
+          "action": "Площадь у ЦИК: первые 30 человек собираются; пространство начинает формироваться",
+          "dialogue": "",
+          "camera_movement": "static",
+          "status": "READY_FOR_PRODUCTION",
+          "executor": "Arena (preproduction) / video generation pipeline"
+        }
+      ]
+    },
+    {
+      "scene_id": "E01-S037",
+      "act": "ACT 6",
+      "time": "03:10–03:42",
+      "location": "площадь у ЦИК",
+      "characters": "толпа (200 → почти 1000 человек), полицейские",
+      "dramatic_function": "площадь растёт — физическое пространство растёт",
+      "status": "BREAKDOWN_COMPLETE",
+      "segments": [
+        {
+          "segment_id": "E01-S037-SH01",
+          "shot_id": "E01-S037-SH01",
+          "shot_type": "wide",
+          "duration_seconds": 14,
+          "location": "площадь у ЦИК",
+          "characters": "толпа (200 → почти 1000 человек), полицейские",
+          "action": "Площадь: толпа растёт от 200 до почти 1000 человек; полицейские на местах; пространство нарастает",
+          "dialogue": "",
+          "camera_movement": "tracking",
+          "status": "READY_FOR_PRODUCTION",
+          "executor": "Arena (preproduction) / video generation pipeline"
+        }
+      ]
+    },
+    {
+      "scene_id": "E01-S038",
+      "act": "ACT 6",
+      "time": "площадь",
+      "location": "площадь у ЦИК / полицейский командный пункт",
+      "characters": "командир, голос начальства, молодой капитан (Нурлан Ахметов)",
+      "dramatic_function": "неоднозначный приказ полиции — двусмысленность создаёт интерпретацию",
+      "status": "BREAKDOWN_COMPLETE",
+      "segments": [
+        {
+          "segment_id": "E01-S038-SH01",
+          "shot_id": "E01-S038-SH01",
+          "shot_type": "medium",
+          "duration_seconds": 12,
+          "location": "площадь у ЦИК / полицейский командный пункт",
+          "characters": "командир, голос начальства, молодой капитан (Нурлан Ахметов)",
+          "action": "Командир/молодой капитан получают приказ: «Не допустить беспорядков»; двусмысленность; капитан оценивает ситуацию",
+          "dialogue": "«Не допустить беспорядков.»",
+          "camera_movement": "static",
+          "status": "READY_FOR_PRODUCTION",
+          "executor": "Arena (preproduction) / video generation pipeline"
+        }
+      ]
+    },
+    {
+      "scene_id": "E01-S039",
+      "act": "ACT 6",
+      "time": "площадь",
+      "location": "площадь у ЦИК / оцепление",
+      "characters": "полиция, толпа",
+      "dramatic_function": "полицейская мера воспринимается как подготовка к разгону",
+      "status": "BREAKDOWN_COMPLETE",
+      "segments": [
+        {
+          "segment_id": "E01-S039-SH01",
+          "shot_id": "E01-S039-SH01",
+          "shot_type": "wide",
+          "duration_seconds": 12,
+          "location": "площадь у ЦИК / оцепление",
+          "characters": "полиция, толпа",
+          "action": "Полиция выстраивает оцепление; толпа видит это как подготовку к разгону; реакция толпы",
+          "dialogue": "",
+          "camera_movement": "tracking",
+          "status": "READY_FOR_PRODUCTION",
+          "executor": "Arena (preproduction) / video generation pipeline"
+        }
+      ]
+    },
+    {
+      "scene_id": "E01-S040",
+      "act": "ACT 6",
+      "time": "площадь",
+      "location": "площадь у ЦИК / толпа",
+      "characters": "толпа, полиция, Нурлан Ахметов",
+      "dramatic_function": "эскалация: бутылка → испуг → щит → падение → паника — цепочка микрореакций",
+      "status": "BREAKDOWN_COMPLETE",
+      "segments": [
+        {
+          "segment_id": "E01-S040-SH01",
+          "shot_id": "E01-S040-SH01",
+          "shot_type": "medium",
+          "duration_seconds": 14,
+          "location": "площадь у ЦИК / толпа",
+          "characters": "толпа, полиция, Нурлан Ахметов",
+          "action": "Бутылка; испуг; щит; падение; паника — цепочка микрореакций на площади",
+          "dialogue": "",
+          "camera_movement": "tracking",
+          "status": "READY_FOR_PRODUCTION",
+          "executor": "Arena (preproduction) / video generation pipeline"
+        }
+      ]
+    },
+    {
+      "scene_id": "E01-S041",
+      "act": "ACT 6",
+      "time": "04:03",
+      "location": "площадь у ЦИК",
+      "characters": "толпа, полиция (источник выстрела не показывается)",
+      "dramatic_function": "точка невозврата — выстрел; не показывать источник, не давать окончательный ответ",
+      "status": "BREAKDOWN_COMPLETE",
+      "segments": [
+        {
+          "segment_id": "E01-S041-SH01",
+          "shot_id": "E01-S041-SH01",
+          "shot_type": "wide",
+          "duration_seconds": 12,
+          "location": "площадь у ЦИК",
+          "characters": "толпа, полиция (источник выстрела не показывается)",
+          "action": "На площади происходит выстрел; толпа и полиция реагируют; источник выстрела не показывается; момент невозврата",
+          "dialogue": "",
+          "camera_movement": "static",
+          "status": "READY_FOR_PRODUCTION",
+          "executor": "Arena (preproduction) / video generation pipeline"
+        }
+      ]
+    },
+    {
+      "scene_id": "E01-S042",
+      "act": "FINAL",
+      "time": "06:40",
+      "location": "Алматы, утро после / нейтральное пространство",
+      "characters": "Арман Сейтов, старый аппаратчик (Ермек Сарсенов)",
+      "dramatic_function": "остановка результатов и осмысление цепочки",
+      "status": "BREAKDOWN_COMPLETE",
+      "segments": [
+        {
+          "segment_id": "E01-S042-SH01",
+          "shot_id": "E01-S042-SH01",
+          "shot_type": "medium",
+          "duration_seconds": 16,
+          "location": "Алматы, утро после / нейтральное пространство",
+          "characters": "Арман Сейтов, старый аппаратчик (Ермек Сарсенов)",
+          "action": "Алматы, утро после; Арман и старый аппаратчик осмысляют цепочку; диалог от «Получается, всё началось...» до «Никто этого не сделал.»",
+          "dialogue": "от «Получается, всё началось...» до «Никто этого не сделал.»",
+          "camera_movement": "static",
+          "status": "READY_FOR_PRODUCTION",
+          "executor": "Arena (preproduction) / video generation pipeline"
+        }
+      ]
+    },
+    {
+      "scene_id": "E01-S043",
+      "act": "FINAL",
+      "time": "07:51 прошлого утра",
+      "location": "перекрёсток / автомобиль белой Lada",
+      "characters": "водитель белой Lada (Руслан Ибраев), маленькая дочь (Алина Ибраева)",
+      "dramatic_function": "causal reveal — возврат к истинной причине ДТП",
+      "status": "BREAKDOWN_COMPLETE",
+      "segments": [
+        {
+          "segment_id": "E01-S043-SH01",
+          "shot_id": "E01-S043-SH01",
+          "shot_type": "medium",
+          "duration_seconds": 12,
+          "location": "перекрёсток / автомобиль белой Lada",
+          "characters": "водитель белой Lada (Руслан Ибраев), маленькая дочь (Алина Ибраева)",
+          "action": "Возвращение к утренней сцене ДТП; водитель белой Lada с дочерью; истинная причина ДТП раскрывается",
+          "dialogue": "",
+          "camera_movement": "static",
+          "status": "READY_FOR_PRODUCTION",
+          "executor": "Arena (preproduction) / video generation pipeline"
+        }
+      ]
+    },
+    {
+      "scene_id": "E01-S044",
+      "act": "FINAL",
+      "time": "крупный план",
+      "location": "пол автомобиля белой Lada",
+      "characters": "игрушечная бабочка (Prop-016)",
+      "dramatic_function": "визуальный символ теории хаоса — крупный план игрушки",
+      "status": "BREAKDOWN_COMPLETE",
+      "segments": [
+        {
+          "segment_id": "E01-S044-SH01",
+          "shot_id": "E01-S044-SH01",
+          "shot_type": "insert",
+          "duration_seconds": 8,
+          "location": "пол автомобиля белой Lada",
+          "characters": "игрушечная бабочка (Prop-016)",
+          "action": "Крупный план: игрушечная бабочка на полу автомобиля; символ теории хаоса",
+          "dialogue": "",
+          "camera_movement": "static",
+          "status": "READY_FOR_PRODUCTION",
+          "executor": "Arena (preproduction) / video generation pipeline"
+        }
+      ]
+    },
+    {
+      "scene_id": "E01-S045",
+      "act": "FINAL",
+      "time": "титр",
+      "location": "титровый экран",
+      "characters": "—",
+      "dramatic_function": "финальный титр сериала",
+      "status": "BREAKDOWN_COMPLETE",
+      "segments": [
+        {
+          "segment_id": "E01-S045-SH01",
+          "shot_id": "E01-S045-SH01",
+          "shot_type": "insert",
+          "duration_seconds": 8,
+          "location": "титровый экран",
+          "characters": "—",
+          "action": "Титровый экран: «ЭТОГО НЕ БЫЛО.» / «НО ДОСТАТОЧНО БЫЛО СЕМИ МИНУТ.»",
+          "dialogue": "«ЭТОГО НЕ БЫЛО.» / «НО ДОСТАТОЧНО БЫЛО СЕМИ МИНУТ.»",
+          "camera_movement": "static",
+          "status": "READY_FOR_PRODUCTION",
+          "executor": "Arena (preproduction) / video generation pipeline"
+        }
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "character_id": "char.alina_ibraeva",
+      "name": "Alina Ibraeva",
+      "role": "",
+      "status": "APPROVED",
+      "image": "ALINA_IBRAEVA_MASTER_CHARACTER_SHEET.jpg",
+      "profile": "CHARACTER.md",
+      "production_path": "production/characters/alina_ibraeva"
+    },
+    {
+      "character_id": "char.arman_seitov",
+      "name": "Arman Seitov",
+      "role": "",
+      "status": "APPROVED",
+      "image": "ARMAN_SEITOV_MASTER_CHARACTER_SHEET.jpg",
+      "profile": "CHARACTER.md",
+      "production_path": "production/characters/arman_seitov"
+    },
+    {
+      "character_id": "char.askhat_tleubaev",
+      "name": "Askhat Tleubaev",
+      "role": "",
+      "status": "APPROVED",
+      "image": "ASKHAT_TLEUBAEV_MASTER_CHARACTER_SHEET.jpg",
+      "profile": "CHARACTER.md",
+      "production_path": "production/characters/askhat_tleubaev"
+    },
+    {
+      "character_id": "char.bekenov_ally",
+      "name": "Bekenov Ally",
+      "role": "",
+      "status": "APPROVED",
+      "image": "BEKENOV_ALLY_MASTER_CHARACTER_SHEET.jpg",
+      "profile": "CHARACTER.md",
+      "production_path": "production/characters/bekenov_ally"
+    },
+    {
+      "character_id": "char.daniyar_nurtayev",
+      "name": "Daniyar Nurtayev",
+      "role": "",
+      "status": "APPROVED",
+      "image": "DANIYAR_NURTAYEV_MASTER_CHARACTER_SHEET.jpg",
+      "profile": "CHARACTER.md",
+      "production_path": "production/characters/daniyar_nurtayev"
+    },
+    {
+      "character_id": "char.debate_assistant",
+      "name": "Debate Assistant",
+      "role": "",
+      "status": "NEEDS_REVIEW",
+      "image": "DEBATE_ASSISTANT_MASTER_CHARACTER_SHEET.png",
+      "profile": null,
+      "production_path": "production/characters/debate_assistant"
+    },
+    {
+      "character_id": "char.ermek_sarsenov",
+      "name": "Ermek Sarsenov",
+      "role": "",
+      "status": "APPROVED",
+      "image": "ERMEK_SARSENOV_MASTER_CHARACTER_SHEET.png",
+      "profile": "CHARACTER.md",
+      "production_path": "production/characters/ermek_sarsenov"
+    },
+    {
+      "character_id": "char.leila_magomedova",
+      "name": "Leila Magomedova",
+      "role": "",
+      "status": "APPROVED",
+      "image": "LEILA_MAGOMEDOVA_MASTER_CHARACTER_SHEET.jpg",
+      "profile": "CHARACTER.md",
+      "production_path": "production/characters/leila_magomedova"
+    },
+    {
+      "character_id": "char.marat_bekenov",
+      "name": "Marat Bekenov",
+      "role": "",
+      "status": "APPROVED",
+      "image": "MARAT_BEKENOV_MASTER_CHARACTER_SHEET.jpg",
+      "profile": "CHARACTER.md",
+      "production_path": "production/characters/marat_bekenov"
+    },
+    {
+      "character_id": "char.nezhat",
+      "name": "Nezhat",
+      "role": "",
+      "status": "APPROVED",
+      "image": "NEZHAT_MASTER_CHARACTER_SHEET.jpg",
+      "profile": "CHARACTER.md",
+      "production_path": "production/characters/nezhat"
+    },
+    {
+      "character_id": "char.nurlan_akhmetov",
+      "name": "Nurlan Akhmetov",
+      "role": "",
+      "status": "APPROVED",
+      "image": "NURLAN_AKHMETOV_MASTER_CHARACTER_SHEET.jpg",
+      "profile": "CHARACTER.md",
+      "production_path": "production/characters/nurlan_akhmetov"
+    },
+    {
+      "character_id": "char.ruslan_ibraev",
+      "name": "Ruslan Ibraev",
+      "role": "",
+      "status": "APPROVED",
+      "image": "RUSLAN_IBRAEV_MASTER_CHARACTER_SHEET.jpg",
+      "profile": "CHARACTER.md",
+      "production_path": "production/characters/ruslan_ibraev"
+    },
+    {
+      "character_id": "char.tv_cleaner",
+      "name": "Tv Cleaner",
+      "role": "",
+      "status": "NEEDS_REVIEW",
+      "image": "TV_CLEANER_MASTER_CHARACTER_SHEET.jpg",
+      "profile": null,
+      "production_path": "production/characters/tv_cleaner"
+    },
+    {
+      "character_id": "char.tv_senior_editor",
+      "name": "Tv Senior Editor",
+      "role": "",
+      "status": "APPROVED",
+      "image": "TV_SENIOR_EDITOR_MASTER_CHARACTER_SHEET.jpg",
+      "profile": "CHARACTER.md",
+      "production_path": "production/characters/tv_senior_editor"
+    },
+    {
+      "character_id": "char.viktor_kovalev",
+      "name": "Viktor Kovalev",
+      "role": "",
+      "status": "APPROVED",
+      "image": "VIKTOR_KOVALEV_MASTER_CHARACTER_SHEET.jpg",
+      "profile": "CHARACTER.md",
+      "production_path": "production/characters/viktor_kovalev"
+    },
+    {
+      "character_id": "char.yuri_pak",
+      "name": "Yuri Pak",
+      "role": "",
+      "status": "APPROVED",
+      "image": "YURI_PAK_MASTER_CHARACTER_SHEET.jpg",
+      "profile": "CHARACTER.md",
+      "production_path": "production/characters/yuri_pak"
+    }
+  ],
+  "materials": {
+    "environments": [
+      {
+        "asset_id": "ENV-01",
+        "description": "Government complex exterior / departure (Astana winter)",
+        "status": "MISSING"
+      },
+      {
+        "asset_id": "ENV-02",
+        "description": "Astana road / intersection / old bridge route",
+        "status": "MISSING"
+      },
+      {
+        "asset_id": "ENV-03",
+        "description": "State television newsroom",
+        "status": "MISSING"
+      },
+      {
+        "asset_id": "ENV-04",
+        "description": "Arman home / bedroom (Almaty)",
+        "status": "MISSING"
+      },
+      {
+        "asset_id": "ENV-05",
+        "description": "Arman newsroom / editorial office",
+        "status": "MISSING"
+      },
+      {
+        "asset_id": "ENV-06",
+        "description": "Ministry / government office family",
+        "status": "MISSING"
+      },
+      {
+        "asset_id": "ENV-07",
+        "description": "Bekenov office / early campaign HQ",
+        "status": "MISSING"
+      },
+      {
+        "asset_id": "ENV-08",
+        "description": "Moscow analytical office",
+        "status": "MISSING"
+      },
+      {
+        "asset_id": "ENV-09",
+        "description": "Washington analytical office",
+        "status": "MISSING"
+      },
+      {
+        "asset_id": "ENV-10",
+        "description": "Official broadcast studio",
+        "status": "MISSING"
+      },
+      {
+        "asset_id": "ENV-11",
+        "description": "Public montage set (market, university, ministry, bank, embassy, newsroom)",
+        "status": "MISSING"
+      },
+      {
+        "asset_id": "ENV-12",
+        "description": "Bank interior",
+        "status": "MISSING"
+      },
+      {
+        "asset_id": "ENV-13",
+        "description": "Campaign montage family",
+        "status": "MISSING"
+      },
+      {
+        "asset_id": "ENV-14",
+        "description": "Debate TV studio + backstage",
+        "status": "MISSING"
+      },
+      {
+        "asset_id": "ENV-15",
+        "description": "Polling station",
+        "status": "MISSING"
+      },
+      {
+        "asset_id": "ENV-16",
+        "description": "Election-night newsroom / HQ",
+        "status": "MISSING"
+      },
+      {
+        "asset_id": "ENV-17",
+        "description": "CEC interior",
+        "status": "MISSING"
+      },
+      {
+        "asset_id": "ENV-18",
+        "description": "CEC square / protest space",
+        "status": "MISSING"
+      },
+      {
+        "asset_id": "ENV-19",
+        "description": "Almaty dawn reflection scene",
+        "status": "MISSING"
+      }
+    ],
+    "props": [
+      {
+        "asset_id": "PROP-001",
+        "description": "presidential document folder",
+        "status": "EXISTS"
+      },
+      {
+        "asset_id": "PROP-002",
+        "description": "sealed envelope «ОТКРЫТЬ В 11:45»",
+        "status": "EXISTS"
+      },
+      {
+        "asset_id": "PROP-003",
+        "description": "aide wristwatch",
+        "status": "EXISTS"
+      },
+      {
+        "asset_id": "PROP-004",
+        "description": "Arman phone",
+        "status": "EXISTS"
+      },
+      {
+        "asset_id": "PROP-005",
+        "description": "newsroom CRT + publish UI",
+        "status": "EXISTS"
+      },
+      {
+        "asset_id": "PROP-006",
+        "description": "«Версия 7» candidate table / paper",
+        "status": "EXISTS"
+      },
+      {
+        "asset_id": "PROP-007",
+        "description": "Ermek old leather briefcase",
+        "status": "EXISTS"
+      },
+      {
+        "asset_id": "PROP-008",
+        "description": "Bekenov dark document folder",
+        "status": "EXISTS"
+      },
+      {
+        "asset_id": "PROP-009",
+        "description": "Daniyar TV badge",
+        "status": "EXISTS"
+      },
+      {
+        "asset_id": "PROP-010",
+        "description": "period TV videocassette / media carrier",
+        "status": "EXISTS"
+      },
+      {
+        "asset_id": "PROP-011",
+        "description": "Moscow memo «ВЫСОКИЙ ПРИОРИТЕТ»",
+        "status": "EXISTS"
+      },
+      {
+        "asset_id": "PROP-012",
+        "description": "debate closed sociology / plant privatization brief",
+        "status": "EXISTS"
+      },
+      {
+        "asset_id": "PROP-013",
+        "description": "CEC wrong results file / floppy-CD-network representation",
+        "status": "EXISTS"
+      },
+      {
+        "asset_id": "PROP-014",
+        "description": "police shield / baton / radio set",
+        "status": "EXISTS"
+      },
+      {
+        "asset_id": "PROP-015",
+        "description": "thrown bottle",
+        "status": "EXISTS"
+      },
+      {
+        "asset_id": "PROP-016",
+        "description": "butterfly toy — FINAL SYMBOL / highest continuity priority",
+        "status": "EXISTS"
+      }
+    ],
+    "transport": [
+      {
+        "asset_id": "VEH-01",
+        "description": "government black Mercedes (front/rear/side/3/4 + interior)",
+        "status": "MISSING"
+      },
+      {
+        "asset_id": "VEH-02",
+        "description": "white Lada (hero causal vehicle)",
+        "status": "MISSING"
+      },
+      {
+        "asset_id": "VEH-03",
+        "description": "accident counterpart vehicle 1",
+        "status": "MISSING"
+      },
+      {
+        "asset_id": "VEH-04",
+        "description": "accident counterpart vehicle 2",
+        "status": "MISSING"
+      },
+      {
+        "asset_id": "VEH-05",
+        "description": "police vehicles",
+        "status": "MISSING"
+      },
+      {
+        "asset_id": "VEH-06",
+        "description": "background street traffic pack (5–8 period cars)",
+        "status": "MISSING"
+      }
+    ],
+    "lighting": [
+      {
+        "asset_id": "light.astana.winter.morning",
+        "description": "cold natural winter light, early morning, blue hour",
+        "status": "MISSING"
+      },
+      {
+        "asset_id": "light.newsroom.fluorescent",
+        "description": "fluorescent/office light + morning light from windows",
+        "status": "MISSING"
+      },
+      {
+        "asset_id": "light.bedroom.morning",
+        "description": "soft natural morning light, room not beautiful lit",
+        "status": "MISSING"
+      },
+      {
+        "asset_id": "light.ministry.official",
+        "description": "cabinet official lighting",
+        "status": "MISSING"
+      },
+      {
+        "asset_id": "light.bekenov.fluorescent",
+        "description": "fluorescent light, vertical blinds, cramped tired atmosphere",
+        "status": "MISSING"
+      },
+      {
+        "asset_id": "light.cec.night",
+        "description": "night 02:13–04:03 continuity, lamps, signals",
+        "status": "MISSING"
+      },
+      {
+        "asset_id": "light.debate.studio",
+        "description": "debate studio lighting, symmetry",
+        "status": "MISSING"
+      }
+    ],
+    "sound": [
+      {
+        "asset_id": "sound.astana.morning",
+        "description": "muted engine, snow creak, door, ringtone, heater hum, rare car sounds",
+        "status": "EXISTS"
+      },
+      {
+        "asset_id": "sound.newsroom.roomtone",
+        "description": "office hum, CRT, phones, printer, paper rustle",
+        "status": "EXISTS"
+      },
+      {
+        "asset_id": "sound.bedroom.silence",
+        "description": "phone ring, near silence of apartment, distant city noise",
+        "status": "EXISTS"
+      },
+      {
+        "asset_id": "sound.cec.night",
+        "description": "night square ambience, crowd murmur, police radio, sirens",
+        "status": "MISSING"
+      },
+      {
+        "asset_id": "sound.debate.studio",
+        "description": "debate studio ambience, moderator, audience",
+        "status": "MISSING"
+      },
+      {
+        "asset_id": "sound.dialogue_lines",
+        "description": "canonical dialogue lines from scene map/sheets",
+        "status": "EXISTS"
+      }
+    ]
+  },
+  "dependencies": [
+    {
+      "id": "DEP-01",
+      "type": "character_rig",
+      "owner": "Codex",
+      "status": "PENDING",
+      "note": "Real AI-serial characters in Blender previs"
+    },
+    {
+      "id": "DEP-02",
+      "type": "camera_library",
+      "owner": "Codex",
+      "status": "PENDING",
+      "note": "Director camera moves in Blender previs"
+    },
+    {
+      "id": "DEP-03",
+      "type": "motion_library",
+      "owner": "Codex",
+      "status": "PENDING",
+      "note": "Scripted motion in Blender previs"
+    },
+    {
+      "id": "DEP-04",
+      "type": "environment_masters",
+      "owner": "Arena (Gemini tasks)",
+      "status": "PENDING",
+      "note": "19 environment masters via GEMINI_REFERENCE_TASKS.md"
+    },
+    {
+      "id": "DEP-05",
+      "type": "character_dossiers",
+      "owner": "Arena",
+      "status": "PENDING",
+      "note": "CHARACTER.md for tv_cleaner and debate_assistant"
+    },
+    {
+      "id": "DEP-06",
+      "type": "wan_vace_validation",
+      "owner": "Sikosh (separate)",
+      "status": "NOT_VALIDATED",
+      "note": "Wan/VACE is not a validated production tool"
+    },
+    {
+      "id": "DEP-07",
+      "type": "blender_production_benchmark",
+      "owner": "Codex",
+      "status": "PENDING",
+      "note": "Required before PRODUCTION profile"
+    }
+  ],
+  "segment_status_summary": {
+    "total_scenes": 45,
+    "total_segments": 63,
+    "ready_for_production": 63
+  },
+  "artifacts": [
+    {
+      "path": "production/pilot-preproduction/PILOT_CANON_AUDIT.md",
+      "type": "audit"
+    },
+    {
+      "path": "production/pilot-preproduction/PILOT_SCRIPT_BREAKDOWN.json",
+      "type": "breakdown"
+    },
+    {
+      "path": "production/pilot-preproduction/PILOT_DIRECTOR_SHOT_LIST.md",
+      "type": "shot_list"
+    },
+    {
+      "path": "production/pilot-preproduction/PILOT_DIRECTOR_SHOT_LIST.json",
+      "type": "shot_list"
+    },
+    {
+      "path": "production/pilot-preproduction/PRODUCTION_ASSET_REGISTRY.json",
+      "type": "asset_registry"
+    },
+    {
+      "path": "production/pilot-preproduction/GEMINI_REFERENCE_TASKS.md",
+      "type": "reference_tasks"
+    },
+    {
+      "path": "production/pilot-preproduction/FIRST_PRODUCTION_SCENE.md",
+      "type": "first_scene"
+    },
+    {
+      "path": "production/pilot-preproduction/BLENDER_PRODUCTION_JOBS.json",
+      "type": "blender_jobs"
+    },
+    {
+      "path": "production/pilot-preproduction/VIDEO_GENERATION_JOBS.json",
+      "type": "video_jobs"
+    },
+    {
+      "path": "production/pilot-preproduction/CODEX_HANDOFF.md",
+      "type": "codex_handoff"
+    },
+    {
+      "path": "production/pilot-preproduction/STUDIO_PRODUCTION_MANIFEST.json",
+      "type": "studio_manifest"
+    },
+    {
+      "path": "production/pilot-preproduction/FINAL_PREPRODUCTION_REPORT.md",
+      "type": "report"
+    }
+  ],
+  "readiness_criteria": [
+    "All 45 scenes broken down with segments, actions, dialogue, positions, movements, camera angles, lighting, durations and references",
+    "Director shot list covers all shots with 180-degree, eyeline and continuity controls",
+    "Asset registry complete with EXISTS/APPROVED/NEEDS_REVIEW/MISSING statuses",
+    "First production scene (E01-S006) fully prepared with timeline, shot list, camera plan, lighting plan, blocking, motion plan, Blender jobs and reference list",
+    "Blender jobs validated against the real Blender Director validator",
+    "Video generation contracts prepared for all first-scene segments",
+    "Dependencies on Codex (Character Rig, Camera Library, Motion Library) and missing references explicitly listed",
+    "No canon alteration; no deployment; no GPU; no paid API"
+  ]
+}

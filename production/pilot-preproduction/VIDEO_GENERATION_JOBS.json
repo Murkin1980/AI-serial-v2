@@ -1,0 +1,143 @@
+{
+  "schema_version": "1.0",
+  "checkpoint": "CP-D07",
+  "episode": "E01 — Семь минут",
+  "first_production_scene": "E01-S006 — Арман просыпается",
+  "tool_status": {
+    "wan_vace": "NOT a validated production tool. Capability notes recorded in Blender Director CP6; interoperability NOT_RUN. Not used as a production inference target in this checkpoint.",
+    "sikosh_kaggle": "Sikosh runs a separate Kaggle experiment. Arena does not launch GPU and does not duplicate Sikosh tasks.",
+    "inference_run": "NOT_RUN — no video generation executed in this checkpoint. Jobs are prepared contracts only."
+  },
+  "routing_rule": "Simple shots → direct reference-based generation. Complex shots → Blender rough previs → ComfyUI control pipeline → video generation.",
+  "pose_status": "Pose is NOT confirmed. The Blender contract has RGB + Depth (+ optional NORMAL); Pose is not claimed. All jobs set pose: null until separately confirmed.",
+  "segments": [
+    {
+      "job_id": "vg.e01-s006-sh01.phone-ring",
+      "episode": "E01",
+      "scene_id": "E01-S006",
+      "shot_id": "E01-S006-SH01",
+      "beat_id": "E01-S006-EP01",
+      "title": "Arman wakes — segment 1: phone rings, dismissed",
+      "duration_seconds": 8,
+      "fps": 16,
+      "resolution": "832x480",
+      "source_blender_job": "e01-s006-arman-wakes-previs-001",
+      "source_outputs": {
+        "rgb": "Blender RGB PNG frame sequence (per-frame export)",
+        "depth": "Blender Depth OpenEXR float32 linear (scene units)",
+        "pose": null
+      },
+      "reference_images": [
+        "production/characters/arman_seitov/ARMAN_SEITOV_MASTER_CHARACTER_SHEET.jpg",
+        "ENV-04 bedroom master (GEMINI_TASK.ENV-04.bedroom.master — pending)",
+        "PROP-004 Arman phone macro reference"
+      ],
+      "positive_prompt": "cinematic 2D/3D hybrid, graphic-novel realism, restrained ink contour, subtle halftone texture, realistic anatomy, no superhero aesthetics; Almaty apartment bedroom early winter morning, soft natural morning light, dim room; a 29-year-old Kazakh journalist man lying in bed in a simple T-shirt, sleepy, not opening his eyes; his hand reaches for a mobile phone on a bedside table; phone screen glowing, ringing; watercolor painterly environment, 3D volumetric character; period-accurate early-2000s mobile phone; slow, natural motion",
+      "negative_prompt": "modern smartphone, LED screen, AirPods, modern UI, anachronistic objects, superhero aesthetics, glamour, model look, over-lit cinematic lighting, cartoon, low quality, distorted hands, extra fingers, modern furniture, artificial light",
+      "seed": null,
+      "continuity_constraints": [
+        "Character identity locked to ARMAN_SEITOV master: dark messenger bag not visible in this shot; face from FACE MASTER, body from BODY MASTER",
+        "Phone position: bedside table right of the bed; phone remains on the table after the missed call",
+        "Lighting state matches 08:09 winter morning (ENV-04 master)",
+        "Sound bridge: phone ring continues from E01-S005",
+        "180-degree axis: camera on the same side of the bed axis as the approved shot list"
+      ],
+      "expected_result": "Close-up shot: phone rings on the bedside table; Arman's hand finds the phone and dismisses the call; he turns over. Sleepy, dismissive atmosphere. 8 seconds, 16 FPS, 832x480.",
+      "acceptance_criteria": [
+        "Duration 8 s at 16 FPS (128 frames)",
+        "Character matches approved Arman visual master",
+        "Environment matches ENV-04 approved style (watercolor/painterly)",
+        "Period-accurate phone (early-2000s)",
+        "Camera position and 180-degree axis per shot list",
+        "Lighting matches approved morning state",
+        "Hand/phone interaction is coherent; no distorted anatomy"
+      ]
+    },
+    {
+      "job_id": "vg.e01-s006-sh02.answer",
+      "episode": "E01",
+      "scene_id": "E01-S006",
+      "shot_id": "E01-S006-SH02",
+      "beat_id": "E01-S006-EP02",
+      "title": "Arman wakes — segment 2: second call, «Президент»",
+      "duration_seconds": 14,
+      "fps": 16,
+      "resolution": "832x480",
+      "source_blender_job": "e01-s006-arman-wakes-previs-001",
+      "source_outputs": {
+        "rgb": "Blender RGB PNG frame sequence (per-frame export)",
+        "depth": "Blender Depth OpenEXR float32 linear (scene units)",
+        "pose": null
+      },
+      "reference_images": [
+        "production/characters/arman_seitov/ARMAN_SEITOV_MASTER_CHARACTER_SHEET.jpg",
+        "ENV-04 bedroom master (GEMINI_TASK.ENV-04.bedroom.master — pending)",
+        "PROP-004 Arman phone macro reference"
+      ],
+      "positive_prompt": "cinematic 2D/3D hybrid, graphic-novel realism, restrained ink contour, subtle halftone texture, realistic anatomy, no superhero aesthetics; Almaty apartment bedroom early winter morning, soft natural light; a 29-year-old Kazakh journalist man in a simple T-shirt sitting up on a bed, holding a mobile phone to his ear, sleepy then alert; his expression shifts from irritation to alarm; watercolor painterly environment, 3D volumetric character; period-accurate early-2000s mobile phone; medium shot, natural motion",
+      "negative_prompt": "modern smartphone, LED screen, AirPods, modern UI, anachronistic objects, superhero aesthetics, glamour, model look, over-lit cinematic lighting, cartoon, low quality, distorted hands, extra fingers, modern furniture, artificial light, exaggerated expression",
+      "seed": null,
+      "continuity_constraints": [
+        "Character identity locked to ARMAN_SEITOV master",
+        "Bed position and phone position match SH01 (phone right of bed; Arman sits up in the same bed)",
+        "Lighting state matches SH01 (08:09 morning) — no jump in lighting",
+        "Dialogue beats: «Что?» / «Он уходит.» / «Кто?» / «Президент.» — lip sync or off-screen voice; expression shift at «Президент»",
+        "180-degree axis maintained; camera on same side as SH01",
+        "Emotion arc: sleepy irritation → confusion → full alertness at «Президент»"
+      ],
+      "expected_result": "Medium shot: phone rings again; Arman answers «Что?», hears «Он уходит», asks «Кто?», hears «Президент»; he sits up on the bed, fully awake, looking into the void. 14 seconds, 16 FPS, 832x480.",
+      "acceptance_criteria": [
+        "Duration 14 s at 16 FPS (224 frames)",
+        "Character matches approved Arman visual master",
+        "Environment matches ENV-04 approved style",
+        "Period-accurate phone",
+        "Camera position and 180-degree axis per shot list",
+        "Lighting continuity with SH01",
+        "Emotion arc readable: sleep → irritation → alert",
+        "Dialogue timing matches beats (voice-over or lip sync)"
+      ]
+    },
+    {
+      "job_id": "vg.e01-s006-sh03.title",
+      "episode": "E01",
+      "scene_id": "E01-S006",
+      "shot_id": "E01-S006-SH03",
+      "beat_id": "E01-S006-EP03",
+      "title": "Arman wakes — segment 3: full awakening, TITLE CARD",
+      "duration_seconds": 8,
+      "fps": 16,
+      "resolution": "832x480",
+      "source_blender_job": "e01-s006-arman-wakes-previs-001",
+      "source_outputs": {
+        "rgb": "Blender RGB PNG frame sequence (per-frame export)",
+        "depth": "Blender Depth OpenEXR float32 linear (scene units)",
+        "pose": null
+      },
+      "reference_images": [
+        "production/characters/arman_seitov/ARMAN_SEITOV_MASTER_CHARACTER_SHEET.jpg",
+        "ENV-04 bedroom master (GEMINI_TASK.ENV-04.bedroom.master — pending)"
+      ],
+      "positive_prompt": "cinematic 2D/3D hybrid, graphic-novel realism, restrained ink contour, subtle halftone texture, realistic anatomy, no superhero aesthetics; Almaty apartment bedroom early winter morning, soft natural light; extreme close-up of a 29-year-old Kazakh journalist man's face, eyes opening fully, looking into the void, fully awake and alert; watercolor painterly environment blurred behind; 3D volumetric character; slow measured push-in; no superhero look",
+      "negative_prompt": "modern smartphone, LED screen, AirPods, modern UI, anachronistic objects, superhero aesthetics, glamour, model look, over-lit cinematic lighting, cartoon, low quality, distorted face, extra features, modern furniture, artificial light, exaggerated expression",
+      "seed": null,
+      "continuity_constraints": [
+        "Character identity locked to ARMAN_SEITOV master",
+        "Sitting position matches SH02 (Arman sitting on the bed)",
+        "Lighting continuity with SH01/SH02",
+        "180-degree axis maintained; push-in does not cross the axis",
+        "TITLE CARD «СЕМЬ МИНУТ» appears at the end of the segment (graphics overlay)"
+      ],
+      "expected_result": "Close-up with slow push-in: Arman fully opens his eyes, looks into the void; sleep is gone. CUT TO TITLE CARD «СЕМЬ МИНУТ». 8 seconds, 16 FPS, 832x480.",
+      "acceptance_criteria": [
+        "Duration 8 s at 16 FPS (128 frames)",
+        "Character matches approved Arman visual master",
+        "Environment matches ENV-04 approved style",
+        "Push-in is motivated and does not cross the 180-degree axis",
+        "Lighting continuity with SH01/SH02",
+        "Full awakening readable in the face",
+        "TITLE CARD «СЕМЬ МИНУТ» present at the end"
+      ]
+    }
+  ],
+  "metadata_policy": "For each executed take, record: shot ID, source assets, Blender file+version/commit, previs file, control layers, ComfyUI workflow JSON+version, video model+version, prompt, negative prompt, seed if available, generation ID, reference images, first/last frame, duration, FPS, resolution, take number, review verdict, approved output path."
+}

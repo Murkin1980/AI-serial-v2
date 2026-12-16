@@ -1,0 +1,656 @@
+{
+  "schema_version": "1.0",
+  "checkpoint": "CP-D05",
+  "episode": "E01 — Семь минут",
+  "blender_director_skill": {
+    "repository": "Murkin1980/murat-project-engineer",
+    "branch": "arena/2497787f-murat-project-engineer",
+    "local_validation_branch": "codex/blender-director-local-validation",
+    "validated_head": "5724f1732fa7d76ac748b38bf82cbdc28c38035e",
+    "working_config": {
+      "blender": "4.5.17 LTS",
+      "ffmpeg": "9.1",
+      "resolution": "832x480",
+      "fps": 16,
+      "passes": [
+        "RGB",
+        "DEPTH"
+      ],
+      "export": "per-frame",
+      "contracts": "JSON job/manifest schemas",
+      "recovery": "SHA-256 verified resume"
+    },
+    "contract_schema": "skills/blender-director/schemas/job.schema.json (Draft 2020-12)",
+    "validation_status": "CP5 local validation PASS on Blender 4.5.17 LTS + FFmpeg 9.1 (smoke, recovery, preview, MP4)"
+  },
+  "codex_parallel_work": {
+    "motion_library": "owned by Codex — do not duplicate",
+    "camera_library": "owned by Codex — do not duplicate",
+    "character_rig": "owned by Codex — do not duplicate"
+  },
+  "dependencies_not_yet_implemented": [
+    "Real AI-serial character models in Blender — current contract accepts exactly two GENERIC_PLACEHOLDER characters; Character Rig (Codex) is required before real characters can be placed in previs.",
+    "Real environment masters in Blender — current contract builds a procedural room; Environment Master integration is not implemented.",
+    "Motion Library integration — character motion is procedurally keyframed in the fixture; Motion Library (Codex) is required for scripted motion.",
+    "Camera Library integration — the contract has exactly three fixed cameras (wide/two-shot/close-up); Camera Library (Codex) is required for arbitrary director camera moves.",
+    "Pose pass — the contract has RGB+DEPTH (+optional NORMAL); Pose is NOT claimed. Video generation contracts (CP-D07) reference Pose only if later confirmed.",
+    "Dialogue/lipsync — not in the Blender contract; audio and dialogue are post-production."
+  ],
+  "jobs": [
+    {
+      "schema_version": "1.0",
+      "job_id": "e01-s006-arman-wakes-previs-001",
+      "profile": "PREVIEW",
+      "scene": {
+        "scene_id": "E01-S006-PREVIS",
+        "title": "E01-S006 Arman wakes — blocking previs",
+        "output_class": "APPROVED_PREVIS",
+        "characters": [
+          {
+            "character_id": "placeholder-a",
+            "kind": "GENERIC_PLACEHOLDER",
+            "label": "Arman placeholder",
+            "color_hex": "#3578A8",
+            "origin": [
+              -0.9,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "character_id": "placeholder-b",
+            "kind": "GENERIC_PLACEHOLDER",
+            "label": "Phone/bedside object placeholder",
+            "color_hex": "#B86A49",
+            "origin": [
+              0.9,
+              0.4,
+              0.0
+            ]
+          }
+        ],
+        "cameras": [
+          {
+            "camera_id": "wide",
+            "location": [
+              0.0,
+              -6.5,
+              3.0
+            ],
+            "target": [
+              0.0,
+              0.6,
+              1.2
+            ],
+            "lens_mm": 32.0
+          },
+          {
+            "camera_id": "two-shot",
+            "location": [
+              0.0,
+              -4.8,
+              2.4
+            ],
+            "target": [
+              0.0,
+              0.5,
+              1.2
+            ],
+            "lens_mm": 48.0
+          },
+          {
+            "camera_id": "close-up",
+            "location": [
+              -1.4,
+              -3.2,
+              2.0
+            ],
+            "target": [
+              -0.5,
+              0.25,
+              1.35
+            ],
+            "lens_mm": 68.0
+          }
+        ],
+        "camera_cuts": [
+          {
+            "start_frame": 1,
+            "end_frame": 64,
+            "camera_id": "close-up",
+            "beat_ids": [
+              "E01-S006-EP01"
+            ]
+          },
+          {
+            "start_frame": 65,
+            "end_frame": 128,
+            "camera_id": "two-shot",
+            "beat_ids": [
+              "E01-S006-EP02"
+            ]
+          },
+          {
+            "start_frame": 129,
+            "end_frame": 160,
+            "camera_id": "close-up",
+            "beat_ids": [
+              "E01-S006-EP03"
+            ]
+          }
+        ]
+      },
+      "timeline": {
+        "duration_seconds": 10,
+        "fps": 16,
+        "frame_start": 1,
+        "frame_end": 160,
+        "frame_selection": {
+          "mode": "ALL"
+        }
+      },
+      "render": {
+        "engine": "EEVEE_AUTO",
+        "width": 832,
+        "height": 480,
+        "resolution_percentage": 100,
+        "eevee_samples": 16,
+        "passes": [
+          "RGB",
+          "DEPTH"
+        ],
+        "depth_encoding": "OPEN_EXR_FLOAT32_LINEAR"
+      },
+      "output": {
+        "root": "e01-s006-arman-wakes-previs-001",
+        "mp4_preview": true
+      },
+      "resume": {
+        "enabled": true,
+        "verify_sha256": true
+      },
+      "production_gate": {
+        "enabled": false
+      },
+      "source_refs": [
+        {
+          "project_id": "Murkin1980/AI-serial-v2",
+          "scene_id": "E01-S006",
+          "authorization_ref": "approved pilot canon; PILOT_SCRIPT_BREAKDOWN.json; PILOT_DIRECTOR_SHOT_LIST.json",
+          "action_ids": [
+            "E01-S006-EP01",
+            "E01-S006-EP02",
+            "E01-S006-EP03"
+          ],
+          "beat_ids": [
+            "E01-S006-EP01",
+            "E01-S006-EP02",
+            "E01-S006-EP03"
+          ]
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "job_id": "e01-s002-accident-previs-001",
+      "profile": "PREVIEW",
+      "scene": {
+        "scene_id": "E01-S002-PREVIS",
+        "title": "E01-S002 intersection accident — blocking previs",
+        "output_class": "APPROVED_PREVIS",
+        "characters": [
+          {
+            "character_id": "placeholder-a",
+            "kind": "GENERIC_PLACEHOLDER",
+            "label": "Mercedes placeholder",
+            "color_hex": "#3578A8",
+            "origin": [
+              -0.9,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "character_id": "placeholder-b",
+            "kind": "GENERIC_PLACEHOLDER",
+            "label": "Lada placeholder",
+            "color_hex": "#B86A49",
+            "origin": [
+              0.9,
+              0.4,
+              0.0
+            ]
+          }
+        ],
+        "cameras": [
+          {
+            "camera_id": "wide",
+            "location": [
+              0.0,
+              -9.0,
+              4.0
+            ],
+            "target": [
+              0.0,
+              0.8,
+              2.0
+            ],
+            "lens_mm": 28.0
+          },
+          {
+            "camera_id": "two-shot",
+            "location": [
+              0.0,
+              -6.0,
+              3.0
+            ],
+            "target": [
+              0.0,
+              0.6,
+              1.5
+            ],
+            "lens_mm": 48.0
+          },
+          {
+            "camera_id": "close-up",
+            "location": [
+              -1.5,
+              -4.0,
+              2.2
+            ],
+            "target": [
+              -0.6,
+              0.3,
+              1.4
+            ],
+            "lens_mm": 68.0
+          }
+        ],
+        "camera_cuts": [
+          {
+            "start_frame": 1,
+            "end_frame": 80,
+            "camera_id": "wide",
+            "beat_ids": [
+              "E01-S002-EP01"
+            ]
+          },
+          {
+            "start_frame": 81,
+            "end_frame": 128,
+            "camera_id": "two-shot",
+            "beat_ids": [
+              "E01-S002-EP02"
+            ]
+          },
+          {
+            "start_frame": 129,
+            "end_frame": 160,
+            "camera_id": "close-up",
+            "beat_ids": [
+              "E01-S002-EP03"
+            ]
+          }
+        ]
+      },
+      "timeline": {
+        "duration_seconds": 10,
+        "fps": 16,
+        "frame_start": 1,
+        "frame_end": 160,
+        "frame_selection": {
+          "mode": "ALL"
+        }
+      },
+      "render": {
+        "engine": "EEVEE_AUTO",
+        "width": 832,
+        "height": 480,
+        "resolution_percentage": 100,
+        "eevee_samples": 16,
+        "passes": [
+          "RGB",
+          "DEPTH"
+        ],
+        "depth_encoding": "OPEN_EXR_FLOAT32_LINEAR"
+      },
+      "output": {
+        "root": "e01-s002-accident-previs-001",
+        "mp4_preview": true
+      },
+      "resume": {
+        "enabled": true,
+        "verify_sha256": true
+      },
+      "production_gate": {
+        "enabled": false
+      },
+      "source_refs": [
+        {
+          "project_id": "Murkin1980/AI-serial-v2",
+          "scene_id": "E01-S002",
+          "authorization_ref": "approved pilot canon; PILOT_SCRIPT_BREAKDOWN.json; PILOT_DIRECTOR_SHOT_LIST.json",
+          "action_ids": [
+            "E01-S002-EP01",
+            "E01-S002-EP02",
+            "E01-S002-EP03"
+          ],
+          "beat_ids": [
+            "E01-S002-EP01",
+            "E01-S002-EP02",
+            "E01-S002-EP03"
+          ]
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "job_id": "e01-s036-s041-cec-square-previs-001",
+      "profile": "PREVIEW",
+      "scene": {
+        "scene_id": "E01-S036-S041-PREVIS",
+        "title": "E01-S036–S041 CEC square — spatial previs",
+        "output_class": "APPROVED_PREVIS",
+        "characters": [
+          {
+            "character_id": "placeholder-a",
+            "kind": "GENERIC_PLACEHOLDER",
+            "label": "Police line placeholder",
+            "color_hex": "#3578A8",
+            "origin": [
+              -0.9,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "character_id": "placeholder-b",
+            "kind": "GENERIC_PLACEHOLDER",
+            "label": "Crowd/Nurlan placeholder",
+            "color_hex": "#B86A49",
+            "origin": [
+              0.9,
+              0.4,
+              0.0
+            ]
+          }
+        ],
+        "cameras": [
+          {
+            "camera_id": "wide",
+            "location": [
+              0.0,
+              -11.0,
+              5.0
+            ],
+            "target": [
+              0.0,
+              1.0,
+              3.0
+            ],
+            "lens_mm": 28.0
+          },
+          {
+            "camera_id": "two-shot",
+            "location": [
+              0.0,
+              -7.0,
+              3.2
+            ],
+            "target": [
+              0.0,
+              0.7,
+              1.8
+            ],
+            "lens_mm": 48.0
+          },
+          {
+            "camera_id": "close-up",
+            "location": [
+              -1.6,
+              -4.5,
+              2.4
+            ],
+            "target": [
+              -0.6,
+              0.4,
+              1.5
+            ],
+            "lens_mm": 68.0
+          }
+        ],
+        "camera_cuts": [
+          {
+            "start_frame": 1,
+            "end_frame": 80,
+            "camera_id": "wide",
+            "beat_ids": [
+              "E01-S036-EP01",
+              "E01-S037-EP01"
+            ]
+          },
+          {
+            "start_frame": 81,
+            "end_frame": 128,
+            "camera_id": "two-shot",
+            "beat_ids": [
+              "E01-S038-EP01",
+              "E01-S039-EP01"
+            ]
+          },
+          {
+            "start_frame": 129,
+            "end_frame": 160,
+            "camera_id": "close-up",
+            "beat_ids": [
+              "E01-S040-EP01",
+              "E01-S041-EP01"
+            ]
+          }
+        ]
+      },
+      "timeline": {
+        "duration_seconds": 10,
+        "fps": 16,
+        "frame_start": 1,
+        "frame_end": 160,
+        "frame_selection": {
+          "mode": "ALL"
+        }
+      },
+      "render": {
+        "engine": "EEVEE_AUTO",
+        "width": 832,
+        "height": 480,
+        "resolution_percentage": 100,
+        "eevee_samples": 16,
+        "passes": [
+          "RGB",
+          "DEPTH"
+        ],
+        "depth_encoding": "OPEN_EXR_FLOAT32_LINEAR"
+      },
+      "output": {
+        "root": "e01-s036-s041-cec-square-previs-001",
+        "mp4_preview": true
+      },
+      "resume": {
+        "enabled": true,
+        "verify_sha256": true
+      },
+      "production_gate": {
+        "enabled": false
+      },
+      "source_refs": [
+        {
+          "project_id": "Murkin1980/AI-serial-v2",
+          "scene_id": "E01-S036..E01-S041",
+          "authorization_ref": "approved pilot canon; PILOT_SCRIPT_BREAKDOWN.json; PILOT_DIRECTOR_SHOT_LIST.json",
+          "action_ids": [
+            "E01-S036-EP01",
+            "E01-S037-EP01",
+            "E01-S038-EP01",
+            "E01-S039-EP01",
+            "E01-S040-EP01",
+            "E01-S041-EP01"
+          ],
+          "beat_ids": [
+            "E01-S036-EP01",
+            "E01-S037-EP01",
+            "E01-S038-EP01",
+            "E01-S039-EP01",
+            "E01-S040-EP01",
+            "E01-S041-EP01"
+          ]
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "job_id": "ai-serial-smoke-validation-001",
+      "profile": "SMOKE",
+      "scene": {
+        "scene_id": "AI-SERIAL-SMOKE-001",
+        "title": "AI Serial pipeline smoke test",
+        "output_class": "SYNTHETIC_TEST",
+        "characters": [
+          {
+            "character_id": "placeholder-a",
+            "kind": "GENERIC_PLACEHOLDER",
+            "label": "Placeholder A",
+            "color_hex": "#3578A8",
+            "origin": [
+              -0.9,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "character_id": "placeholder-b",
+            "kind": "GENERIC_PLACEHOLDER",
+            "label": "Placeholder B",
+            "color_hex": "#B86A49",
+            "origin": [
+              0.9,
+              0.4,
+              0.0
+            ]
+          }
+        ],
+        "cameras": [
+          {
+            "camera_id": "wide",
+            "location": [
+              0.0,
+              -8.0,
+              3.2
+            ],
+            "target": [
+              0.0,
+              0.6,
+              1.2
+            ],
+            "lens_mm": 32.0
+          },
+          {
+            "camera_id": "two-shot",
+            "location": [
+              0.0,
+              -5.4,
+              2.4
+            ],
+            "target": [
+              0.0,
+              0.5,
+              1.2
+            ],
+            "lens_mm": 48.0
+          },
+          {
+            "camera_id": "close-up",
+            "location": [
+              -1.7,
+              -3.3,
+              2.0
+            ],
+            "target": [
+              -0.6,
+              0.25,
+              1.35
+            ],
+            "lens_mm": 68.0
+          }
+        ],
+        "camera_cuts": [
+          {
+            "start_frame": 1,
+            "end_frame": 53,
+            "camera_id": "wide",
+            "beat_ids": [
+              "SMOKE-B01"
+            ]
+          },
+          {
+            "start_frame": 54,
+            "end_frame": 106,
+            "camera_id": "two-shot",
+            "beat_ids": [
+              "SMOKE-B02"
+            ]
+          },
+          {
+            "start_frame": 107,
+            "end_frame": 160,
+            "camera_id": "close-up",
+            "beat_ids": [
+              "SMOKE-B03"
+            ]
+          }
+        ]
+      },
+      "timeline": {
+        "duration_seconds": 10,
+        "fps": 16,
+        "frame_start": 1,
+        "frame_end": 160,
+        "frame_selection": {
+          "mode": "CONTROL_FRAMES",
+          "frames": [
+            1,
+            53,
+            54,
+            106,
+            107,
+            160
+          ]
+        }
+      },
+      "render": {
+        "engine": "EEVEE_AUTO",
+        "width": 640,
+        "height": 360,
+        "resolution_percentage": 100,
+        "eevee_samples": 8,
+        "passes": [
+          "RGB",
+          "DEPTH"
+        ],
+        "depth_encoding": "OPEN_EXR_FLOAT32_LINEAR"
+      },
+      "output": {
+        "root": "ai-serial-smoke-validation-001",
+        "mp4_preview": false
+      },
+      "resume": {
+        "enabled": true,
+        "verify_sha256": true
+      },
+      "production_gate": {
+        "enabled": false
+      },
+      "source_refs": []
+    }
+  ],
+  "routing_rule": "Simple shots → direct reference-based generation. Complex shots → Blender rough previs → ComfyUI control pipeline → video generation.",
+  "note": "These jobs use the EXISTING Blender Director job contract. No new contract is created. New capabilities required by the pilot but not yet implemented by Codex are listed under dependencies_not_yet_implemented."
+}
