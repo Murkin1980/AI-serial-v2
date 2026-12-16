@@ -1,0 +1,784 @@
+{
+  "schema_version": "1.0",
+  "checkpoint": "CP-D04",
+  "episode": "E01 — Семь минут",
+  "source_of_truth": [
+    "production/E01_ASSET_MANIFEST.md",
+    "production/characters/",
+    "production/PRODUCTION_FRAMEWORK.md"
+  ],
+  "status_vocabulary": [
+    "EXISTS",
+    "APPROVED",
+    "NEEDS_REVIEW",
+    "MISSING"
+  ],
+  "assets": {
+    "characters": [
+      {
+        "character_id": "char.alina_ibraeva",
+        "slug": "alina_ibraeva",
+        "production_path": "production/characters/alina_ibraeva",
+        "master_sheet": "ALINA_IBRAEVA_MASTER_CHARACTER_SHEET.jpg",
+        "character_md": "CHARACTER.md",
+        "readme": "README.md",
+        "status": "APPROVED",
+        "visual_master_exists": true,
+        "note": ""
+      },
+      {
+        "character_id": "char.arman_seitov",
+        "slug": "arman_seitov",
+        "production_path": "production/characters/arman_seitov",
+        "master_sheet": "ARMAN_SEITOV_MASTER_CHARACTER_SHEET.jpg",
+        "character_md": "CHARACTER.md",
+        "readme": "README.md",
+        "status": "APPROVED",
+        "visual_master_exists": true,
+        "note": ""
+      },
+      {
+        "character_id": "char.askhat_tleubaev",
+        "slug": "askhat_tleubaev",
+        "production_path": "production/characters/askhat_tleubaev",
+        "master_sheet": "ASKHAT_TLEUBAEV_MASTER_CHARACTER_SHEET.jpg",
+        "character_md": "CHARACTER.md",
+        "readme": "README.md",
+        "status": "APPROVED",
+        "visual_master_exists": true,
+        "note": ""
+      },
+      {
+        "character_id": "char.bekenov_ally",
+        "slug": "bekenov_ally",
+        "production_path": "production/characters/bekenov_ally",
+        "master_sheet": "BEKENOV_ALLY_MASTER_CHARACTER_SHEET.jpg",
+        "character_md": "CHARACTER.md",
+        "readme": "README.md",
+        "status": "APPROVED",
+        "visual_master_exists": true,
+        "note": ""
+      },
+      {
+        "character_id": "char.daniyar_nurtayev",
+        "slug": "daniyar_nurtayev",
+        "production_path": "production/characters/daniyar_nurtayev",
+        "master_sheet": "DANIYAR_NURTAYEV_MASTER_CHARACTER_SHEET.jpg",
+        "character_md": "CHARACTER.md",
+        "readme": "README.md",
+        "status": "APPROVED",
+        "visual_master_exists": true,
+        "note": ""
+      },
+      {
+        "character_id": "char.debate_assistant",
+        "slug": "debate_assistant",
+        "production_path": "production/characters/debate_assistant",
+        "master_sheet": "DEBATE_ASSISTANT_MASTER_CHARACTER_SHEET.png",
+        "character_md": null,
+        "readme": "README.md",
+        "status": "NEEDS_REVIEW",
+        "visual_master_exists": true,
+        "note": "master sheet exists but CHARACTER.md missing — folder contract incomplete"
+      },
+      {
+        "character_id": "char.ermek_sarsenov",
+        "slug": "ermek_sarsenov",
+        "production_path": "production/characters/ermek_sarsenov",
+        "master_sheet": "ERMEK_SARSENOV_MASTER_CHARACTER_SHEET.png",
+        "character_md": "CHARACTER.md",
+        "readme": "README.md",
+        "status": "APPROVED",
+        "visual_master_exists": true,
+        "note": ""
+      },
+      {
+        "character_id": "char.leila_magomedova",
+        "slug": "leila_magomedova",
+        "production_path": "production/characters/leila_magomedova",
+        "master_sheet": "LEILA_MAGOMEDOVA_MASTER_CHARACTER_SHEET.jpg",
+        "character_md": "CHARACTER.md",
+        "readme": "README.md",
+        "status": "APPROVED",
+        "visual_master_exists": true,
+        "note": ""
+      },
+      {
+        "character_id": "char.marat_bekenov",
+        "slug": "marat_bekenov",
+        "production_path": "production/characters/marat_bekenov",
+        "master_sheet": "MARAT_BEKENOV_MASTER_CHARACTER_SHEET.jpg",
+        "character_md": "CHARACTER.md",
+        "readme": "README.md",
+        "status": "APPROVED",
+        "visual_master_exists": true,
+        "note": ""
+      },
+      {
+        "character_id": "char.nezhat",
+        "slug": "nezhat",
+        "production_path": "production/characters/nezhat",
+        "master_sheet": "NEZHAT_MASTER_CHARACTER_SHEET.jpg",
+        "character_md": "CHARACTER.md",
+        "readme": "README.md",
+        "status": "APPROVED",
+        "visual_master_exists": true,
+        "note": ""
+      },
+      {
+        "character_id": "char.nurlan_akhmetov",
+        "slug": "nurlan_akhmetov",
+        "production_path": "production/characters/nurlan_akhmetov",
+        "master_sheet": "NURLAN_AKHMETOV_MASTER_CHARACTER_SHEET.jpg",
+        "character_md": "CHARACTER.md",
+        "readme": "README.md",
+        "status": "APPROVED",
+        "visual_master_exists": true,
+        "note": ""
+      },
+      {
+        "character_id": "char.ruslan_ibraev",
+        "slug": "ruslan_ibraev",
+        "production_path": "production/characters/ruslan_ibraev",
+        "master_sheet": "RUSLAN_IBRAEV_MASTER_CHARACTER_SHEET.jpg",
+        "character_md": "CHARACTER.md",
+        "readme": "README.md",
+        "status": "APPROVED",
+        "visual_master_exists": true,
+        "note": ""
+      },
+      {
+        "character_id": "char.tv_cleaner",
+        "slug": "tv_cleaner",
+        "production_path": "production/characters/tv_cleaner",
+        "master_sheet": "TV_CLEANER_MASTER_CHARACTER_SHEET.jpg",
+        "character_md": null,
+        "readme": "README.md",
+        "status": "NEEDS_REVIEW",
+        "visual_master_exists": true,
+        "note": "master sheet exists but CHARACTER.md missing — folder contract incomplete"
+      },
+      {
+        "character_id": "char.tv_senior_editor",
+        "slug": "tv_senior_editor",
+        "production_path": "production/characters/tv_senior_editor",
+        "master_sheet": "TV_SENIOR_EDITOR_MASTER_CHARACTER_SHEET.jpg",
+        "character_md": "CHARACTER.md",
+        "readme": "README.md",
+        "status": "APPROVED",
+        "visual_master_exists": true,
+        "note": ""
+      },
+      {
+        "character_id": "char.viktor_kovalev",
+        "slug": "viktor_kovalev",
+        "production_path": "production/characters/viktor_kovalev",
+        "master_sheet": "VIKTOR_KOVALEV_MASTER_CHARACTER_SHEET.jpg",
+        "character_md": "CHARACTER.md",
+        "readme": "README.md",
+        "status": "APPROVED",
+        "visual_master_exists": true,
+        "note": ""
+      },
+      {
+        "character_id": "char.yuri_pak",
+        "slug": "yuri_pak",
+        "production_path": "production/characters/yuri_pak",
+        "master_sheet": "YURI_PAK_MASTER_CHARACTER_SHEET.jpg",
+        "character_md": "CHARACTER.md",
+        "readme": "README.md",
+        "status": "APPROVED",
+        "visual_master_exists": true,
+        "note": ""
+      }
+    ],
+    "character_sheets": [
+      {
+        "asset_id": "char.arman_seitov",
+        "type": "FACE/BODY/BACK master",
+        "status": "APPROVED",
+        "path": "production/characters/arman_seitov/ARMAN_SEITOV_MASTER_CHARACTER_SHEET.jpg",
+        "hard_anchors": "dark messenger bag across shoulder"
+      },
+      {
+        "asset_id": "char.marat_bekenov",
+        "type": "FACE/BODY/BACK master",
+        "status": "APPROVED",
+        "path": "production/characters/marat_bekenov/MARAT_BEKENOV_MASTER_CHARACTER_SHEET.jpg",
+        "hard_anchors": "dark thin document folder"
+      },
+      {
+        "asset_id": "char.daniyar_nurtayev",
+        "type": "FACE/BODY/BACK master",
+        "status": "APPROVED",
+        "path": "production/characters/daniyar_nurtayev/DANIYAR_NURTAYEV_MASTER_CHARACTER_SHEET.jpg",
+        "hard_anchors": "TV badge on cord; videocassette"
+      },
+      {
+        "asset_id": "char.ermek_sarsenov",
+        "type": "FACE/BODY/BACK master",
+        "status": "APPROVED",
+        "path": "production/characters/ermek_sarsenov/ERMEK_SARSENOV_MASTER_CHARACTER_SHEET.png",
+        "hard_anchors": "old apparatchik; dark classic suit"
+      },
+      {
+        "asset_id": "char.askhat_tleubaev",
+        "type": "master",
+        "status": "APPROVED",
+        "path": "production/characters/askhat_tleubaev/ASKHAT_TLEUBAEV_MASTER_CHARACTER_SHEET.jpg",
+        "hard_anchors": "rectangular glasses + mole on right cheek"
+      },
+      {
+        "asset_id": "char.viktor_kovalev",
+        "type": "master",
+        "status": "APPROVED",
+        "path": "production/characters/viktor_kovalev/VIKTOR_KOVALEV_MASTER_CHARACTER_SHEET.jpg",
+        "hard_anchors": "distinct Russian/Eastern European identity"
+      },
+      {
+        "asset_id": "char.yuri_pak",
+        "type": "master",
+        "status": "APPROVED",
+        "path": "production/characters/yuri_pak/YURI_PAK_MASTER_CHARACTER_SHEET.jpg",
+        "hard_anchors": "Arman's colleague"
+      },
+      {
+        "asset_id": "char.alina_ibraeva",
+        "type": "master",
+        "status": "APPROVED",
+        "path": "production/characters/alina_ibraeva/ALINA_IBRAEVA_MASTER_CHARACTER_SHEET.jpg",
+        "hard_anchors": "child; butterfly prop tracked separately"
+      },
+      {
+        "asset_id": "char.ruslan_ibraev",
+        "type": "master",
+        "status": "APPROVED",
+        "path": "production/characters/ruslan_ibraev/RUSLAN_IBRAEV_MASTER_CHARACTER_SHEET.jpg",
+        "hard_anchors": "white Lada driver"
+      },
+      {
+        "asset_id": "char.nurlan_akhmetov",
+        "type": "master + winter uniform ref",
+        "status": "APPROVED",
+        "path": "production/characters/nurlan_akhmetov/NURLAN_AKHMETOV_MASTER_CHARACTER_SHEET.jpg",
+        "hard_anchors": "winter uniform with back-marking correction lock"
+      },
+      {
+        "asset_id": "char.leila_magomedova",
+        "type": "master",
+        "status": "APPROVED",
+        "path": "production/characters/leila_magomedova/LEILA_MAGOMEDOVA_MASTER_CHARACTER_SHEET.jpg",
+        "hard_anchors": "CEC sysadmin"
+      },
+      {
+        "asset_id": "char.nezhat",
+        "type": "master",
+        "status": "APPROVED",
+        "path": "production/characters/nezhat/NEZHAT_MASTER_CHARACTER_SHEET.jpg",
+        "hard_anchors": "regional journalist"
+      },
+      {
+        "asset_id": "char.bekenov_ally",
+        "type": "master",
+        "status": "NEEDS_REVIEW",
+        "path": "production/characters/bekenov_ally/BEKENOV_ALLY_MASTER_CHARACTER_SHEET.jpg",
+        "hard_anchors": ""
+      },
+      {
+        "asset_id": "char.tv_senior_editor",
+        "type": "master",
+        "status": "NEEDS_REVIEW",
+        "path": "production/characters/tv_senior_editor/TV_SENIOR_EDITOR_MASTER_CHARACTER_SHEET.jpg",
+        "hard_anchors": ""
+      },
+      {
+        "asset_id": "char.tv_cleaner",
+        "type": "master",
+        "status": "NEEDS_REVIEW",
+        "path": "production/characters/tv_cleaner/TV_CLEANER_MASTER_CHARACTER_SHEET.jpg",
+        "hard_anchors": "no CHARACTER.md"
+      },
+      {
+        "asset_id": "char.debate_assistant",
+        "type": "master",
+        "status": "NEEDS_REVIEW",
+        "path": "production/characters/debate_assistant/DEBATE_ASSISTANT_MASTER_CHARACTER_SHEET.png",
+        "hard_anchors": "no CHARACTER.md"
+      },
+      {
+        "asset_id": "char.arman_mother",
+        "type": "master",
+        "status": "MISSING",
+        "path": null,
+        "hard_anchors": "required only if shown physically"
+      }
+    ],
+    "clothing": [
+      {
+        "asset_id": "costume.arman.pilot",
+        "description": "graphite/dark-gray city jacket, dark-blue jerkin, light shirt without tie, dark straight trousers, practical dark leather boots, messenger bag",
+        "status": "APPROVED"
+      },
+      {
+        "asset_id": "costume.marat.pilot",
+        "description": "dark gray/graphite classic suit, light shirt, unobtrusive burgundy/dark tie, classic dark leather shoes, simple belt, classic watch",
+        "status": "APPROVED"
+      },
+      {
+        "asset_id": "costume.daniyar.pilot",
+        "description": "dark simple editorial jacket/cardigan, light shirt without tie, dark straight trousers, simple dark shoes, TV badge on cord",
+        "status": "APPROVED"
+      },
+      {
+        "asset_id": "costume.ermek.pilot",
+        "description": "dark classic suit, light shirt, unobtrusive conservative tie, classic dark shoes, simple watch",
+        "status": "APPROVED"
+      },
+      {
+        "asset_id": "costume.askhat.pilot",
+        "description": "dark long wool coat, strict suit, white/light shirt, unobtrusive tie, leather gloves, classic winter boots",
+        "status": "APPROVED"
+      },
+      {
+        "asset_id": "costume.viktor.pilot",
+        "description": "dark jacket or service winter coat, neat shirt/turtleneck, driving gloves optional",
+        "status": "APPROVED"
+      },
+      {
+        "asset_id": "costume.nurlan.winter_uniform",
+        "description": "winter police uniform with back-marking correction lock",
+        "status": "APPROVED"
+      },
+      {
+        "asset_id": "costume.arman.home",
+        "description": "simple T-shirt, home pants (sleepwear for E01-S006)",
+        "status": "EXISTS"
+      },
+      {
+        "asset_id": "costume.tv_cleaner",
+        "description": "ordinary work uniform/apron, practical clothing",
+        "status": "NEEDS_REVIEW"
+      }
+    ],
+    "emotions": [
+      {
+        "asset_id": "emotion.arman.neutral",
+        "status": "EXISTS",
+        "note": "base expression from FACE MASTER"
+      },
+      {
+        "asset_id": "emotion.arman.sleepy",
+        "status": "EXISTS",
+        "note": "E01-S006"
+      },
+      {
+        "asset_id": "emotion.arman.alert",
+        "status": "EXISTS",
+        "note": "after «Президент»"
+      },
+      {
+        "asset_id": "emotion.daniyar.shock",
+        "status": "EXISTS",
+        "note": "E01-S005 reading"
+      },
+      {
+        "asset_id": "emotion.daniyar.fear",
+        "status": "EXISTS",
+        "note": "E01-S005 looking around"
+      },
+      {
+        "asset_id": "emotion.marat.thoughtful",
+        "status": "EXISTS",
+        "note": "E01-S013 first admission"
+      },
+      {
+        "asset_id": "emotion.ermek.philosophical",
+        "status": "EXISTS",
+        "note": "E01-S025"
+      },
+      {
+        "asset_id": "emotion.crowd.tension",
+        "status": "MISSING",
+        "note": "needs crowd reference packs"
+      },
+      {
+        "asset_id": "emotion.police.ambiguous",
+        "status": "MISSING",
+        "note": "E01-S038"
+      }
+    ],
+    "poses": [
+      {
+        "asset_id": "pose.arman.desk",
+        "status": "EXISTS",
+        "note": "at newsroom desk"
+      },
+      {
+        "asset_id": "pose.arman.bed",
+        "status": "EXISTS",
+        "note": "E01-S006 lying/sitting"
+      },
+      {
+        "asset_id": "pose.daniyar.reading",
+        "status": "EXISTS",
+        "note": "E01-S005 document"
+      },
+      {
+        "asset_id": "pose.marat.phone",
+        "status": "EXISTS",
+        "note": "E01-S013"
+      },
+      {
+        "asset_id": "pose.cleaner.wiping",
+        "status": "EXISTS",
+        "note": "E01-S004"
+      },
+      {
+        "asset_id": "pose.police.line",
+        "status": "MISSING",
+        "note": "E01-S039–S041"
+      },
+      {
+        "asset_id": "pose.crowd.states",
+        "status": "MISSING",
+        "note": "30/200/1000 crowd states"
+      }
+    ],
+    "locations": [
+      {
+        "asset_id": "ENV-01",
+        "description": "Government complex exterior / departure (Astana winter)",
+        "status": "MISSING"
+      },
+      {
+        "asset_id": "ENV-02",
+        "description": "Astana road / intersection / old bridge route",
+        "status": "MISSING"
+      },
+      {
+        "asset_id": "ENV-03",
+        "description": "State television newsroom",
+        "status": "MISSING"
+      },
+      {
+        "asset_id": "ENV-04",
+        "description": "Arman home / bedroom (Almaty)",
+        "status": "MISSING"
+      },
+      {
+        "asset_id": "ENV-05",
+        "description": "Arman newsroom / editorial office",
+        "status": "MISSING"
+      },
+      {
+        "asset_id": "ENV-06",
+        "description": "Ministry / government office family",
+        "status": "MISSING"
+      },
+      {
+        "asset_id": "ENV-07",
+        "description": "Bekenov office / early campaign HQ",
+        "status": "MISSING"
+      },
+      {
+        "asset_id": "ENV-08",
+        "description": "Moscow analytical office",
+        "status": "MISSING"
+      },
+      {
+        "asset_id": "ENV-09",
+        "description": "Washington analytical office",
+        "status": "MISSING"
+      },
+      {
+        "asset_id": "ENV-10",
+        "description": "Official broadcast studio",
+        "status": "MISSING"
+      },
+      {
+        "asset_id": "ENV-11",
+        "description": "Public montage set (market, university, ministry, bank, embassy, newsroom)",
+        "status": "MISSING"
+      },
+      {
+        "asset_id": "ENV-12",
+        "description": "Bank interior",
+        "status": "MISSING"
+      },
+      {
+        "asset_id": "ENV-13",
+        "description": "Campaign montage family",
+        "status": "MISSING"
+      },
+      {
+        "asset_id": "ENV-14",
+        "description": "Debate TV studio + backstage",
+        "status": "MISSING"
+      },
+      {
+        "asset_id": "ENV-15",
+        "description": "Polling station",
+        "status": "MISSING"
+      },
+      {
+        "asset_id": "ENV-16",
+        "description": "Election-night newsroom / HQ",
+        "status": "MISSING"
+      },
+      {
+        "asset_id": "ENV-17",
+        "description": "CEC interior",
+        "status": "MISSING"
+      },
+      {
+        "asset_id": "ENV-18",
+        "description": "CEC square / protest space",
+        "status": "MISSING"
+      },
+      {
+        "asset_id": "ENV-19",
+        "description": "Almaty dawn reflection scene",
+        "status": "MISSING"
+      }
+    ],
+    "interior": [
+      {
+        "asset_id": "int.newsroom.master",
+        "status": "MISSING"
+      },
+      {
+        "asset_id": "int.bedroom.master",
+        "status": "MISSING"
+      },
+      {
+        "asset_id": "int.ministry.master",
+        "status": "MISSING"
+      },
+      {
+        "asset_id": "int.bekenov_office.master",
+        "status": "MISSING"
+      },
+      {
+        "asset_id": "int.bank.master",
+        "status": "MISSING"
+      },
+      {
+        "asset_id": "int.cec.master",
+        "status": "MISSING"
+      },
+      {
+        "asset_id": "int.debate_studio.master",
+        "status": "MISSING"
+      }
+    ],
+    "exterior": [
+      {
+        "asset_id": "ext.gov_complex.master",
+        "status": "MISSING"
+      },
+      {
+        "asset_id": "ext.road_intersection.master",
+        "status": "MISSING"
+      },
+      {
+        "asset_id": "ext.cec_square.master",
+        "status": "MISSING"
+      },
+      {
+        "asset_id": "ext.almaty_dawn.master",
+        "status": "MISSING"
+      }
+    ],
+    "props": [
+      {
+        "asset_id": "PROP-001",
+        "description": "presidential document folder",
+        "status": "EXISTS"
+      },
+      {
+        "asset_id": "PROP-002",
+        "description": "sealed envelope «ОТКРЫТЬ В 11:45»",
+        "status": "EXISTS"
+      },
+      {
+        "asset_id": "PROP-003",
+        "description": "aide wristwatch",
+        "status": "EXISTS"
+      },
+      {
+        "asset_id": "PROP-004",
+        "description": "Arman phone",
+        "status": "EXISTS"
+      },
+      {
+        "asset_id": "PROP-005",
+        "description": "newsroom CRT + publish UI",
+        "status": "EXISTS"
+      },
+      {
+        "asset_id": "PROP-006",
+        "description": "«Версия 7» candidate table / paper",
+        "status": "EXISTS"
+      },
+      {
+        "asset_id": "PROP-007",
+        "description": "Ermek old leather briefcase",
+        "status": "EXISTS"
+      },
+      {
+        "asset_id": "PROP-008",
+        "description": "Bekenov dark document folder",
+        "status": "EXISTS"
+      },
+      {
+        "asset_id": "PROP-009",
+        "description": "Daniyar TV badge",
+        "status": "EXISTS"
+      },
+      {
+        "asset_id": "PROP-010",
+        "description": "period TV videocassette / media carrier",
+        "status": "EXISTS"
+      },
+      {
+        "asset_id": "PROP-011",
+        "description": "Moscow memo «ВЫСОКИЙ ПРИОРИТЕТ»",
+        "status": "EXISTS"
+      },
+      {
+        "asset_id": "PROP-012",
+        "description": "debate closed sociology / plant privatization brief",
+        "status": "EXISTS"
+      },
+      {
+        "asset_id": "PROP-013",
+        "description": "CEC wrong results file / floppy-CD-network representation",
+        "status": "EXISTS"
+      },
+      {
+        "asset_id": "PROP-014",
+        "description": "police shield / baton / radio set",
+        "status": "EXISTS"
+      },
+      {
+        "asset_id": "PROP-015",
+        "description": "thrown bottle",
+        "status": "EXISTS"
+      },
+      {
+        "asset_id": "PROP-016",
+        "description": "butterfly toy — FINAL SYMBOL / highest continuity priority",
+        "status": "EXISTS"
+      }
+    ],
+    "transport": [
+      {
+        "asset_id": "VEH-01",
+        "description": "government black Mercedes (front/rear/side/3/4 + interior)",
+        "status": "MISSING"
+      },
+      {
+        "asset_id": "VEH-02",
+        "description": "white Lada (hero causal vehicle)",
+        "status": "MISSING"
+      },
+      {
+        "asset_id": "VEH-03",
+        "description": "accident counterpart vehicle 1",
+        "status": "MISSING"
+      },
+      {
+        "asset_id": "VEH-04",
+        "description": "accident counterpart vehicle 2",
+        "status": "MISSING"
+      },
+      {
+        "asset_id": "VEH-05",
+        "description": "police vehicles",
+        "status": "MISSING"
+      },
+      {
+        "asset_id": "VEH-06",
+        "description": "background street traffic pack (5–8 period cars)",
+        "status": "MISSING"
+      }
+    ],
+    "lighting": [
+      {
+        "asset_id": "light.astana.winter.morning",
+        "description": "cold natural winter light, early morning, blue hour",
+        "status": "MISSING"
+      },
+      {
+        "asset_id": "light.newsroom.fluorescent",
+        "description": "fluorescent/office light + morning light from windows",
+        "status": "MISSING"
+      },
+      {
+        "asset_id": "light.bedroom.morning",
+        "description": "soft natural morning light, room not beautiful lit",
+        "status": "MISSING"
+      },
+      {
+        "asset_id": "light.ministry.official",
+        "description": "cabinet official lighting",
+        "status": "MISSING"
+      },
+      {
+        "asset_id": "light.bekenov.fluorescent",
+        "description": "fluorescent light, vertical blinds, cramped tired atmosphere",
+        "status": "MISSING"
+      },
+      {
+        "asset_id": "light.cec.night",
+        "description": "night 02:13–04:03 continuity, lamps, signals",
+        "status": "MISSING"
+      },
+      {
+        "asset_id": "light.debate.studio",
+        "description": "debate studio lighting, symmetry",
+        "status": "MISSING"
+      }
+    ],
+    "sound_environment": [
+      {
+        "asset_id": "sound.astana.morning",
+        "description": "muted engine, snow creak, door, ringtone, heater hum, rare car sounds",
+        "status": "EXISTS"
+      },
+      {
+        "asset_id": "sound.newsroom.roomtone",
+        "description": "office hum, CRT, phones, printer, paper rustle",
+        "status": "EXISTS"
+      },
+      {
+        "asset_id": "sound.bedroom.silence",
+        "description": "phone ring, near silence of apartment, distant city noise",
+        "status": "EXISTS"
+      },
+      {
+        "asset_id": "sound.cec.night",
+        "description": "night square ambience, crowd murmur, police radio, sirens",
+        "status": "MISSING"
+      },
+      {
+        "asset_id": "sound.debate.studio",
+        "description": "debate studio ambience, moderator, audience",
+        "status": "MISSING"
+      },
+      {
+        "asset_id": "sound.dialogue_lines",
+        "description": "canonical dialogue lines from scene map/sheets",
+        "status": "EXISTS"
+      }
+    ]
+  },
+  "summary": {
+    "characters_approved": 14,
+    "characters_needs_review": 2,
+    "characters_missing": 0,
+    "locations_missing": 19,
+    "props_exist": 16,
+    "transport_missing": 6
+  }
+}
