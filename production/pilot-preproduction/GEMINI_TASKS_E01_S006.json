@@ -1,0 +1,106 @@
+{
+  "schema_version": "1.0",
+  "checkpoint": "REMOTE_CHECKPOINT",
+  "derived_from": "GEMINI_REFERENCE_TASKS.md (42 tasks)",
+  "episode": "E01 — Семь минут",
+  "scene": "E01-S006 — Арман просыпается",
+  "scene_source": "episodes/01_SEVEN_MINUTES/TEASER_SCENE_SHEETS.md",
+  "note": "Из 42 задач Gemini выделены только те, которые необходимы для E01-S006 «Арман просыпается». Character master Armана (ARMAN_SEITOV_MASTER_CHARACTER_SHEET.jpg) и телефон (PROP-004) уже существуют — для них задач не требуется. Материнский визуальный master не нужен: в сцене мать только по телефону. Не создаются новые изображения — это задачи для последующей генерации. Канон не изменяется.",
+  "approved_visual_style": "cinematic 2D/3D hybrid, graphic-novel realism, restrained ink contour, subtle halftone texture, realistic anatomy, no superhero aesthetics",
+  "approved_arman_reference": {
+    "path": "production/characters/arman_seitov/ARMAN_SEITOV_MASTER_CHARACTER_SHEET.jpg",
+    "github_path": "production/characters/arman_seitov/ARMAN_SEITOV_MASTER_CHARACTER_SHEET.jpg",
+    "description": "FACE MASTER (frontal face), BODY MASTER (full body front), BACK MASTER (full body back). 29-year-old Kazakh journalist, slim ordinary build, ~180 cm, dark-brown eyes, short near-black hair, practical early-2000s hairstyle, natural tiredness under eyes. Pilot costume: graphite/dark-gray city jacket, dark-blue jerkin, light shirt without tie, dark straight trousers, practical dark leather boots. Permanent anchor: dark messenger bag across shoulder."
+  },
+  "tasks": [
+    {
+      "task_id": "GEMINI_TASK.ENV-04.bedroom.master",
+      "source_task_id": "GEMINI_TASK.ENV-04.bedroom.master",
+      "priority": 1,
+      "necessity": "REQUIRED — единственная локация E01-S006 (спальня/небольшая квартира Армана, Алматы, ENV-04). Без этого референса сцена не может быть сгенерирована.",
+      "approved_source_reference": "ARMAN_SEITOV_MASTER_CHARACTER_SHEET.jpg (для контекста персонажа) + approved visual style",
+      "github_source_reference_path": "production/characters/arman_seitov/ARMAN_SEITOV_MASTER_CHARACTER_SHEET.jpg",
+      "required_image": "Одно изображение: wide establishing master спальни Армана. Алматы, зимнее/раннее утро. Небольшая квартира молодого работающего журналиста, без явной бедности или богатства. Полумрак. На видимых поверхностях: блокнот, ручка, несколько газет/бумаг, одежда, телефон, часы. Мебель периода начала 2000-х. Окно с мягким ранним утренним светом. Watercolor/painterly environment (2D), реалистичная анатомия не требуется для окружения.",
+      "output_filename": "ENV-04_BEDROOM_MASTER.png",
+      "save_path": "production/environments/env-04_bedroom/ENV-04_BEDROOM_MASTER.png",
+      "json_prompt": {
+        "prompt": "cinematic 2D/3D hybrid, graphic-novel realism, restrained ink contour, subtle halftone texture, watercolor painterly environment; a modest Almaty apartment bedroom of a young working journalist in the early 2000s, winter early morning, dim soft natural light from a window; a simple bed with a sleeper's rumpled sheets, a bedside table with a mobile phone and a clock, a notebook, a pen, a few papers/newspapers on a surface, clothes on a chair; modest unpretentious furniture, period-accurate early-2000s; no wealth or poverty signal; no people in frame; cold soft morning light, atmospheric, painterly background; no superhero aesthetics, no glamour",
+        "negative_prompt": "modern furniture, modern smartphone, LED screens, AirPods, anachronistic objects, modern UI, luxury apartment, glamour, model look, over-lit cinematic lighting, cartoon, low quality, people in frame, superhero aesthetics, artificial light, modern decor",
+        "style": "cinematic 2D/3D hybrid, graphic-novel realism, restrained ink contour, subtle halftone texture, watercolor painterly environment",
+        "aspect_ratio": "16:9",
+        "seed": null
+      },
+      "visual_acceptance_criteria": [
+        "Соответствует approved visual language (2D watercolor/painterly environment)",
+        "Периодичность: начало 2000-х, Алматы, зимнее раннее утро",
+        "Локация — спальня modest apartment молодого журналиста, без явной бедности/богатства",
+        "Присутствуют ключевые предметы: кровать, тумбочка с телефоном и часами, блокнот, ручка, бумаги, одежда",
+        "Свет — мягкий естественный утренний, комната не «подсвечена» красиво",
+        "В кадре нет людей (это environment master)",
+        "Нет современных/анакроничных объектов (no modern smartphone/LED/AirPods)"
+      ]
+    },
+    {
+      "task_id": "GEMINI_TASK.ENV-04.bedroom.reverse",
+      "source_task_id": "GEMINI_TASK.ENV-04.bedroom.reverse",
+      "priority": 2,
+      "necessity": "REQUIRED — reverse angle / left-right wall references по правилу Environment variants (E01_ASSET_MANIFEST.md §7). Необходимы для control camera coverage и continuity между кадрами E01-S006.",
+      "approved_source_reference": "ARMAN_SEITOV_MASTER_CHARACTER_SHEET.jpg + ENV-04 bedroom master (после генерации TASK 1)",
+      "github_source_reference_path": "production/characters/arman_seitov/ARMAN_SEITOV_MASTER_CHARACTER_SHEET.jpg",
+      "required_image": "Одно изображение: reverse angle спальни с противоположной стороны, плюс элементы левой/правой стен и ключевые позиции предметов. Постоянные положения: телефон на тумбочке справа от кровати, часы на тумбочке. Свет с той же мотивацией (оконный утренний свет с противоположной стороны).",
+      "output_filename": "ENV-04_BEDROOM_REVERSE.png",
+      "save_path": "production/environments/env-04_bedroom/ENV-04_BEDROOM_REVERSE.png",
+      "json_prompt": {
+        "prompt": "cinematic 2D/3D hybrid, graphic-novel realism, restrained ink contour, subtle halftone texture, watercolor painterly environment; reverse-angle view of a modest Almaty apartment bedroom of a young working journalist, early 2000s winter morning; the same simple bed and bedside table seen from the opposite side, the bedside table with a mobile phone and a clock on the right of the bed; a window with soft cold morning light entering from the other side; notebook, pen, papers on surfaces; modest period-accurate early-2000s furniture; atmospheric painterly background; no people in frame; no glamour, no modern objects",
+        "negative_prompt": "modern furniture, modern smartphone, LED screens, AirPods, anachronistic objects, modern UI, luxury apartment, glamour, model look, over-lit cinematic lighting, cartoon, low quality, people in frame, superhero aesthetics, artificial light, modern decor",
+        "style": "cinematic 2D/3D hybrid, graphic-novel realism, restrained ink contour, subtle halftone texture, watercolor painterly environment",
+        "aspect_ratio": "16:9",
+        "seed": null
+      },
+      "visual_acceptance_criteria": [
+        "Обратный угол к ENV-04_BEDROOM_MASTER.png",
+        "Соответствует approved visual language",
+        "Ключевые предметы и их позиции соответствуют master (телефон на тумбочке справа от кровати, часы)",
+        "Свет мотивирован так же (утренний оконный), но с противоположной стороны",
+        "Period accuracy: начало 2000-х",
+        "Нет людей в кадре, нет современных объектов",
+        "Совместимо с правилом 180° и continuity для E01-S006-SH01/SH02/SH03"
+      ]
+    }
+  ],
+  "explicitly_excluded_from_42": [
+    {"task_id": "GEMINI_TASK.char.arman_mother.master", "reason": "В E01-S006 мать Армана присутствует только как голос по телефону (V.O.); физического изображения не требуется."},
+    {"task_id": "GEMINI_TASK.PROP-002.envelope", "reason": "Конверт относится к E01-S003–S005, не к E01-S006."},
+    {"task_id": "GEMINI_TASK.PROP-016.butterfly_toy", "reason": "Бабочка — финальный символ E01-S044, не относится к E01-S006."},
+    {"task_id": "GEMINI_TASK.ENV-01.gov_complex.master", "reason": "Правительственный комплекс — E01-S001, не E01-S006."},
+    {"task_id": "GEMINI_TASK.ENV-02.road_intersection.master", "reason": "Перекрёсток — E01-S002, не E01-S006."},
+    {"task_id": "GEMINI_TASK.ENV-03.newsroom.*", "reason": "Редакция/ТВ — E01-S003–S005/S007, не E01-S006."},
+    {"task_id": "GEMINI_TASK.char.tv_cleaner.character_md", "reason": "Уборщица — E01-S004, не E01-S006."},
+    {"task_id": "GEMINI_TASK.char.debate_assistant.character_md", "reason": "Ассистент дебатов — E01-S027, не E01-S006."},
+    {"task_id": "GEMINI_TASK.char.bekenov_ally.review", "reason": "Союзник Бекенова — E01-S013, не E01-S006."},
+    {"task_id": "GEMINI_TASK.char.tv_senior_editor.review", "reason": "Старший редактор ТВ — E01-S003, не E01-S006."},
+    {"task_id": "GEMINI_TASK.ENV-05..ENV-19", "reason": "Остальные локации принадлежат другим сценам пилота (редакции, министерства, ЦИК, площадь, дебаты и т.д.), не E01-S006."},
+    {"task_id": "GEMINI_TASK.crowd.*", "reason": "Массовка — ACT 6 (E01-S036–S041), не E01-S006."},
+    {"task_id": "GEMINI_TASK.sound.*", "reason": "Звуковые окружения не требуют генерации изображений; в E01-S006 sound.bedroom.silence уже EXISTS."},
+    {"task_id": "GEMINI_TASK.VEH-*", "reason": "Транспорт — E01-S001/S002, не E01-S006."},
+    {"task_id": "GEMINI_TASK.PROP-001/003/005/006/007/008/009/010/011/012/013/014/015", "reason": "Предметы принадлежат другим сценам; для E01-S006 нужен только PROP-004 (телефон), который уже EXISTS."}
+  ],
+  "existing_assets_for_E01-S006": {
+    "character_master": {
+      "path": "production/characters/arman_seitov/ARMAN_SEITOV_MASTER_CHARACTER_SHEET.jpg",
+      "status": "APPROVED",
+      "note": "Используется как исходный референс вектора внешности Армана во всех задачах."
+    },
+    "prop_phone": {
+      "asset_id": "PROP-004",
+      "description": "Arman phone",
+      "status": "EXISTS",
+      "note": "Референс телефона уже существует в реестрах; для E01-S006 дополнительная генерация не требуется."
+    },
+    "sound": {
+      "asset_id": "sound.bedroom.silence",
+      "description": "phone ring, near silence of apartment, distant city noise",
+      "status": "EXISTS"
+    }
+  }
+}
