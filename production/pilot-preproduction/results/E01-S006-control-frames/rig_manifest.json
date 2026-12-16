@@ -1,0 +1,122 @@
+{
+  "schema_version": "1.0",
+  "job_id": "e01-s006-arman-wakes-control-001",
+  "state": "PARTIAL_CONTROL",
+  "profile": "PREVIEW_CONTROL",
+  "environment_status": "PENDING_ENV04",
+  "camera_clearance": {
+    "close_up": [],
+    "medium_shot": [],
+    "dolly_in": []
+  },
+  "frames": {
+    "64": {
+      "state": "COMPLETE",
+      "segment_id": "SH01",
+      "motion": "idle",
+      "camera": "close_up",
+      "render_seconds": 6.7032,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000064.png",
+          "size_bytes": 333411,
+          "sha256": "a2a01280747858fdc66176b1900b3660ec7e506e543c4d913bbdd1ede2e46214"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000064.exr",
+          "size_bytes": 9372,
+          "sha256": "464b55cbea9f1f75017e9122fc9a6ddba6e4d5f9e48de0bd033d21fc39d63dac"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000064.exr",
+          "size_bytes": 18584,
+          "sha256": "3586036767d3d44171f512fcc249f415bfeb8406793d41a4801512bccbd055d4"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000064.json",
+          "size_bytes": 3069,
+          "sha256": "153338382cec5c3c9f21e4de62e471ec0c7ad88a9f1a7c313508bbc4fd892038"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000064.json",
+          "size_bytes": 2008,
+          "sha256": "8983083aca3b6599fc084a47aad0065b93951f88012b4342c877a3f561345f5a"
+        }
+      }
+    },
+    "240": {
+      "state": "COMPLETE",
+      "segment_id": "SH02",
+      "motion": "sit_down",
+      "camera": "medium_shot",
+      "render_seconds": 2.0955,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000240.png",
+          "size_bytes": 368197,
+          "sha256": "bc91dc8075c15d1faba5a7d8b4ad5da5d94196e0a84737d8252df69a11329689"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000240.exr",
+          "size_bytes": 199138,
+          "sha256": "2f05e0c1d199719f8c90e5fba5f0b3495455150b3b941a140fcd312c12df3ecf"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000240.exr",
+          "size_bytes": 76914,
+          "sha256": "05dd0c998ef50d8f47deda4276c157a6ba555604a541528a037b54020a98ae62"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000240.json",
+          "size_bytes": 3146,
+          "sha256": "d4ac0537a0aaf75ff7a0c474b2e31d98c9735afce9a67a0f2ae14cfe34ba94b5"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000240.json",
+          "size_bytes": 2005,
+          "sha256": "8ff6bbb274a2f88a2c8ef20f38f12edaa6740f234c5fd501c100db93385521d7"
+        }
+      }
+    },
+    "416": {
+      "state": "COMPLETE",
+      "segment_id": "SH03",
+      "motion": "look_at",
+      "camera": "dolly_in",
+      "render_seconds": 2.0042,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000416.png",
+          "size_bytes": 368020,
+          "sha256": "02ac9208f459f8e23ccdbc5ad6cc992148a64c0243d8db6f9805e4e4f08a392a"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000416.exr",
+          "size_bytes": 177858,
+          "sha256": "a507c7d2e24f1ca51cc2680f4d8cb18f9c91ad1da488ac8608ebe0f8d66b804f"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000416.exr",
+          "size_bytes": 68218,
+          "sha256": "446b1cb3e7e55b42116ca76327b152d4e3b8affd0d8138e345919276bf953c18"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000416.json",
+          "size_bytes": 2961,
+          "sha256": "7fbb45ba22ff5d8f28d70541a75d9095979223effa11b83e9c4aaecdad893bda"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000416.json",
+          "size_bytes": 2002,
+          "sha256": "4d678c2ba6bc922e005b9753ad6ac9e3596e908fc7ad81b1a47352a5dd9b770f"
+        }
+      }
+    }
+  },
+  "full_render": "BLOCKED_UNTIL_ENV04_RECONCILIATION",
+  "scene_file": {
+    "relative_path": "E01-S006-provisional-control.blend",
+    "size_bytes": 820088,
+    "sha256": "c608b18391412de6e95e9443692be7a707e2cf561b320db380e5601bf540502e"
+  }
+}

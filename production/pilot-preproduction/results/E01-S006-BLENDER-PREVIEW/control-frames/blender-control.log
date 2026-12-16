@@ -1,0 +1,35 @@
+Blender 4.5.17 LTS (hash 2f5ec98689b8 built 2026-11-24 01:33:45)
+Fra:64 Mem:54.73M (Peak 54.73M) | Time:00:03.28 | Rendering 1 / 64 samples
+Fra:64 Mem:54.73M (Peak 54.73M) | Time:00:04.02 | Rendering 25 / 64 samples
+Fra:64 Mem:54.73M (Peak 54.73M) | Time:00:04.49 | Rendering 50 / 64 samples
+Fra:64 Mem:54.73M (Peak 54.73M) | Time:00:04.75 | Rendering 64 / 64 samples
+Fra:64 Mem:25.29M (Peak 68.45M) | Time:00:04.78 | Compositing
+Saved: 'C:\Projects\ai-serial-v2-pilot-scene-e01-s006\production\pilot-preproduction\results\E01-S006-control-frames-v2\frames\depth\frame_0000640064.exr'
+Saved: 'C:\Projects\ai-serial-v2-pilot-scene-e01-s006\production\pilot-preproduction\results\E01-S006-control-frames-v2\frames\normal\frame_0000640064.exr'
+Saved: 'C:\Projects\ai-serial-v2-pilot-scene-e01-s006\production\pilot-preproduction\results\E01-S006-control-frames-v2\frames\rgb\frame_000064.png'
+Time: 00:04.97 (Saving: 00:00.17)
+
+Fra:240 Mem:56.74M (Peak 56.74M) | Time:00:00.12 | Rendering 1 / 64 samples
+Fra:240 Mem:56.74M (Peak 56.74M) | Time:00:00.75 | Rendering 25 / 64 samples
+Fra:240 Mem:56.74M (Peak 56.74M) | Time:00:01.35 | Rendering 50 / 64 samples
+Fra:240 Mem:56.74M (Peak 56.74M) | Time:00:01.68 | Rendering 64 / 64 samples
+Fra:240 Mem:27.29M (Peak 70.45M) | Time:00:01.71 | Compositing
+Saved: 'C:\Projects\ai-serial-v2-pilot-scene-e01-s006\production\pilot-preproduction\results\E01-S006-control-frames-v2\frames\depth\frame_0002400240.exr'
+Saved: 'C:\Projects\ai-serial-v2-pilot-scene-e01-s006\production\pilot-preproduction\results\E01-S006-control-frames-v2\frames\normal\frame_0002400240.exr'
+Saved: 'C:\Projects\ai-serial-v2-pilot-scene-e01-s006\production\pilot-preproduction\results\E01-S006-control-frames-v2\frames\rgb\frame_000240.png'
+Time: 00:01.75 (Saving: 00:00.03)
+
+Fra:416 Mem:56.74M (Peak 56.74M) | Time:00:00.07 | Rendering 1 / 64 samples
+Fra:416 Mem:56.74M (Peak 56.74M) | Time:00:00.58 | Rendering 25 / 64 samples
+Fra:416 Mem:56.74M (Peak 56.74M) | Time:00:01.12 | Rendering 50 / 64 samples
+Fra:416 Mem:56.74M (Peak 56.74M) | Time:00:01.41 | Rendering 64 / 64 samples
+Fra:416 Mem:27.29M (Peak 70.45M) | Time:00:01.44 | Compositing
+Saved: 'C:\Projects\ai-serial-v2-pilot-scene-e01-s006\production\pilot-preproduction\results\E01-S006-control-frames-v2\frames\depth\frame_0004160416.exr'
+Saved: 'C:\Projects\ai-serial-v2-pilot-scene-e01-s006\production\pilot-preproduction\results\E01-S006-control-frames-v2\frames\normal\frame_0004160416.exr'
+Saved: 'C:\Projects\ai-serial-v2-pilot-scene-e01-s006\production\pilot-preproduction\results\E01-S006-control-frames-v2\frames\rgb\frame_000416.png'
+Time: 00:01.49 (Saving: 00:00.03)
+
+Info: Saved as "E01-S006-provisional-control.blend"
+{"state": "PARTIAL_CONTROL", "frames": ["64", "240", "416"], "root": "C:\\Projects\\ai-serial-v2-pilot-scene-e01-s006\\production\\pilot-preproduction\\results\\E01-S006-control-frames-v2"}
+
+Blender quit

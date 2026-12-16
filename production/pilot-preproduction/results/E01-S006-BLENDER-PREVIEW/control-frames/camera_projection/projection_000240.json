@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.0",
+  "frame": 240,
+  "camera": "E01-S006_control_camera",
+  "coordinates": {
+    "root": {
+      "x": 0.549925,
+      "y": -0.213677,
+      "depth": 5.563907,
+      "visible": true
+    },
+    "spine": {
+      "x": 0.605298,
+      "y": 0.056982,
+      "depth": 5.328133,
+      "visible": true
+    },
+    "neck": {
+      "x": 0.70426,
+      "y": 0.470264,
+      "depth": 4.793272,
+      "visible": true
+    },
+    "head": {
+      "x": 0.737969,
+      "y": 0.611037,
+      "depth": 4.634795,
+      "visible": true
+    },
+    "upper_arm.L": {
+      "x": 0.636328,
+      "y": 0.446143,
+      "depth": 4.833869,
+      "visible": true
+    },
+    "forearm.L": {
+      "x": 0.477385,
+      "y": 0.324174,
+      "depth": 5.010343,
+      "visible": true
+    },
+    "hand.L": {
+      "x": 0.40892,
+      "y": 0.143938,
+      "depth": 5.256569,
+      "visible": true
+    },
+    "upper_arm.R": {
+      "x": 0.747614,
+      "y": 0.39375,
+      "depth": 4.871534,
+      "visible": true
+    },
+    "forearm.R": {
+      "x": 0.819233,
+      "y": 0.167857,
+      "depth": 5.130872,
+      "visible": true
+    },
+    "hand.R": {
+      "x": 0.79647,
+      "y": -0.02767,
+      "depth": 5.399697,
+      "visible": true
+    },
+    "thigh.L": {
+      "x": 0.560292,
+      "y": 0.076911,
+      "depth": 5.311561,
+      "visible": true
+    },
+    "shin.L": {
+      "x": 0.534713,
+      "y": -0.252862,
+      "depth": 4.884434,
+      "visible": true
+    },
+    "foot.L": {
+      "x": 0.484162,
+      "y": -0.571596,
+      "depth": 4.940497,
+      "visible": true
+    },
+    "thigh.R": {
+      "x": 0.650025,
+      "y": 0.037177,
+      "depth": 5.344706,
+      "visible": true
+    },
+    "shin.R": {
+      "x": 0.626324,
+      "y": -0.291272,
+      "depth": 4.915501,
+      "visible": true
+    },
+    "foot.R": {
+      "x": 0.570387,
+      "y": -0.605733,
+      "depth": 4.969959,
+      "visible": true
+    }
+  }
+}

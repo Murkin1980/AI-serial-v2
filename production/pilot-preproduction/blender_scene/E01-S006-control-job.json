@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "job_id": "e01-s006-arman-wakes-control-001",
+  "profile": "PREVIEW_CONTROL",
+  "scene_id": "E01-S006",
+  "title": "Арман просыпается — provisional control frames",
+  "source_refs": [
+    "PILOT_SCRIPT_BREAKDOWN.json:E01-S006",
+    "PILOT_DIRECTOR_SHOT_LIST.json:E01-S006-SH01..SH03",
+    "FIRST_PRODUCTION_SCENE.md",
+    "production/characters/arman_seitov/ARMAN_SEITOV_MASTER_CHARACTER_SHEET.jpg"
+  ],
+  "environment": {
+    "asset_id": "ENV-04",
+    "status": "PENDING",
+    "master": "ENV-04_BEDROOM_MASTER.png",
+    "reverse": "ENV-04_BEDROOM_REVERSE.png",
+    "geometry_mode": "PARAMETERIZED_PROVISIONAL"
+  },
+  "timeline": {
+    "fps": 16,
+    "frame_start": 1,
+    "frame_end": 480,
+    "duration_seconds": 30,
+    "control_frames": [64, 240, 416],
+    "segments": [
+      {"segment_id": "E01-S006-SH01", "frame_start": 1, "frame_end": 128, "duration_seconds": 8, "camera_preset": "close_up"},
+      {"segment_id": "E01-S006-SH02", "frame_start": 129, "frame_end": 352, "duration_seconds": 14, "camera_preset": "medium_shot"},
+      {"segment_id": "E01-S006-SH03", "frame_start": 353, "frame_end": 480, "duration_seconds": 8, "camera_preset": "dolly_in"}
+    ]
+  },
+  "render": {"width": 832, "height": 480, "passes": ["RGB", "DEPTH", "NORMAL", "POSE", "PROJECTION"], "full_render": "BLOCKED_UNTIL_ENV04_RECONCILIATION"},
+  "character": {"id": "char.arman.seitov", "representation": "NEUTRAL_PROXY_RIG", "approved_master_used_as_identity_reference": true, "likeness_claim": false},
+  "prop": {"id": "PROP-004", "status": "EXISTS", "representation": "procedural_phone_proxy"},
+  "motion_sequence": ["idle", "reach", "sit_down", "look_at"],
+  "camera_sequence": ["close_up", "medium_shot", "dolly_in"],
+  "wan_vace_compatibility": "NOT_CLAIMED"
+}
