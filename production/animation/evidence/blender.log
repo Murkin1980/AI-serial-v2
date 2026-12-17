@@ -1,0 +1,20 @@
+Warning: File written by newer Blender binary (405.92), expect loss of data!
+Warning: File written by newer Blender binary (405.92), expect loss of data!
+Warning: File written by newer Blender binary (405.92), expect loss of data!
+Warning: File written by newer Blender binary (405.92), expect loss of data!
+Warning: File written by newer Blender binary (405.92), expect loss of data!
+Warning: File written by newer Blender binary (405.92), expect loss of data!
+Blender 4.3.2
+Read blend: "src/CP-CHAR-01-MAIN-FILES/animation-demo/FACIAL_ANIMATION_DEMO.blend"
+scripts disabled for "src/CP-CHAR-01-MAIN-FILES/animation-demo/FACIAL_ANIMATION_DEMO.blend", skipping 'Human.rigify_ui.py'
+Read blend: "src/CP-CHAR-01-MAIN-FILES/arman-candidates/ARMAN_CANDIDATE_A.blend"
+scripts disabled for "src/CP-CHAR-01-MAIN-FILES/arman-candidates/ARMAN_CANDIDATE_A.blend", skipping 'Human.rigify_ui.py'
+Read blend: "src/CP-CHAR-01-MAIN-FILES/arman-candidates/ARMAN_CANDIDATE_B.blend"
+scripts disabled for "src/CP-CHAR-01-MAIN-FILES/arman-candidates/ARMAN_CANDIDATE_B.blend", skipping 'Human.rigify_ui.py'
+Read blend: "src/CP-CHAR-01-MAIN-FILES/arman-candidates/ARMAN_CANDIDATE_C.blend"
+scripts disabled for "src/CP-CHAR-01-MAIN-FILES/arman-candidates/ARMAN_CANDIDATE_C.blend", skipping 'Human.rigify_ui.py'
+Read blend: "src/CP-CHAR-01-MAIN-FILES/expressions/CHARACTER_EXPRESSION_LIBRARY.blend"
+Read blend: "src/CP-CHAR-01-MAIN-FILES/master/CHARACTER_MASTER_TEMPLATE.blend"
+scripts disabled for "src/CP-CHAR-01-MAIN-FILES/master/CHARACTER_MASTER_TEMPLATE.blend", skipping 'Human.rigify_ui.py'
+
+Blender quit
