@@ -1,0 +1,274 @@
+{
+  "id": "CP-ANIM-REVIEW-01",
+  "branch": "work/cp-anim-review-01",
+  "base": "352f2ce81303f54220692ade1e8e3b42beb5707f",
+  "review": "BLOCKED",
+  "budget_usd": 0,
+  "files": [
+    {
+      "path": "ANIMATION_CHECKPOINT_REGISTRY.json",
+      "bytes": 10120,
+      "sha256": "313c0bfd27737936856c671c6909e2ce80f44b22c771cf7381a49c78bac9be2c"
+    },
+    {
+      "path": "ANIMATION_CHECKPOINT_REGISTRY.md",
+      "bytes": 10546,
+      "sha256": "5c593313b456dbe39da1d18bd499d89ceb96ff909ca7ccd023ee637709aea155"
+    },
+    {
+      "path": "ANIMATION_KNOWLEDGE_MAP.md",
+      "bytes": 5736,
+      "sha256": "8f271a43c95465101c1b1854f999dd4169fc2d3da0caec510bebef109bdbd2b3"
+    },
+    {
+      "path": "ARTIFACT_INVENTORY.json",
+      "bytes": 28429,
+      "sha256": "87b5437ea93e96e7fefb36a1f7e908fea91b33f13b9af5741f41821d7e560e33"
+    },
+    {
+      "path": "BLENDER_COMPATIBILITY.md",
+      "bytes": 2742,
+      "sha256": "efac1087b95bfa91c7cba212a49c8c9ce3ce07e1e3fcb2cf0a6e80053ed9d0f5"
+    },
+    {
+      "path": "BODY_MOTION_REVIEW.md",
+      "bytes": 3914,
+      "sha256": "0bbd09292331f6f611b7de797285ee56a564fab0e0712c8925fe11dd1f14536b"
+    },
+    {
+      "path": "CP-ANIM-REVIEW-01-REPORT.md",
+      "bytes": 4779,
+      "sha256": "98e7950ab82d0ceabce2e72e95b0d103386ef1da77d70901c87da3b924235911"
+    },
+    {
+      "path": "CP-ANIM-VALIDATION-01-HANDOFF.md",
+      "bytes": 4894,
+      "sha256": "73b337e40d89eb7477ac06ee7cc34e9a92f7abfcbfbe63f91017489941fd37d7"
+    },
+    {
+      "path": "EVIDENCE_MATRIX.json",
+      "bytes": 6368,
+      "sha256": "e2a0c318c3e2b18da2015d954bb698b7dfaf908812eb5ba60f2a529a2a25b1e6"
+    },
+    {
+      "path": "FACIAL_RIG_REVIEW.md",
+      "bytes": 6499,
+      "sha256": "8fbc484a582a52852dfdd01859008cfd8b344bcbf74ce16464744060f46a66a8"
+    },
+    {
+      "path": "PROJECT_STATE_AUDIT.md",
+      "bytes": 6482,
+      "sha256": "36e908ca4e7de76ce38a0c1fb00c89d152910ef118a72fb111f35546755ad4a5"
+    },
+    {
+      "path": "REPRODUCE.md",
+      "bytes": 4153,
+      "sha256": "cab7eefffd0009344c71314477cc33ce4688fd934dccdeb107c8aad75861054a"
+    },
+    {
+      "path": "SOURCE_VERIFICATION.md",
+      "bytes": 17002,
+      "sha256": "35fd0eeb45728446abab13e6988a9dfe11002fbd845c967dbbe2a27ce25c4734"
+    },
+    {
+      "path": "evidence/blender.log",
+      "bytes": 1587,
+      "sha256": "a8872ae280fd7fcb0a89d6132379b494b8e5d4ce22c7ddec432a4a1988f5efd6"
+    },
+    {
+      "path": "evidence/body.jpg",
+      "bytes": 15029,
+      "sha256": "8cd5f61312df724b2266935593adb8c3a7c3282c6f15e0d94bf13933ffefbd8b"
+    },
+    {
+      "path": "evidence/crosscheck.log",
+      "bytes": 1660,
+      "sha256": "16bd83bce84e3d5d5847a9aab56c307a5f446e85f72aa43790c6e226cd9b62f0"
+    },
+    {
+      "path": "evidence/face.png",
+      "bytes": 69193,
+      "sha256": "2e9f52e74a210191a465eeba48f4cb813e468c98bcfdadafd50d3b53e393e4f1"
+    },
+    {
+      "path": "evidence/heads.json",
+      "bytes": 9816,
+      "sha256": "ce069ba4d1ffd5732d02ff6217ffdfbc74943d9b175723fc48b6bc2d5f5ad18e"
+    },
+    {
+      "path": "evidence/motion.json",
+      "bytes": 10285,
+      "sha256": "fe25832feed10b7aeb9a9ef22d5a55e17d681c9ccd502b2e4e6cdd269e099a0b"
+    },
+    {
+      "path": "evidence/observed.json",
+      "bytes": 6996,
+      "sha256": "c8d42f86a0642f761ac33d76d09bc32fa65db6ec58fd3687c7339f19df856995"
+    },
+    {
+      "path": "evidence/sheets.jpg",
+      "bytes": 27462,
+      "sha256": "46ce1f17ac5014c0794bbf8d9a432e859139e52c219b811061e69b8e25bfd676"
+    },
+    {
+      "path": "evidence/surface.json",
+      "bytes": 7459,
+      "sha256": "053baa46836485952edc9b0875e0cb430b5083563a2cd9bab83e1fab1d9bf49d"
+    },
+    {
+      "path": "evidence/surface.log",
+      "bytes": 311,
+      "sha256": "92168b19666d5954735577f5d1061159eae552134cd66906113739f986013b95"
+    },
+    {
+      "path": "evidence/unit.log",
+      "bytes": 628,
+      "sha256": "055aabc371224ac6984876a23d7f026ad81abdeecc9afa6342e56b578ec35e9e"
+    },
+    {
+      "path": "inputs/CAMERA_LIBRARY.json",
+      "bytes": 1402,
+      "sha256": "6bae909cb137cace055451d6819e9a606598dc242fd5eec31e2ae0be65ffc740"
+    },
+    {
+      "path": "inputs/CHARACTER_EXPRESSION_LIBRARY.json",
+      "bytes": 20611,
+      "sha256": "00d47a0bd1be0d092cb9356b19b371473dc3d1e63719fecf99e58c91c83960b8"
+    },
+    {
+      "path": "inputs/CHARACTER_MASTER_TEMPLATE.json",
+      "bytes": 887,
+      "sha256": "6e04c977f82d404876249e58d6ec1f74530afb962449177e9d1798771c712b50"
+    },
+    {
+      "path": "inputs/CP-ANIM-RESEARCH-01.zip",
+      "bytes": 44597,
+      "sha256": "6f6c698137bc28361b6a8bfdbb571ae0cadd51d3f17e2c47d5645b1aff0b85c8"
+    },
+    {
+      "path": "inputs/FACIAL_ANIMATION_DEMO.mp4",
+      "bytes": 283645,
+      "sha256": "6ce7d116211ba1e7b64c52bbb9b999fd6007f48feb2b9ace015bb3a97300cd17"
+    },
+    {
+      "path": "inputs/LIPSYNC_TEST_TIMELINES.json",
+      "bytes": 731,
+      "sha256": "ecee131c4e742e314dcbf738fc7f64a1723e76fa9a96005c30292393d9c28be5"
+    },
+    {
+      "path": "inputs/MOTION_LIBRARY.json",
+      "bytes": 1442,
+      "sha256": "fff0c0ac44433518a3e6bd84b80aa357f591ea0f9fb62041f274bfc5e9cbf6a6"
+    },
+    {
+      "path": "inputs/armature.json",
+      "bytes": 3313,
+      "sha256": "6743a0de1f3b88dd3706aaa200f47395d830e8f3298042593d2191e7eeba32f3"
+    },
+    {
+      "path": "inputs/build_animation_demo.py",
+      "bytes": 4134,
+      "sha256": "db26294e0b6b619b169b8789a0e0683c1e2f135c4b83354ed44889ebe521802f"
+    },
+    {
+      "path": "inputs/build_arman_candidates.py",
+      "bytes": 4619,
+      "sha256": "5c2ab7619867af0667032f6681c81b0aaf0d22b329c55987695bad1f593ba611"
+    },
+    {
+      "path": "inputs/build_cp0111_v2.py",
+      "bytes": 11081,
+      "sha256": "83606d362d2ea4aca77be23beec537380fb3fde76b99568027f1282a5e444e6b"
+    },
+    {
+      "path": "inputs/build_rig_demo.py",
+      "bytes": 16870,
+      "sha256": "239bde732a84c3563274e92f223131244ada1bef81fe71e010f504628491bf32"
+    },
+    {
+      "path": "inputs/camera_library.py",
+      "bytes": 4429,
+      "sha256": "d1524bd0e583f1b1d5d61e8b51a87d43b95a82ca0716673c132abb11be622d6f"
+    },
+    {
+      "path": "inputs/complete_character_rig_probe.py",
+      "bytes": 5466,
+      "sha256": "8e042dd208aefc94ca429511666da905a173b5a2e6292684263b9de9269e51a9"
+    },
+    {
+      "path": "inputs/compose_cp0111_sheets.ps1",
+      "bytes": 2560,
+      "sha256": "c77e965acf3685f631a34e1cc2bbaa1a14ac5572c329e5e041c98f259f1bf6c0"
+    },
+    {
+      "path": "inputs/control_maps.json",
+      "bytes": 557,
+      "sha256": "a91f015cc8f2e5feb53751903c86511c6919786b3aa3038c97b6648a592bf35e"
+    },
+    {
+      "path": "inputs/models.tar.zst",
+      "bytes": 3787998,
+      "sha256": "f39f3c8c8649d38ac92b52bb1d0aa24e1bf6254e9b3ef4501944c53e1ed1b514"
+    },
+    {
+      "path": "inputs/motion_library.py",
+      "bytes": 5285,
+      "sha256": "d4084aa5e1daa788755033f5eaba7736a27d7460045acf82e24640f38c4aff8d"
+    },
+    {
+      "path": "inputs/render_expression_quality_grid.py",
+      "bytes": 3148,
+      "sha256": "e2570faaf818bca4742ce86808f2282d47afb25b3660eb0a1bcb67fc250e08f2"
+    },
+    {
+      "path": "inputs/rig_demo.mp4",
+      "bytes": 460278,
+      "sha256": "bb24408bfcf05f973fdc9fa2c37509bea4f3f83b2e9f0e555738b86705ae4026"
+    },
+    {
+      "path": "inputs/rig_manifest.json",
+      "bytes": 199767,
+      "sha256": "002684f3de654ff1ef8e604d94f7d3404cb2b00fdf2655e23fc79d6ce2acb3ef"
+    },
+    {
+      "path": "inputs/test_motion_camera_rig.py",
+      "bytes": 2215,
+      "sha256": "4f7f51fdd7cc649f71c4308fb40eaf0263216c5cce835757bba3aac558754bb5"
+    },
+    {
+      "path": "tests/crosscheck.py",
+      "bytes": 2289,
+      "sha256": "ae6760e7bafd504a32ee49a70d853ae80d53aba803aa0faf94544c223b48eb72"
+    },
+    {
+      "path": "tests/frames.sh",
+      "bytes": 359,
+      "sha256": "b947bd7c3aefe6294e42eab6f908d467208b246aa3f8490d88aebdb8d07254b2"
+    },
+    {
+      "path": "tests/inspect_archives.py",
+      "bytes": 3361,
+      "sha256": "eeac57a104d6ccb67e6d5a0c5cb2d59cbeb88ffb10fb0918d808dfa2d314ff75"
+    },
+    {
+      "path": "tests/motion.py",
+      "bytes": 1513,
+      "sha256": "b24cec0b65d94889edb7032511a6884e6487e6d21e65a4a2099420349eb897bd"
+    },
+    {
+      "path": "tests/package.py",
+      "bytes": 1716,
+      "sha256": "88eb82997f466ddd8bc142633d52f02f08c7f7069da2ae9987a38962f23781e9"
+    },
+    {
+      "path": "tests/read_blend.py",
+      "bytes": 1628,
+      "sha256": "8c08d4128371e76b1e4a3d7c6f2d9f7847040cf1cd5ada4f055ee8dd0532cffd"
+    },
+    {
+      "path": "tests/surface.py",
+      "bytes": 2784,
+      "sha256": "e29b53a9a9085c8e02525acb8106e00362305988258fc636b18c547724005dfc"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "format": "neutral-pose-map-v1",
+  "fk": [
+    "root",
+    "spine",
+    "neck",
+    "head",
+    "upper_arm.L",
+    "forearm.L",
+    "hand.L",
+    "upper_arm.R",
+    "forearm.R",
+    "hand.R",
+    "thigh.L",
+    "shin.L",
+    "foot.L",
+    "thigh.R",
+    "shin.R",
+    "foot.R"
+  ],
+  "ik": {
+    "left_hand": "hand.L",
+    "right_hand": "hand.R",
+    "left_foot": "foot.L",
+    "right_foot": "foot.R"
+  },
+  "camera_projection": "normalized-xy-depth",
+  "wan_vace_compatibility": "NOT_CLAIMED"
+}

@@ -1,0 +1,6 @@
+Blender 4.3.2
+Read blend: "src/CP-CHAR-01-MAIN-FILES/animation-demo/FACIAL_ANIMATION_DEMO.blend"
+Warning: File written by newer Blender binary (405.92), expect loss of data!
+scripts disabled for "src/CP-CHAR-01-MAIN-FILES/animation-demo/FACIAL_ANIMATION_DEMO.blend", skipping 'Human.rigify_ui.py'
+
+Blender quit

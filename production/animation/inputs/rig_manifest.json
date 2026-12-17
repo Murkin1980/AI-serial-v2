@@ -1,0 +1,5323 @@
+{
+  "schema_version": "1.0",
+  "job_id": "synthetic-rig-motion-demo-001",
+  "state": "COMPLETE",
+  "profile": "RIG_DEMO",
+  "job_sha256": "78fdf42d0d9486d65190a5da47cf7d73f0e46cc3ed339e7056fbec7634137756",
+  "host": {
+    "blender": "4.5.17 LTS",
+    "fps": 16,
+    "width": 832,
+    "height": 480
+  },
+  "camera_clearance": {
+    "establishing_shot": [],
+    "wide_shot": [],
+    "medium_shot": [],
+    "close_up": [],
+    "extreme_close_up": [],
+    "over_the_shoulder": [],
+    "shot_reverse_shot": [],
+    "tracking": [],
+    "dolly_in": [],
+    "dolly_out": [],
+    "orbit": [],
+    "pan": [],
+    "tilt": [],
+    "static": []
+  },
+  "frames": {
+    "1": {
+      "state": "COMPLETE",
+      "motion": "idle",
+      "camera": "establishing_shot",
+      "render_seconds": 3.711643,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000001.png",
+          "size_bytes": 315824,
+          "sha256": "441dc88b9bc7a642394d3b97a2f76ff5700e27cda8921a7d1e6797c24f95b20c"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000001.exr",
+          "size_bytes": 36892,
+          "sha256": "5db27018f7fada3e3c8b89623d25d4d5fefd509564ee345412e7a32ebc8bc30f"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000001.exr",
+          "size_bytes": 42982,
+          "sha256": "0e1edfa394908850cf9e9428e394f73cb381e5733c46130211bbe8feae4c4076"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000001.json",
+          "size_bytes": 2912,
+          "sha256": "2880cc31c9667eebfe9c3e57dae8c2c78ea062797056f43f78835330b66b23cd"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000001.json",
+          "size_bytes": 1996,
+          "sha256": "8ec24c37c4fc4f09b6eebe2d7fa9399da23b957fa359520ceab49e16d9497442"
+        }
+      }
+    },
+    "40": {
+      "state": "COMPLETE",
+      "motion": "turn_left",
+      "camera": "tracking",
+      "render_seconds": 1.294674,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000040.png",
+          "size_bytes": 338505,
+          "sha256": "becf84e347bf35942c7842e7ae5c4bf6f07d271de6374f0802f4e42165be20bb"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000040.exr",
+          "size_bytes": 740525,
+          "sha256": "52956e9e4df7beed75d457e20f53f431e9f9dc46addbb79d6a63d38c0ab5e9b6"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000040.exr",
+          "size_bytes": 69261,
+          "sha256": "9fff3c8948a5b558fa6d043286a6055592c952b1155a0cd54b9ebcb5bb2220c1"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000040.json",
+          "size_bytes": 3174,
+          "sha256": "35130b37a5f0a39df291f9e8420d1063e7b5e864f491c35bf6de10e5de9e1641"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000040.json",
+          "size_bytes": 2002,
+          "sha256": "ae237b9e7468887fd1c9bc029128c3e94fc6237017707e958cd962208394376b"
+        }
+      }
+    },
+    "80": {
+      "state": "COMPLETE",
+      "motion": "look_at",
+      "camera": "medium_shot",
+      "render_seconds": 1.872654,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000080.png",
+          "size_bytes": 355574,
+          "sha256": "fa3b21d2eeeab7603059e1fcc5941610f0efd0ab76917f8eb131c4239bf1a8a6"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000080.exr",
+          "size_bytes": 145075,
+          "sha256": "77e5fd4cd6a3a2d5b908c129f26aa5fe4dc00579b85c90e86ecfdf14dce30360"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000080.exr",
+          "size_bytes": 53971,
+          "sha256": "9756aa01667c1fafd81a1f88ebf6eac1317b0d172006f8e48301e8b587f4e469"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000080.json",
+          "size_bytes": 3003,
+          "sha256": "73c458840faf9f99c3326bd81b2ffeb3f51b5f9affc40d8aeb34b7ba09ac6144"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000080.json",
+          "size_bytes": 1993,
+          "sha256": "95300a46a3a62c9e670b52b87c1c1d62bcd9f4e531c0786a9d4189653ecb4b98"
+        }
+      }
+    },
+    "120": {
+      "state": "COMPLETE",
+      "motion": "point",
+      "camera": "orbit",
+      "render_seconds": 1.740816,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000120.png",
+          "size_bytes": 333080,
+          "sha256": "0790cf5f293b60b81d69ac90c24adcdaf7a0a6dfed244b4f1791371a86449ff9"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000120.exr",
+          "size_bytes": 881952,
+          "sha256": "aa8fc5d6f2abbe7617181bc84e812aef4842d5fec80d37a38525ad0c05955969"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000120.exr",
+          "size_bytes": 56562,
+          "sha256": "c6f516f2d3bcd94f4b164c9df6f8a9cca3864d371ad5aa471c935ba095260f45"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000120.json",
+          "size_bytes": 3011,
+          "sha256": "139fb2bf94c52d0bc643b3caae5f49be0772b9a87d3529c1b146f9d656167d66"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000120.json",
+          "size_bytes": 1991,
+          "sha256": "0b5bea526bfc406571093c34087e04e70cf91e43e05ad71d4e3f8425093db287"
+        }
+      }
+    },
+    "160": {
+      "state": "COMPLETE",
+      "motion": "head_shake",
+      "camera": "close_up",
+      "render_seconds": 1.89127,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000160.png",
+          "size_bytes": 333778,
+          "sha256": "0d2dbae7093ff027d77ccfe4ca38f089a5af34c5334004cb44cee85086f46690"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000160.exr",
+          "size_bytes": 86693,
+          "sha256": "155a6dfd28682a78ebaf87b9b44bcc3d354c2fb31ce73a8f55d45ccfeac7a414"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000160.exr",
+          "size_bytes": 29302,
+          "sha256": "a93f5e2dd0e27327767081707b382a4a4cee46d8aac63fc03c9ddf321f8fb04e"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000160.json",
+          "size_bytes": 2923,
+          "sha256": "5e41dbde4b67b0f3c43d3147a0146d69c79287c33b6f0b5ba0a2e7677f953f10"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000160.json",
+          "size_bytes": 1991,
+          "sha256": "962bacea1842abe6d073ff9084e35535611032ae79754ab57cabee9bdad28221"
+        }
+      }
+    },
+    "2": {
+      "state": "COMPLETE",
+      "motion": "idle",
+      "camera": "establishing_shot",
+      "render_seconds": 1.255538,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000002.png",
+          "size_bytes": 315814,
+          "sha256": "c523d9d127c843379f715d61ff5ac56dfb4e2b3ae13b9465c17b6565b6b8c331"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000002.exr",
+          "size_bytes": 36896,
+          "sha256": "678b64ef7704249f30ee47aef982f17070176aa4c2311bd9331c889e8738c3a1"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000002.exr",
+          "size_bytes": 43785,
+          "sha256": "d37ad44c26ef8015c55c990916d3bef3b150e6cb086b178288c35f04fc7fc313"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000002.json",
+          "size_bytes": 2991,
+          "sha256": "bc6d4637f775b10ec2da65fb7144ba2fa129d9277a967249ac55489d536f72c4"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000002.json",
+          "size_bytes": 2001,
+          "sha256": "ec7466c902966f681496fe1e007cac70c1708ac80138d4da4bad9a4c41cc401f"
+        }
+      }
+    },
+    "3": {
+      "state": "COMPLETE",
+      "motion": "idle",
+      "camera": "establishing_shot",
+      "render_seconds": 1.240628,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000003.png",
+          "size_bytes": 315642,
+          "sha256": "050f9e98915b4a083ebbafd699c61c92366bd2f0f78d3ddd7f6b309b7c601c3e"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000003.exr",
+          "size_bytes": 36933,
+          "sha256": "f6d007cf157c936c6501ee56554a0b993968cf8a29c24043b47604470295b949"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000003.exr",
+          "size_bytes": 43920,
+          "sha256": "ed939d2b5efaa2cf091b14844859339db4b850a6628d6ebd687fd53c6c44f8bf"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000003.json",
+          "size_bytes": 2994,
+          "sha256": "3f149a1170a8b023888c9ee5790d1f112874b4ca669db0e9c5b1552cd27cf9cf"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000003.json",
+          "size_bytes": 2004,
+          "sha256": "7754d0936990cdd1361f1f424a35fb10a18282e30864246f742464fc28b506a0"
+        }
+      }
+    },
+    "4": {
+      "state": "COMPLETE",
+      "motion": "idle",
+      "camera": "establishing_shot",
+      "render_seconds": 1.225544,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000004.png",
+          "size_bytes": 315403,
+          "sha256": "df77474dbbd5c53ef451d453c7b058bfa609a46a1f66d004814a0609c497e966"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000004.exr",
+          "size_bytes": 36909,
+          "sha256": "3c8838918e92e0f810846624891e21366fd873bc667607d13c81317fb62a11e7"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000004.exr",
+          "size_bytes": 43982,
+          "sha256": "c22bef82dd5dccdea28d18651526982fd09cc7d7f506b8312ce1e30444b0091c"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000004.json",
+          "size_bytes": 2995,
+          "sha256": "8f0726334d56e82cab6d93fcd7abc34a61dad1de7f26fbba777ec6c749e42010"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000004.json",
+          "size_bytes": 2004,
+          "sha256": "06af08df745753a57cc845a0cf2d4e55137a58d7b2b0031727d7ad0af019ef01"
+        }
+      }
+    },
+    "5": {
+      "state": "COMPLETE",
+      "motion": "idle",
+      "camera": "establishing_shot",
+      "render_seconds": 1.211976,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000005.png",
+          "size_bytes": 315652,
+          "sha256": "8501dcd017046181224bafdbf230e9cea45715a0664c15074684e74c05ff246c"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000005.exr",
+          "size_bytes": 36882,
+          "sha256": "05a38768c2b1ee6f4623ff47a594a959d53942e7d366f83903c30d50b8b76936"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000005.exr",
+          "size_bytes": 43699,
+          "sha256": "de348bd734f9d0bd8cb1f927d2c8f958cfa2703f73de17d32d5e60dc4f67ff22"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000005.json",
+          "size_bytes": 2992,
+          "sha256": "784d87c63a84966ecb351b2f6db4bbf2bff9de5292c69b587602dd2ff5979ef3"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000005.json",
+          "size_bytes": 2001,
+          "sha256": "801079c284abfb673e93eac62d66a76bdbe52b6f4fffaa0d1bb6c2609d325b0d"
+        }
+      }
+    },
+    "6": {
+      "state": "COMPLETE",
+      "motion": "idle",
+      "camera": "establishing_shot",
+      "render_seconds": 1.276404,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000006.png",
+          "size_bytes": 316001,
+          "sha256": "1a798d74e601c4ed03b8f5e1783ba02974235dd7c82762fcf862917054d2a074"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000006.exr",
+          "size_bytes": 36893,
+          "sha256": "8ee2235562a8fb5d4c93c2ac142ff6eb2940f25b2c96c08a3121f63c8a1061ee"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000006.exr",
+          "size_bytes": 43118,
+          "sha256": "e6fd9317c4b8a467cb6e1bc360e51a48cb30d38940cb3548aafec1d1a892637f"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000006.json",
+          "size_bytes": 2915,
+          "sha256": "fa01945730773d2ae18825aa2f5d8703f444ea7a14d058e7a4d0d63aa4f85ece"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000006.json",
+          "size_bytes": 1996,
+          "sha256": "fdd4e6b20f956a7a3192bc8fbe3b013f6593facb1dd27d101a47139b16a6d51a"
+        }
+      }
+    },
+    "7": {
+      "state": "COMPLETE",
+      "motion": "idle",
+      "camera": "establishing_shot",
+      "render_seconds": 1.197514,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000007.png",
+          "size_bytes": 315994,
+          "sha256": "020ddbf7aece7dea0b83adb9af4cc867c2367f8c8a94af1d09d389f16116b69d"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000007.exr",
+          "size_bytes": 36880,
+          "sha256": "1f2e0503ea5a96275d0d8b98533c37070ca33bcc8d6bcfcb2ac7183d6555769f"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000007.exr",
+          "size_bytes": 43735,
+          "sha256": "e5087ec1a319f4629bf590988611710d7e7b13dd35eef9d7c93a54dbbe92994f"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000007.json",
+          "size_bytes": 2991,
+          "sha256": "013fcaf0da3fe0c7a31841163e1ea9baf4beb6710a013284f8686304cff012a5"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000007.json",
+          "size_bytes": 2001,
+          "sha256": "aed5a82266fca580cacba47b9182d4920b1a138e0ca6cd7a1dd6076f56a79f20"
+        }
+      }
+    },
+    "8": {
+      "state": "COMPLETE",
+      "motion": "idle",
+      "camera": "establishing_shot",
+      "render_seconds": 1.25302,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000008.png",
+          "size_bytes": 315864,
+          "sha256": "9fe02869f17f3ed6c650e6c85b7c4952c302aca4ac2a2ddb97678d63a52ad455"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000008.exr",
+          "size_bytes": 36915,
+          "sha256": "a3da6131cd873de431341c4b7ff9e9c9cd45ffcf6cf4654b2ee2269954bc38c1"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000008.exr",
+          "size_bytes": 43943,
+          "sha256": "e1636c25affaaed518e099b5f2b0eda99f8d12dcc46ceb074ed5483a4033641a"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000008.json",
+          "size_bytes": 2994,
+          "sha256": "6580e3f4541369801e5807833847830088e5fa0517680d516de2453d86ebd795"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000008.json",
+          "size_bytes": 2004,
+          "sha256": "177086eeb12654bd0f7f129383df0ac788ee450fce9a547bb9c475f1caa17308"
+        }
+      }
+    },
+    "9": {
+      "state": "COMPLETE",
+      "motion": "idle",
+      "camera": "establishing_shot",
+      "render_seconds": 1.194329,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000009.png",
+          "size_bytes": 315952,
+          "sha256": "986d7c75fc5753a53b9367462dcd7b1efd92acd192dc52c0423cb6b8f978deaf"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000009.exr",
+          "size_bytes": 36881,
+          "sha256": "a1f8d4a1cad0b0eaea4b6c53faaacb2cc821ee4778a3660a966bc9d46b4d7142"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000009.exr",
+          "size_bytes": 44074,
+          "sha256": "5de64e408172f3d549eae77bd1cafef75dcfd1962742ccf65a695c9de461e8db"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000009.json",
+          "size_bytes": 2993,
+          "sha256": "7c5bd94803b47591ff0be5b6b28347c54aeb261f84d3d07f951b798ffb0bbfae"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000009.json",
+          "size_bytes": 2004,
+          "sha256": "ecd1dee558b69b8cf70383d2f5cfa4bfd1d84b88fe9ac30401c8c4ef09f97183"
+        }
+      }
+    },
+    "10": {
+      "state": "COMPLETE",
+      "motion": "idle",
+      "camera": "establishing_shot",
+      "render_seconds": 1.437582,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000010.png",
+          "size_bytes": 316132,
+          "sha256": "f651ebfdcd0547aa2986085a09ac28bba3af7853cf3c9bd9c5691747727f9569"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000010.exr",
+          "size_bytes": 36848,
+          "sha256": "38456a948221e2206cdd18d037f0c203f52a517225694a7e94df4b2fa4bb6859"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000010.exr",
+          "size_bytes": 43814,
+          "sha256": "7b7a9d09c8ec32164e5d4012d99a070c384a9e74be82d377171b0837f02c3bf3"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000010.json",
+          "size_bytes": 2991,
+          "sha256": "25c70bbed3f582b80d442a3110184df1851cc8ea4b17388ada2df28464e6cd36"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000010.json",
+          "size_bytes": 2002,
+          "sha256": "d74d6e6f8394613c1c19494def9a271546a4b03922127c69e165243017b6d3da"
+        }
+      }
+    },
+    "11": {
+      "state": "COMPLETE",
+      "motion": "idle",
+      "camera": "establishing_shot",
+      "render_seconds": 1.333513,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000011.png",
+          "size_bytes": 315824,
+          "sha256": "e835c4464fb885b12c4fefb5847130981cc6e4fb9d7c5eebfcaf638ef6774c11"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000011.exr",
+          "size_bytes": 36892,
+          "sha256": "4918ac1a10f22426ce25f6b9c774b393a2184a1dc8ae798f8714835f1380845a"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000011.exr",
+          "size_bytes": 42982,
+          "sha256": "6d00bb65e98ddd25f881f52ff842c9a7b6f2624bbdbc14df7a75f784854b181b"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000011.json",
+          "size_bytes": 2914,
+          "sha256": "55671c96e197893192d18c44478a06a42969ec7de061321b5dd3637f30d0acf2"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000011.json",
+          "size_bytes": 1997,
+          "sha256": "64be1ee0508fac782920becbcfb29e0d37df637deacc85948237addf41158c7a"
+        }
+      }
+    },
+    "12": {
+      "state": "COMPLETE",
+      "motion": "walk",
+      "camera": "establishing_shot",
+      "render_seconds": 1.198083,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000012.png",
+          "size_bytes": 316221,
+          "sha256": "f24408e55fc4ae7f0ebbce7b3818f50d529ec9c4a3b928531eb9688ad666ebc5"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000012.exr",
+          "size_bytes": 39177,
+          "sha256": "e8553cf68ec92208ba6a72b79c66638cce6a1e85de96b9cc1168e6b7006e5096"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000012.exr",
+          "size_bytes": 44577,
+          "sha256": "d8611e9fb111b2fa849a07f26925043a1ea82e17e3e2becca442da6695981ee7"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000012.json",
+          "size_bytes": 3033,
+          "sha256": "844faad485b95bb6e06e1225557a0660973bf7d8188322d7c92d6de0ce54d6cb"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000012.json",
+          "size_bytes": 1996,
+          "sha256": "10eaaa1eab6b0a0db4305ddd983851ce3b6d1d016e16270f4770afe2ffa82580"
+        }
+      }
+    },
+    "13": {
+      "state": "COMPLETE",
+      "motion": "walk",
+      "camera": "establishing_shot",
+      "render_seconds": 1.164457,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000013.png",
+          "size_bytes": 316809,
+          "sha256": "9f1cac573b41eb5373a4ca9f88d813bbc50633c7f67f9a1369a3de93dd534343"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000013.exr",
+          "size_bytes": 40207,
+          "sha256": "f8f74ca0977fb8c4321dd355c2bdd5bea0befcb7a8313735fd097d211dfe9dc4"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000013.exr",
+          "size_bytes": 45987,
+          "sha256": "bb2af80bf1e3489d583ec2cf2c2436c945313a0466656833af573f098d1c567c"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000013.json",
+          "size_bytes": 3144,
+          "sha256": "66337559bfc0baa749aefd6226fe2d3e10b3c9127d522bab0fbdcd7718904b15"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000013.json",
+          "size_bytes": 2004,
+          "sha256": "303cdf6ec632c5afb4f90aee7dd6242ac7505d2ad5d1f4371d3b600a1fb1644e"
+        }
+      }
+    },
+    "14": {
+      "state": "COMPLETE",
+      "motion": "walk",
+      "camera": "establishing_shot",
+      "render_seconds": 1.191808,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000014.png",
+          "size_bytes": 317284,
+          "sha256": "094a5e7a9522ba4b241b08e0a4fea2ff791dbafe927090c1c2688772a0a5e73c"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000014.exr",
+          "size_bytes": 40409,
+          "sha256": "0703e780a0dbbedfb58092ddaae360fbda4ab3beecc4504bb3e0c2f84063b2a0"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000014.exr",
+          "size_bytes": 45768,
+          "sha256": "08b288edfeb6dd53c1430e452b8054a973f4dbb213a383b9850912e5fae9c2c8"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000014.json",
+          "size_bytes": 3141,
+          "sha256": "f62d8310368acf4defc3fce3c9348cbb4752523edf8035f88b41059edc0e0637"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000014.json",
+          "size_bytes": 2000,
+          "sha256": "72b5e426d3e72d3d0992573132fd3831da62a1a993edf4f37cac765606edc6df"
+        }
+      }
+    },
+    "15": {
+      "state": "COMPLETE",
+      "motion": "walk",
+      "camera": "establishing_shot",
+      "render_seconds": 1.178097,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000015.png",
+          "size_bytes": 317246,
+          "sha256": "7a543f2d8a2002beb5c3dad697478379044ef3518928893dd02c04052ec5de50"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000015.exr",
+          "size_bytes": 40335,
+          "sha256": "59f821ea75af298e1214dbbb9bfc93dc18a1e8dfb388387608c4086e75f5f2de"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000015.exr",
+          "size_bytes": 45604,
+          "sha256": "e23b440a8dd51a75f409b9b66f18c8a515d6f5fa246563228831d89becc780d4"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000015.json",
+          "size_bytes": 3142,
+          "sha256": "a0a1e6af00db8be2c5a20c444754d77ffb970ae623a1d34359a9ab9e562c8448"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000015.json",
+          "size_bytes": 2003,
+          "sha256": "f1071ef04e5f234f791c7f0c291f866426f35792c010a2c0af865ab794fa3491"
+        }
+      }
+    },
+    "16": {
+      "state": "COMPLETE",
+      "motion": "walk",
+      "camera": "establishing_shot",
+      "render_seconds": 1.188658,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000016.png",
+          "size_bytes": 316661,
+          "sha256": "032dc1e517c7bdd6379b6a8612e924c8fafd37d922c48fd0336b268bd994a110"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000016.exr",
+          "size_bytes": 40038,
+          "sha256": "d1295c6a231b25efef14a418f57de2c7baac506f3c3ed93b2345467a7e926bee"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000016.exr",
+          "size_bytes": 45983,
+          "sha256": "de1a7da53813c72e8359195e55c729b5fd356a90e42e0d90c054b44aeba00114"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000016.json",
+          "size_bytes": 3144,
+          "sha256": "6d5379719c0d4829c8c5c4d2718479f3864f734f0fce2177cf20c5eb95b14a6c"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000016.json",
+          "size_bytes": 2003,
+          "sha256": "2a4c0f7a6d3cf106e5cabd6139159377b2632e3dad6853befc29ae3bd010acbf"
+        }
+      }
+    },
+    "17": {
+      "state": "COMPLETE",
+      "motion": "walk",
+      "camera": "establishing_shot",
+      "render_seconds": 1.160432,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000017.png",
+          "size_bytes": 315833,
+          "sha256": "e35e81a90e8e6736d427993070a379fff88768393b8d7e970756ca77f4bdc613"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000017.exr",
+          "size_bytes": 39144,
+          "sha256": "41c645dc0018c859007d333d52427d49cf38cbb1b625e17bd63ae3cccb9f25d8"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000017.exr",
+          "size_bytes": 44810,
+          "sha256": "53cc6776854460ed4a8889892e2ff962a1462c92c5e8b53e857130605bc8b6b6"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000017.json",
+          "size_bytes": 3037,
+          "sha256": "24fe87a149fea05a78e8576ca29251fac1e9d973f2d739662997fb57d0f0b3a0"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000017.json",
+          "size_bytes": 1996,
+          "sha256": "ae5cd1f6a0dc473c8c80b6ea7747717e4f1bfb5d339a0b3c68cd8f32ce112279"
+        }
+      }
+    },
+    "18": {
+      "state": "COMPLETE",
+      "motion": "walk",
+      "camera": "establishing_shot",
+      "render_seconds": 1.163388,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000018.png",
+          "size_bytes": 316494,
+          "sha256": "4f7cc89fd5c1c4c7c02f797fd4b02c6f1cf3f1257b9110dec52a01510d06920e"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000018.exr",
+          "size_bytes": 40243,
+          "sha256": "c2d61938f37400c6a223140c3197b4ad22cce7680cf19d0965afff3228d1d8e6"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000018.exr",
+          "size_bytes": 45829,
+          "sha256": "fa732b6c93c6957aa7f3bb75da5fabfc1f90251e2a348aef8ae1530382206b0e"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000018.json",
+          "size_bytes": 3145,
+          "sha256": "e05c47025e25edeb70ace645127579fe848da5ff979d102c1a80230f44338bda"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000018.json",
+          "size_bytes": 2003,
+          "sha256": "3a1028702c7fc33ce579b62b8189cd8efabac8f15161e1258843600794061512"
+        }
+      }
+    },
+    "19": {
+      "state": "COMPLETE",
+      "motion": "walk",
+      "camera": "establishing_shot",
+      "render_seconds": 1.169488,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000019.png",
+          "size_bytes": 316505,
+          "sha256": "b315fa2307b8d03bf168b064621d982c805ad63198f85cf98519d8e9c2213ecb"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000019.exr",
+          "size_bytes": 40411,
+          "sha256": "c25cf6958c8a9fdc5a7fcadd9b2a4e24a8d5ce0512643dfe240fea673c5ea41b"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000019.exr",
+          "size_bytes": 45602,
+          "sha256": "73098cb790efd4a738742887ab315c89e7912af502a550fc2c92767e3c443bf4"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000019.json",
+          "size_bytes": 3142,
+          "sha256": "da7968784e6397deee05926c993a277090a6fe1535ded32709ac293e1e2715e5"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000019.json",
+          "size_bytes": 2000,
+          "sha256": "ba414f40ad91aa203124435c7b577cc41c453aa5d10a1bc86911fc81463118dc"
+        }
+      }
+    },
+    "20": {
+      "state": "COMPLETE",
+      "motion": "walk",
+      "camera": "establishing_shot",
+      "render_seconds": 1.193607,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000020.png",
+          "size_bytes": 316661,
+          "sha256": "bd95cbfc512b22c6bd56a2e8f5167c266a78659aeed1db7ca04b346033a70864"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000020.exr",
+          "size_bytes": 40322,
+          "sha256": "98c27799ac79341141a888a9eef1a73a7e2fc9e1b667356aef177dd77b1d0250"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000020.exr",
+          "size_bytes": 45385,
+          "sha256": "1ca9209046b939e6b343ba9d9f4c0b19ca6ad378e0f992fb41e6fccdb7cab55e"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000020.json",
+          "size_bytes": 3139,
+          "sha256": "5304ebdec59c8c91e7281dabbd92c8a9cac54a3479531c4f25f7ad509692e916"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000020.json",
+          "size_bytes": 2003,
+          "sha256": "6fa80e830be87eeb835f693b369764b9d80081cd033e98627b46f6590ab19a17"
+        }
+      }
+    },
+    "21": {
+      "state": "COMPLETE",
+      "motion": "walk",
+      "camera": "establishing_shot",
+      "render_seconds": 1.184974,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000021.png",
+          "size_bytes": 316694,
+          "sha256": "65083d8b91414775935367cf33b6d53bdf4a28ad9cb86dad055b9b8c398acf5f"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000021.exr",
+          "size_bytes": 40049,
+          "sha256": "10ac62a310c3d7d7c96fb34967eed7628e2424c06d3b56491fdbc1f741de9941"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000021.exr",
+          "size_bytes": 45678,
+          "sha256": "bf67cc33d03effd1a043e55f6610931335e575c2659d05603c53c929023a2e19"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000021.json",
+          "size_bytes": 3141,
+          "sha256": "0024063ff0aab89456a251d833e253826d9183091953faae02159274f911a781"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000021.json",
+          "size_bytes": 2004,
+          "sha256": "5e6cd55a6603a38143a86a67b2b3e062fa72f97c3cf57175a84f4865eb56d129"
+        }
+      }
+    },
+    "22": {
+      "state": "COMPLETE",
+      "motion": "walk",
+      "camera": "establishing_shot",
+      "render_seconds": 1.189444,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000022.png",
+          "size_bytes": 316221,
+          "sha256": "8fee5712e321deaa8ae9c118e8eb590a91ca785b06322d794b49ae33d8c48f96"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000022.exr",
+          "size_bytes": 39177,
+          "sha256": "a52ecd8d5d9a2e1ebcb97efd18c211571860bbe99ff15dd5a5a106cd9b4c75fc"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000022.exr",
+          "size_bytes": 44577,
+          "sha256": "da270be742ca1d8aa190c2769506e1782c2cd7b872f96b5d833f57ddb7ae3257"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000022.json",
+          "size_bytes": 3034,
+          "sha256": "b2f2b23b6f188db75bf01709a38eb6324bef7d7f551d7ef7e9efd546c7cb9931"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000022.json",
+          "size_bytes": 1996,
+          "sha256": "864c1ae154ecd0feb65449633b51387599157a31d6f1f360df51bb1833d67b7c"
+        }
+      }
+    },
+    "23": {
+      "state": "COMPLETE",
+      "motion": "run",
+      "camera": "establishing_shot",
+      "render_seconds": 1.174801,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000023.png",
+          "size_bytes": 316465,
+          "sha256": "b1c04a62c13fa092cf4755104c43a23482a4bf8397fbc78572e615967108c6f4"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000023.exr",
+          "size_bytes": 38621,
+          "sha256": "4e8d28ceae251b44ef010d2f118451805e4180c4d5fe6291b45e53d6b36f2bf8"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000023.exr",
+          "size_bytes": 44837,
+          "sha256": "2a348fcefacfee171d51dd96ed72b6750e88ea4a94ead5b401546333375485e6"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000023.json",
+          "size_bytes": 3027,
+          "sha256": "ba0d78f79ac624daad017c8cd0d918cbd0e9d40dd00b0f1cebe2a6c008c77532"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000023.json",
+          "size_bytes": 1993,
+          "sha256": "8dbba66975401af3c2bf9cb4fc4940b3d5af68f75fb6628e0cb7466f0e404056"
+        }
+      }
+    },
+    "24": {
+      "state": "COMPLETE",
+      "motion": "run",
+      "camera": "establishing_shot",
+      "render_seconds": 1.1814,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000024.png",
+          "size_bytes": 317366,
+          "sha256": "9c237e38a2ee47b67f288d98e6d1d0c3c22e6061840062f0cde5215292284850"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000024.exr",
+          "size_bytes": 40344,
+          "sha256": "cfaea12d35e136cf266e39250160f206e18e530293a781d8bb2480bffb6ad851"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000024.exr",
+          "size_bytes": 46578,
+          "sha256": "3683cafc735527de1c3a2e07530c8cbd023d4cf28527c4e3403cbff9b3aab99f"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000024.json",
+          "size_bytes": 3146,
+          "sha256": "24dcd174efaa3afca8fd1a3fb85e8331eadb89d52ecbd852ba26aa77928bd683"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000024.json",
+          "size_bytes": 2000,
+          "sha256": "da0bb5777cbc2195448157e3dfba0692cc6f42ca64933a23e4ebb8c4e4f648bb"
+        }
+      }
+    },
+    "25": {
+      "state": "COMPLETE",
+      "motion": "run",
+      "camera": "establishing_shot",
+      "render_seconds": 1.176516,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000025.png",
+          "size_bytes": 317801,
+          "sha256": "f4e15246c5460118a606850e01ece35922190a0d1192542daa369cdd04832117"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000025.exr",
+          "size_bytes": 41580,
+          "sha256": "28b07dac9632a9f7bccd6fc3beeeb8e2a773d7652ab0b625f6585422d3a2cf41"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000025.exr",
+          "size_bytes": 47069,
+          "sha256": "17ffbe1bb837ac76266743862bdd3ced62e25960122acf5e65bef7bcdb99c5f3"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000025.json",
+          "size_bytes": 3147,
+          "sha256": "fd75b6cee55d8cc52ca072d8bb877e4501efe284b282c7766f6c1659ad37a2f6"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000025.json",
+          "size_bytes": 2001,
+          "sha256": "d66dfbdded0ba645b890e857f2aea047ceffb6563ba67cecbb2b0a55393c4a1a"
+        }
+      }
+    },
+    "26": {
+      "state": "COMPLETE",
+      "motion": "run",
+      "camera": "establishing_shot",
+      "render_seconds": 1.159746,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000026.png",
+          "size_bytes": 317608,
+          "sha256": "fa38d4c5e4b3ba0cbfc149be40a8fc8fc2f152b26ec0bedbfbd3a8ed39d815e6"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000026.exr",
+          "size_bytes": 41371,
+          "sha256": "7b64e6e2ab591ba059d92262643fa3a0d1baf1c215212302005967d0990d0d1a"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000026.exr",
+          "size_bytes": 47322,
+          "sha256": "d63b576bbcad0e24125987c95b9c617e119cd5a630dc522a08a007226269f752"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000026.json",
+          "size_bytes": 3144,
+          "sha256": "469f311b2008242b03338d188821c2f4a05d3a4a2a23b162646dd7449c47bf47"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000026.json",
+          "size_bytes": 2001,
+          "sha256": "a96f25af612c34e5985c85fbac1727f152bccd8c6022ba002adacd70bfcaeb11"
+        }
+      }
+    },
+    "27": {
+      "state": "COMPLETE",
+      "motion": "run",
+      "camera": "establishing_shot",
+      "render_seconds": 1.174276,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000027.png",
+          "size_bytes": 317476,
+          "sha256": "c56e9bba6e1c36ace8c0b4f8f7531928770df0a4b86a7a09f3c7d0619d9e0a57"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000027.exr",
+          "size_bytes": 39598,
+          "sha256": "7419ef901d11e28a7612164b20a86d252fe0d8ec719e5ab361a4f21fc7a9cbdb"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000027.exr",
+          "size_bytes": 46678,
+          "sha256": "b51210c305705a523889efec60b0dda26535c5145526ebabce936d4a1d75e42e"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000027.json",
+          "size_bytes": 3145,
+          "sha256": "14085ffae363c68ada1a3a33e793ba465914e974371c953b318907b5bd6ff705"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000027.json",
+          "size_bytes": 2003,
+          "sha256": "c214a7d71407ffd45c262a35244ac808d042369ed577cff2305153f2851d92c1"
+        }
+      }
+    },
+    "28": {
+      "state": "COMPLETE",
+      "motion": "run",
+      "camera": "tracking",
+      "render_seconds": 1.107794,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000028.png",
+          "size_bytes": 343692,
+          "sha256": "96425001e90bb2bcbfd4445eb678d6b4233d7e827d25e5bab96d753d7430e578"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000028.exr",
+          "size_bytes": 761364,
+          "sha256": "3354aac5c35fed82b814991aa9a5241239b1c40b34e043b96f52800d2da1f9e6"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000028.exr",
+          "size_bytes": 67667,
+          "sha256": "04b2441da993f1fe24af87cc8f1088511748e524409b5f7807baace4c0deb340"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000028.json",
+          "size_bytes": 3031,
+          "sha256": "7f419700a13464f3347422ad84286ac067ebec15ddfb3dd12b9ac62ba3eb03e5"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000028.json",
+          "size_bytes": 1982,
+          "sha256": "8b1ff98412ec3c99380f80c014365de4ea8a90c80df083ecb58879060f038c43"
+        }
+      }
+    },
+    "29": {
+      "state": "COMPLETE",
+      "motion": "run",
+      "camera": "tracking",
+      "render_seconds": 1.113803,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000029.png",
+          "size_bytes": 342483,
+          "sha256": "4dfc56b5dde340088778b41a5d90646e91e349e8c31dc337306117828c0cb2f8"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000029.exr",
+          "size_bytes": 758642,
+          "sha256": "a235d672edbadc57b462c46d2764ea7c8fe94386213653e84dbf8bfaea94aed1"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000029.exr",
+          "size_bytes": 66292,
+          "sha256": "c65f9931863244baeff6a23ce12e82df04ba325522882037b503d3f73b809649"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000029.json",
+          "size_bytes": 3147,
+          "sha256": "e374fa20c1470c435438f57118c1b224df333bbadaf9796c4a4bb8a95aaaa2e1"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000029.json",
+          "size_bytes": 1991,
+          "sha256": "8e6678eb91de5b3c8de09c649b319cde16e222a13a4c7d3ff473679291d9f65c"
+        }
+      }
+    },
+    "30": {
+      "state": "COMPLETE",
+      "motion": "run",
+      "camera": "tracking",
+      "render_seconds": 1.102945,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000030.png",
+          "size_bytes": 344385,
+          "sha256": "37b52b9bd54f547be97fe911f2bf0220acef2aaa51f309ea6b64b4f1ef2b44eb"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000030.exr",
+          "size_bytes": 771525,
+          "sha256": "bd505f02f1599e65446e3c81849b4a5bbdc754a7281954b718e292167da337a6"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000030.exr",
+          "size_bytes": 68515,
+          "sha256": "b51203914b4c0286b5843639d26f8ec32501e244b484170f6622b568903ca007"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000030.json",
+          "size_bytes": 3148,
+          "sha256": "212c20a97568d87013046cf1bbb5e25f3bc348c3b256f3d0eb1d596c101949a0"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000030.json",
+          "size_bytes": 1991,
+          "sha256": "76fb3149c01c39c89772073cfb2fc032cc9f7aa2a300db2708125f8dd5a7905b"
+        }
+      }
+    },
+    "31": {
+      "state": "COMPLETE",
+      "motion": "run",
+      "camera": "tracking",
+      "render_seconds": 1.114663,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000031.png",
+          "size_bytes": 345070,
+          "sha256": "d9a93acac88a72cc2751a511c4ff192a237b25423c5e7072224b901195aa8756"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000031.exr",
+          "size_bytes": 771134,
+          "sha256": "5f3e0f70d639cbb2c726a98d2ceebbd775171a7a31547e31248404da6c304b46"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000031.exr",
+          "size_bytes": 67847,
+          "sha256": "697ab601ef041c02e796bae477a04d88aeb75d48be65fdfb880afd85f608d8ff"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000031.json",
+          "size_bytes": 3141,
+          "sha256": "5a4adae6c18a30edb680ee31428b4e329c3d03711004e2df47560b102517ecc9"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000031.json",
+          "size_bytes": 1989,
+          "sha256": "74232dd866b43524eac13b649976f359b25cdff5d29921ebe8151a0a87c8bcc0"
+        }
+      }
+    },
+    "32": {
+      "state": "COMPLETE",
+      "motion": "run",
+      "camera": "tracking",
+      "render_seconds": 1.153543,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000032.png",
+          "size_bytes": 342063,
+          "sha256": "6b023f4f26c2e810966800649f2675c53842d395bd2115a4cc4ba66715dfdff5"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000032.exr",
+          "size_bytes": 758096,
+          "sha256": "5ad0b255551d054a5ac8bc09b422c65585db846966567e2a45f018067738532e"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000032.exr",
+          "size_bytes": 64851,
+          "sha256": "93696f7209486b3ad3700e981436a219f956960b45a78af6df519394ab629209"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000032.json",
+          "size_bytes": 3142,
+          "sha256": "f93bda09ba9c57cd37872f5091cac5048ed57a3cfabd6571eaa68925ddb88319"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000032.json",
+          "size_bytes": 1992,
+          "sha256": "4d91d73324ad772e14bf22f21181ea94767a5568476b87cbc93c5aba180e3072"
+        }
+      }
+    },
+    "33": {
+      "state": "COMPLETE",
+      "motion": "run",
+      "camera": "tracking",
+      "render_seconds": 1.119491,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000033.png",
+          "size_bytes": 342283,
+          "sha256": "2098c0dc3513d00e723e40da3fb33cf871a88dcb4159281ad563b0e780db8b6c"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000033.exr",
+          "size_bytes": 764666,
+          "sha256": "23149464315de4af657c5a0bd7a9d29e9d79655297ec10e64830c75613d64c01"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000033.exr",
+          "size_bytes": 64090,
+          "sha256": "3f05f64f2a6ebe14943e8fa8463ae26e20804dd55dd636c10c5e3f551e7758ef"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000033.json",
+          "size_bytes": 3028,
+          "sha256": "44fbfc49b79bc9639e3272c9b0747c7a6d1cffcf04b4fb26b234c6a9f3866550"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000033.json",
+          "size_bytes": 1981,
+          "sha256": "c8cbae8e03951823710537fe1b8e277f5522ec26a40ce99914e210aac4fef2cb"
+        }
+      }
+    },
+    "34": {
+      "state": "COMPLETE",
+      "motion": "turn_left",
+      "camera": "tracking",
+      "render_seconds": 1.11193,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000034.png",
+          "size_bytes": 343379,
+          "sha256": "b5d90edb4125652ed320efb49eaa4fedb5e9430645580c8f9200a803705075c2"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000034.exr",
+          "size_bytes": 766614,
+          "sha256": "6f1da04005a8ceebff22a396e0b743771e4f1360444baafe061eb55a4c4e0043"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000034.exr",
+          "size_bytes": 64706,
+          "sha256": "53b5e542df28d5fac42b8a64c7e55ca379ec449e4d38388d4c8fe7476cfa733c"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000034.json",
+          "size_bytes": 2918,
+          "sha256": "7f81743e81af4ff99e8f45d1382a00d33dd7bb0d6b85944f858819e3320b816f"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000034.json",
+          "size_bytes": 1978,
+          "sha256": "1e4de4c6b0b016602fe5832426ea1467ae90767268247b27ae485a184f43dac4"
+        }
+      }
+    },
+    "35": {
+      "state": "COMPLETE",
+      "motion": "turn_left",
+      "camera": "tracking",
+      "render_seconds": 1.084666,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000035.png",
+          "size_bytes": 345998,
+          "sha256": "23afb778dc0be8ae997ca487e5e832347b44b462292ac3dd498cc83bd5c989f4"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000035.exr",
+          "size_bytes": 768824,
+          "sha256": "0e45b2bd57f90781da8c6356d1c1b5e543bd4a6268470ebecfa51ab6360e0994"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000035.exr",
+          "size_bytes": 63895,
+          "sha256": "647a8d26e4d7eeeaf3a89278cfee43dea063c838c187481abd3ff212986adb83"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000035.json",
+          "size_bytes": 3170,
+          "sha256": "d9151cae0e4b77c2b3dc5d7b8bee9c3984030e07310ef6e755ca850f6318e280"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000035.json",
+          "size_bytes": 2000,
+          "sha256": "5a4e96aa6008ae561d4304479d02a7b6467e5c9b2161110a41af11e6bbcf9325"
+        }
+      }
+    },
+    "36": {
+      "state": "COMPLETE",
+      "motion": "turn_left",
+      "camera": "tracking",
+      "render_seconds": 1.103385,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000036.png",
+          "size_bytes": 349772,
+          "sha256": "32d73bf8b3898cb3af4c36336b521d47944b340850e17455eabee9b65081a707"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000036.exr",
+          "size_bytes": 775958,
+          "sha256": "b75c42df76f8f751aedb32b18968d6af7782cd80aa5f0af4564f06aaed9af201"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000036.exr",
+          "size_bytes": 67874,
+          "sha256": "2a61d333a13174117bf80ce7fda61577f8db13c992038f6a354c8473353efc0b"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000036.json",
+          "size_bytes": 3169,
+          "sha256": "70ebdd7392ce7cca21df50272d8fc72c50c91976fe79d2c1b1d6fba8c4689917"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000036.json",
+          "size_bytes": 2000,
+          "sha256": "301b6585a769c04ccd853b3bbe0d178ef68a9b02effc7009da71cb75b6f12eb1"
+        }
+      }
+    },
+    "37": {
+      "state": "COMPLETE",
+      "motion": "turn_left",
+      "camera": "tracking",
+      "render_seconds": 1.078361,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000037.png",
+          "size_bytes": 348895,
+          "sha256": "fc0f337aafb033da6cf47d9ebf850b979841913839c6db0325c43c99ec783a62"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000037.exr",
+          "size_bytes": 764639,
+          "sha256": "d908a30291f45cf30b2db5e798fc3ccf6fac70a6775e0a40ca5451c662f6b026"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000037.exr",
+          "size_bytes": 70148,
+          "sha256": "5b333dce6cd8f815116c42c032873f47a2cbb6e8727aeb6d0d089cd547392688"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000037.json",
+          "size_bytes": 3173,
+          "sha256": "24bb841f3eb08d8cc2dce4c4cf78e4ca0d0f73da84952ec4f3b44d6ad3fcbd03"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000037.json",
+          "size_bytes": 2003,
+          "sha256": "f2558655103d40ffb6e35da552a405be99a4a51b14756a9235ff38eb1667a1c1"
+        }
+      }
+    },
+    "38": {
+      "state": "COMPLETE",
+      "motion": "turn_left",
+      "camera": "tracking",
+      "render_seconds": 1.078751,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000038.png",
+          "size_bytes": 349680,
+          "sha256": "f161a3096ecab402416ba3b39ea531c1038934ae09ac6bb0f1e9b14192f2e9c0"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000038.exr",
+          "size_bytes": 781357,
+          "sha256": "bfb76cf21d14cfa42fd7c0797e15822f560f0e320d3b010d3035577912835cee"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000038.exr",
+          "size_bytes": 74971,
+          "sha256": "68a940c4c6292d4801a6d01e10ce894a5b3c7959d5c6c9f1a38a00bc554c5ab5"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000038.json",
+          "size_bytes": 3174,
+          "sha256": "29494fce6a0b882c07e109b833c26700a50b56c509110a1868828ff7d24f167c"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000038.json",
+          "size_bytes": 2001,
+          "sha256": "dbf81603154b6ba86e9be5836d113c7e87e0566b3422c172aa38aa4ffbdc113b"
+        }
+      }
+    },
+    "39": {
+      "state": "COMPLETE",
+      "motion": "turn_left",
+      "camera": "tracking",
+      "render_seconds": 1.103084,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000039.png",
+          "size_bytes": 346125,
+          "sha256": "876305d935825f0cec53795e40d9f277968ba02f1e39a8b8bc0e031cc0665abe"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000039.exr",
+          "size_bytes": 760322,
+          "sha256": "16718310fab23fce9706d56c33197a7a4be01bfa9c7f294d6175ca121788c944"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000039.exr",
+          "size_bytes": 72341,
+          "sha256": "0ec791ccdfc3df1aed0cb7787533cea305bf5bf27009b4b106811c27a54398fb"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000039.json",
+          "size_bytes": 3161,
+          "sha256": "32d482222ae89edd9749416daa2e5d2e157ff148f6220daf99959ccca8338e8a"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000039.json",
+          "size_bytes": 2004,
+          "sha256": "0f7c96768347ab8d0307b4d63cb8301eeeb8129d503083faba18960350dcf34c"
+        }
+      }
+    },
+    "41": {
+      "state": "COMPLETE",
+      "motion": "turn_left",
+      "camera": "tracking",
+      "render_seconds": 1.081576,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000041.png",
+          "size_bytes": 332376,
+          "sha256": "67c75ee3f874d881131f81db69e1a2606e988f37d1cb065d7ed5a784abda0a22"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000041.exr",
+          "size_bytes": 741421,
+          "sha256": "ef44a94f6ec503f48d9233b050144542dd8f1f2c89ef8c1610323e8113fc5dc9"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000041.exr",
+          "size_bytes": 69538,
+          "sha256": "41ca846a27d54d03fdb37ff7e1bbe52a02609795255ceafcb8d91157b4fd0773"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000041.json",
+          "size_bytes": 3178,
+          "sha256": "f64edef0bdec2f8bacdc7e24c8af15af37776adef5a953af72fcc64fa476ac71"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000041.json",
+          "size_bytes": 2008,
+          "sha256": "fc4d574657c5ef4db7b42e4503862df098ed937cd4cc5679b5d8cdb31e8ed658"
+        }
+      }
+    },
+    "42": {
+      "state": "COMPLETE",
+      "motion": "turn_left",
+      "camera": "tracking",
+      "render_seconds": 1.033558,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000042.png",
+          "size_bytes": 324249,
+          "sha256": "d3bf8d2f1faa962ee606d0f0fdbe09e6f9551590c2247bdc20dca90b18c440e6"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000042.exr",
+          "size_bytes": 731630,
+          "sha256": "7816b33ef586e8d8bc6822d358234ea0db45c8b4c027eb080dcd1c9215fcda7d"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000042.exr",
+          "size_bytes": 67303,
+          "sha256": "6d112843033a012e095e8ed33c4ab7375af6b321beec8e1c3cb9fea77ac72ca9"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000042.json",
+          "size_bytes": 3176,
+          "sha256": "1d6e2907184b8e20054f979033742a0437ded76b5c9969d0b62d347f5e7f3727"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000042.json",
+          "size_bytes": 2002,
+          "sha256": "78350359692f39a7468a80cec2c16b055e1e23cf454bd1413664b95c0a77c5e9"
+        }
+      }
+    },
+    "43": {
+      "state": "COMPLETE",
+      "motion": "turn_left",
+      "camera": "tracking",
+      "render_seconds": 1.031243,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000043.png",
+          "size_bytes": 316517,
+          "sha256": "ef5dbeec6c3d8566cf205e0f19d1f116e6925ce8e7576bb6cf696ff150f35a30"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000043.exr",
+          "size_bytes": 742877,
+          "sha256": "b85ce492312b2c4fbbe88ee8901e3e79f4b54bbb2f2bccc1cd927f145700ed73"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000043.exr",
+          "size_bytes": 61356,
+          "sha256": "223721be22a24ec625f31db07a552fe1c90a1e93491d2cdbfb0c163b67c46417"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000043.json",
+          "size_bytes": 3175,
+          "sha256": "dd0bf660adafe3fa083b2d70771ee5b29c3832ba1e97999e693c2ae8e298600d"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000043.json",
+          "size_bytes": 2008,
+          "sha256": "18f59e619e81eb2e4cb8124b50888c84c16cdec54a5ac193657b64d366f85b74"
+        }
+      }
+    },
+    "44": {
+      "state": "COMPLETE",
+      "motion": "turn_left",
+      "camera": "tracking",
+      "render_seconds": 1.146591,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000044.png",
+          "size_bytes": 306924,
+          "sha256": "fe9b76dc2e82e0e69e087d738108aeaf8072bc45542b477dba1f2c9fd0c8edb3"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000044.exr",
+          "size_bytes": 678132,
+          "sha256": "03e5afb50fb70829755f66b0d966119b57b4f3290f81bdc8a59a1e8651f537f3"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000044.exr",
+          "size_bytes": 40257,
+          "sha256": "f72108c9d32777b1add9c01270aaf7d11423a4624f6de30146d68af84895a4ac"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000044.json",
+          "size_bytes": 3148,
+          "sha256": "a1e90b4f659c52c7c8051508e76751e7d952ecc44796788f03f719550ed6cba0"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000044.json",
+          "size_bytes": 2010,
+          "sha256": "3194d59ae4c31c48a88833bef15e1f335024d17a494086f1877895ff73432b86"
+        }
+      }
+    },
+    "45": {
+      "state": "COMPLETE",
+      "motion": "turn_right",
+      "camera": "tracking",
+      "render_seconds": 1.107152,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000045.png",
+          "size_bytes": 344137,
+          "sha256": "ba017f274948a08f6d6f56a3a46d9ae413025a4ae59f1bd8d301cf25f4ae99fc"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000045.exr",
+          "size_bytes": 757368,
+          "sha256": "d1bbba0a214fe90ba282e42df2df4edc67dd70112a2da08b149c77ff965a80ed"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000045.exr",
+          "size_bytes": 63266,
+          "sha256": "9d2bfaddff502a2af6d053b6bec804c629b469155252937fc40706878ebd85db"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000045.json",
+          "size_bytes": 2920,
+          "sha256": "ca57751c0cfb92294d39fd157fcc2acaf58e0ccce0c14c0771040df9ca3ff399"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000045.json",
+          "size_bytes": 1982,
+          "sha256": "0e1cc8daacb8da70cfa17fcbb4bb0a7f51b7ebca74b5e2184b444f0fa94356f6"
+        }
+      }
+    },
+    "46": {
+      "state": "COMPLETE",
+      "motion": "turn_right",
+      "camera": "tracking",
+      "render_seconds": 1.135524,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000046.png",
+          "size_bytes": 341649,
+          "sha256": "eef65e59c702d4ead9b263f89607988abee1c58c12022e788f02e1ff857edbe2"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000046.exr",
+          "size_bytes": 722910,
+          "sha256": "bd098eb95124a7ddade9c0f90aeb3e21f6d0c85c9f92e271844fdad690e42c18"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000046.exr",
+          "size_bytes": 65036,
+          "sha256": "9696475604decf8e9c3146dfef6724da6921ce62017fbf49770b1083560d8cb4"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000046.json",
+          "size_bytes": 3155,
+          "sha256": "3d5b3be4f2ad98fa3d63c6ee6b1ebd804f05468a66731faa807d26ee7feecac6"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000046.json",
+          "size_bytes": 2001,
+          "sha256": "6ad629adb30cdedf67b04ea9531811500a63fa3f9c020851a89a869ade2231be"
+        }
+      }
+    },
+    "47": {
+      "state": "COMPLETE",
+      "motion": "turn_right",
+      "camera": "tracking",
+      "render_seconds": 1.099598,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000047.png",
+          "size_bytes": 338259,
+          "sha256": "62dac38053910902e9a78a4ef0aa0b348733fa21fed291c5b20134bb71d2b140"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000047.exr",
+          "size_bytes": 581769,
+          "sha256": "30e07e1ae4df7e1a71456e246b77633bb26f0443550bfc15e7c14434fd4425b1"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000047.exr",
+          "size_bytes": 65246,
+          "sha256": "2d40e9c22b0d770bdec2ccb0cea7fc3b53ff6cee46fbdd476a48e7bff1ac2515"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000047.json",
+          "size_bytes": 3151,
+          "sha256": "1135ebf18a12d19156bce968f806b0186cdfaec02fd5ec4dd5fb3ede347d4b15"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000047.json",
+          "size_bytes": 1999,
+          "sha256": "47afd629a0695388d302ec9ad3c7d4e8bebfce08cfe0c5a13e51251a7918a72b"
+        }
+      }
+    },
+    "48": {
+      "state": "COMPLETE",
+      "motion": "turn_right",
+      "camera": "tracking",
+      "render_seconds": 1.131936,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000048.png",
+          "size_bytes": 337978,
+          "sha256": "b3d6477f25413c841dc44c26696741dbd1942760238da0026d4424ee10758fe1"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000048.exr",
+          "size_bytes": 690888,
+          "sha256": "cf873892c58902989bae5872ebcc6150c8b8fd2b7c16bca4dfebd80740f4ab5c"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000048.exr",
+          "size_bytes": 65618,
+          "sha256": "5c897c8a2e9bd3180bc1ad0f15a1b8ce96f2a500e6d68e87ba311313a9f8d5b0"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000048.json",
+          "size_bytes": 3156,
+          "sha256": "8c9dc2c867c994e6e9560afc0d4082ec65d57bf41e90e20c55355096946f2699"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000048.json",
+          "size_bytes": 2003,
+          "sha256": "2ed76ff9f8354f9158818e5eafad5f3c358ecea8bcaa8386115874af3fac2bf8"
+        }
+      }
+    },
+    "49": {
+      "state": "COMPLETE",
+      "motion": "turn_right",
+      "camera": "tracking",
+      "render_seconds": 1.117325,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000049.png",
+          "size_bytes": 336368,
+          "sha256": "be62e3c6b85ac3c938d3cc7e6e162b16eb7cd0e2c9d3113d6986e47e9c5b26e8"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000049.exr",
+          "size_bytes": 727974,
+          "sha256": "eec9062cb10dd3cc84399938f211616c6a15e70b17ce0fb8e4dd1d219b96bec2"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000049.exr",
+          "size_bytes": 65561,
+          "sha256": "cfdf0ffeae2e2956ddebd860a7412cd53307b4858e2b1f613d9b3846b413c07e"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000049.json",
+          "size_bytes": 3155,
+          "sha256": "1aec38dca6fe9f9dc042cb0777cd0e799036f36e4c851105c307d3249fce8797"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000049.json",
+          "size_bytes": 1998,
+          "sha256": "050bb7c6e68cbd502db117ec03e3c24042ee37546a21ca858ced0f088fc3e88d"
+        }
+      }
+    },
+    "50": {
+      "state": "COMPLETE",
+      "motion": "turn_right",
+      "camera": "tracking",
+      "render_seconds": 1.101995,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000050.png",
+          "size_bytes": 337882,
+          "sha256": "457ab7b64e234110a81f2c1cde7c9f166206355e3627cdabae1cc7b096c0ab88"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000050.exr",
+          "size_bytes": 744014,
+          "sha256": "115e71db29067e5b344de07fdb0b163c6f78cdd8babeb3c997e5ce5258ab24e7"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000050.exr",
+          "size_bytes": 67862,
+          "sha256": "98ab175ee7acb018efa9b09cbd9154a7e01e8c1ed847f856eafbe409accb7313"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000050.json",
+          "size_bytes": 3141,
+          "sha256": "3f3552c8ce1cad1b439fc08f12ebdb3953105ddaf4875c3a23907074e4e2a0d5"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000050.json",
+          "size_bytes": 1997,
+          "sha256": "c96b3ac25d56024f1b787331ed9af822f8f39a9e9fe8e365ec50aed3a820384f"
+        }
+      }
+    },
+    "51": {
+      "state": "COMPLETE",
+      "motion": "turn_right",
+      "camera": "tracking",
+      "render_seconds": 1.118152,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000051.png",
+          "size_bytes": 341718,
+          "sha256": "e2c81e27a68482c307db1cab41c225406b6302ba12428bb4a2135426e81361b5"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000051.exr",
+          "size_bytes": 747693,
+          "sha256": "bea6be9ad889d1d31820fdf19698308c1555094211a4f321e88ee99d40dd22c6"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000051.exr",
+          "size_bytes": 65940,
+          "sha256": "d7306c8f5f7e74acb811fb3a53e7d81f7a0dbe154349c32bc1e58d57a402e612"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000051.json",
+          "size_bytes": 3153,
+          "sha256": "a82ed9faa319cb1c76021be787916e2bace830605a8015f8f4440c5e7c8070d2"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000051.json",
+          "size_bytes": 2002,
+          "sha256": "3e845e17326cbec84be902195478cda121754e6a089be54fd1c14d10ae361241"
+        }
+      }
+    },
+    "52": {
+      "state": "COMPLETE",
+      "motion": "turn_right",
+      "camera": "tracking",
+      "render_seconds": 1.1538,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000052.png",
+          "size_bytes": 345360,
+          "sha256": "a428a9c2eb3a8dc670eba023fbedd4bb73e023cdf27ab1761f138b4e987038a7"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000052.exr",
+          "size_bytes": 742461,
+          "sha256": "e282b5ea0a7411b3463662316513aa25ec836b39a1ee0599e043f36356b3357d"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000052.exr",
+          "size_bytes": 64305,
+          "sha256": "7fe85e2682dc08cf50e2ccd5ac78dcedde60a8b4970c3845c8581a8e061c8f80"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000052.json",
+          "size_bytes": 3152,
+          "sha256": "78d487df161af3f6337a5d6f0ac259b92f28054606729ba2dae1d0424a5676ec"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000052.json",
+          "size_bytes": 1996,
+          "sha256": "c3b7703042caf22c17a5ca41a411234d9f3ebd419b08eaa50fd84d2029424b17"
+        }
+      }
+    },
+    "53": {
+      "state": "COMPLETE",
+      "motion": "turn_right",
+      "camera": "tracking",
+      "render_seconds": 1.126201,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000053.png",
+          "size_bytes": 346093,
+          "sha256": "be7e56d64a06ecadf5951ce8009d81dda59443de1e219399fce0ddf57531fe74"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000053.exr",
+          "size_bytes": 740913,
+          "sha256": "a54bb3a493adec778ae855287fe647ad2e3cf1925e0c1f327a754671328641c0"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000053.exr",
+          "size_bytes": 62467,
+          "sha256": "ea0f44e938d00e8a93c8a9ca3015177c5fad3829644e73636a00746fb5d3729e"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000053.json",
+          "size_bytes": 3151,
+          "sha256": "c5ef722d5976a075aa12e0da8f626ab3ccfe1ba6f33333f6965555d57ccd9774"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000053.json",
+          "size_bytes": 1999,
+          "sha256": "449a1f60933a77fd3a61a53fd173deddc07c25f6b5f1ea2170b38385c5fe44e8"
+        }
+      }
+    },
+    "54": {
+      "state": "COMPLETE",
+      "motion": "turn_right",
+      "camera": "tracking",
+      "render_seconds": 1.102996,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000054.png",
+          "size_bytes": 343930,
+          "sha256": "73fb0b0890624a29c3a947f5fd4f583040b554c04f42db34d5759b3d01efb20a"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000054.exr",
+          "size_bytes": 734212,
+          "sha256": "3be59cc58b1d1bd7a442f5e272d02334d6a12f73720f453de7f3b98592b5e11c"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000054.exr",
+          "size_bytes": 60949,
+          "sha256": "34630ea70a1651b4e16953448447e3c0dfd7d3e44405fd198ee794261c7a8bf5"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000054.json",
+          "size_bytes": 3153,
+          "sha256": "8c846522318e60fddc8ea52af74eb32525d0c89cfb764ab2c3a1c4d9292d8c09"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000054.json",
+          "size_bytes": 1993,
+          "sha256": "5844f754cbd1b7186ebfd064207f492aa04cde69e37eebdd8452b1f31503175f"
+        }
+      }
+    },
+    "55": {
+      "state": "COMPLETE",
+      "motion": "turn_right",
+      "camera": "medium_shot",
+      "render_seconds": 1.752086,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000055.png",
+          "size_bytes": 358481,
+          "sha256": "53059e0a0ee9d2f4c506fc940ad1d19544de070258f1297e1f73226ebbc37b55"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000055.exr",
+          "size_bytes": 94313,
+          "sha256": "3882a2753b3a76501cf9728cadb30bf1e4bb05239b58d71568c010441602355e"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000055.exr",
+          "size_bytes": 40781,
+          "sha256": "96a4b8e85e15f080440c7db0315133662ada365bab3ef075c81f1f899842f920"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000055.json",
+          "size_bytes": 3124,
+          "sha256": "1281079d0aa3da08d8372f34d97edf834d62c2a0ca32ff9f0f71d5f40d26c68a"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000055.json",
+          "size_bytes": 1997,
+          "sha256": "68fcd70d6111acca2ff5b0833d0ae09afa16924bb64d95996a07edd05326ed02"
+        }
+      }
+    },
+    "56": {
+      "state": "COMPLETE",
+      "motion": "sit_down",
+      "camera": "medium_shot",
+      "render_seconds": 1.777984,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000056.png",
+          "size_bytes": 354327,
+          "sha256": "ab99f3edf8d1e0d926912531a5eb40052f99d78b334b318252513c1641991077"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000056.exr",
+          "size_bytes": 132922,
+          "sha256": "40ada828dd9ce45d55c976bdccad0821884aa161d9a1bcb32e331ed436c44e11"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000056.exr",
+          "size_bytes": 51680,
+          "sha256": "c60b6cc99602ffa72758d8cac58a57db4565608160974a3c8a39d505433277a0"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000056.json",
+          "size_bytes": 2919,
+          "sha256": "a59fdd8881027c916bd5db4ee2e92e85a7d193b4d9671c3c23a17e2774acbff8"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000056.json",
+          "size_bytes": 1984,
+          "sha256": "a057a7ec8aae044dbcf65ea2be2cfff9fb0fe87512087792d79da4dc4f877b1d"
+        }
+      }
+    },
+    "57": {
+      "state": "COMPLETE",
+      "motion": "sit_down",
+      "camera": "medium_shot",
+      "render_seconds": 1.76231,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000057.png",
+          "size_bytes": 353729,
+          "sha256": "2bf40a262ce35409815a37df879fcb58ffd32f422d9909ab59dd2acd8ad17e42"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000057.exr",
+          "size_bytes": 155732,
+          "sha256": "d87d48a514c1ddaa02e56f81c8ee7fc152cf87c61ae718c5d9fe37e36593e61c"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000057.exr",
+          "size_bytes": 56179,
+          "sha256": "25374e188c3d00f91893f240735a1e8085f091042e08b684a19bdfe85d8064e3"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000057.json",
+          "size_bytes": 3179,
+          "sha256": "a695752fd8a34b93b29413687eded25fa39dc9c790e2b02849f95f00c36abd27"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000057.json",
+          "size_bytes": 1995,
+          "sha256": "958892c53d62a42b65b6aa198679bb36536f665d8cdfa5b65b15d50ce929db19"
+        }
+      }
+    },
+    "58": {
+      "state": "COMPLETE",
+      "motion": "sit_down",
+      "camera": "medium_shot",
+      "render_seconds": 1.717318,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000058.png",
+          "size_bytes": 352345,
+          "sha256": "a8d0945a7d6e05590eb693acbf7a4e12573a8527ebf81b2602a287d3651608d2"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000058.exr",
+          "size_bytes": 164472,
+          "sha256": "bfe807c34465737cb5265a3cadf07528acebdc8d10ba1142869f59d988f7a988"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000058.exr",
+          "size_bytes": 57836,
+          "sha256": "17c715574bbad8a71bcd7a3b0023870aeb2693e4415bc4e6b561de1b81d16c8d"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000058.json",
+          "size_bytes": 3169,
+          "sha256": "f81bdfab7d71b1342f0f871a28d409f7835c476fa6d13b240414549a74825d70"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000058.json",
+          "size_bytes": 1995,
+          "sha256": "60ba85281977305477b64289e3474b2c560ddd8ae5b35e64473548e5270350e4"
+        }
+      }
+    },
+    "59": {
+      "state": "COMPLETE",
+      "motion": "sit_down",
+      "camera": "medium_shot",
+      "render_seconds": 1.810928,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000059.png",
+          "size_bytes": 352989,
+          "sha256": "7abb1e1b691ebf8eede0b57eeab153a1bcf1cbfcf15b6df90923aa09f6c77176"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000059.exr",
+          "size_bytes": 170278,
+          "sha256": "aec9a6f77215c70546447e167847930cb651996fbc5663ecca3f070cb3c23681"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000059.exr",
+          "size_bytes": 59404,
+          "sha256": "b8066b1b9e8bf3e84f044e938b900ba1921304e2e1ed34786649c282c16e78c4"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000059.json",
+          "size_bytes": 3176,
+          "sha256": "0d1f2a6036d446e5dd1cd9a7c1fc74f97208e3b63984ddaeaac875759840af75"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000059.json",
+          "size_bytes": 1995,
+          "sha256": "3bd8d37d52c38cf3a3de64fdecaa89f6d55c1c7103d99ace816f63f0ce237074"
+        }
+      }
+    },
+    "60": {
+      "state": "COMPLETE",
+      "motion": "sit_down",
+      "camera": "medium_shot",
+      "render_seconds": 1.815746,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000060.png",
+          "size_bytes": 353139,
+          "sha256": "ac1f144dcad2dcd57f029adbb7bd7c12914c40d606ba35c8f5180f372faae02f"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000060.exr",
+          "size_bytes": 179813,
+          "sha256": "0948884a00ae3fae4173ee0e8f54ea0ef28050a81d0510202bfcbb2b0fb4705c"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000060.exr",
+          "size_bytes": 59976,
+          "sha256": "f113242743bb3ee64ab6255b4e4985ecf3ef7a158285e104c50e22984ef231bc"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000060.json",
+          "size_bytes": 3173,
+          "sha256": "bd555716bfe90c6ef4c384db6bd20693bf7919247298280a3f0d7a7765582086"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000060.json",
+          "size_bytes": 1999,
+          "sha256": "e0b1a4725ad9f2b2a3a241777eef8233070c62f45a97a20a051dffa75e5d65f7"
+        }
+      }
+    },
+    "61": {
+      "state": "COMPLETE",
+      "motion": "sit_down",
+      "camera": "medium_shot",
+      "render_seconds": 1.772141,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000061.png",
+          "size_bytes": 353708,
+          "sha256": "8de3bbc05a94697ffefb411593879ee419e54be7190d2e942867dfa22e93e914"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000061.exr",
+          "size_bytes": 183462,
+          "sha256": "cde726ed97ace0bf420cf6084cda9f83f9dd09f4508746fad81bec2634835e55"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000061.exr",
+          "size_bytes": 62795,
+          "sha256": "7d33c05a727dcb01d625496cc3093e4862f6d74d837cfac2bc78222abfbd83f3"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000061.json",
+          "size_bytes": 3113,
+          "sha256": "10e2575a216ae34a5fd7ac831cd656136aeeb33370c3667798484d986ef8b8f4"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000061.json",
+          "size_bytes": 1996,
+          "sha256": "3d47c143902f3c091042dbf9d61ba2edf8b9f79eb6e2e0d878a1b5c521cb0486"
+        }
+      }
+    },
+    "62": {
+      "state": "COMPLETE",
+      "motion": "sit_down",
+      "camera": "medium_shot",
+      "render_seconds": 1.769301,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000062.png",
+          "size_bytes": 353340,
+          "sha256": "1d867cb6f1471b03e473eff8a29975d75444b62eca1b920bcc5bcf3c4ff9a52e"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000062.exr",
+          "size_bytes": 175904,
+          "sha256": "2db651c958b6236a23b3afeb6b18d5bc37e2be9d66870e0e5de6e499732ad9b0"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000062.exr",
+          "size_bytes": 60941,
+          "sha256": "a1856d5efd06274772435538206cd25a5d347876eb03fab0ddd18d595af3ddc8"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000062.json",
+          "size_bytes": 3172,
+          "sha256": "e3b04dcb4a7ab74d8a51c3c8994939acea6f0c1debf119f9fe59f9ce554ae241"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000062.json",
+          "size_bytes": 1998,
+          "sha256": "c92217040dce979d970e6781cdc5602f203b9c75bb6057acd3f926b8bc543192"
+        }
+      }
+    },
+    "63": {
+      "state": "COMPLETE",
+      "motion": "sit_down",
+      "camera": "medium_shot",
+      "render_seconds": 1.818098,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000063.png",
+          "size_bytes": 352122,
+          "sha256": "bc5656414875496c9d4d34c40fffbb03e52d3f6bba14b3f557219b6c59ca2647"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000063.exr",
+          "size_bytes": 172568,
+          "sha256": "4ab54288154b959253a14fb435def7ae15741a40a634b482cc4128fd242bff4b"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000063.exr",
+          "size_bytes": 58520,
+          "sha256": "2a27a694af544695ac6239e9697c78e99d7b6382f50652874adefe6c45d975b7"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000063.json",
+          "size_bytes": 3177,
+          "sha256": "ee396a4371ce61b9fac457b3d5c3089d7d428d02c6e60cff065ba43826bb22d5"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000063.json",
+          "size_bytes": 1995,
+          "sha256": "e87fd1c61d1769f17e1a6f68567af5a393963b7fed75991c44c3734c9b62eebd"
+        }
+      }
+    },
+    "64": {
+      "state": "COMPLETE",
+      "motion": "sit_down",
+      "camera": "medium_shot",
+      "render_seconds": 1.810159,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000064.png",
+          "size_bytes": 350782,
+          "sha256": "622e9c7ae738d0e92383e91c3a20c3a2d2036e5c9e0c1c97696917c7078812dc"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000064.exr",
+          "size_bytes": 155517,
+          "sha256": "d6c04dd8f364a10fa6cc7d257411617f5d7ae1c71faa86f4ea70b3217bb26af7"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000064.exr",
+          "size_bytes": 57847,
+          "sha256": "0e9944ee952cd1bfa308e7eedabfe35403f88af57b00ea2f3e42f8d934e133f0"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000064.json",
+          "size_bytes": 3169,
+          "sha256": "ccfec1855b8b59a6baac3719b14ca6676ed4a25701b02fc4d1b252a1a9a4cca1"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000064.json",
+          "size_bytes": 1997,
+          "sha256": "2942ab685c7451f2c58b929e48e293749d4fa8496dd30ef5e4fe65b7a745d57b"
+        }
+      }
+    },
+    "65": {
+      "state": "COMPLETE",
+      "motion": "sit_down",
+      "camera": "medium_shot",
+      "render_seconds": 1.774023,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000065.png",
+          "size_bytes": 352631,
+          "sha256": "4eac82117ecce4a9f60550f5a9e14c71bd6fbe30b3e199c75d3315a90308c779"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000065.exr",
+          "size_bytes": 156762,
+          "sha256": "3d8f7440b6c3d07b416d6d7f438084a4d063cc21a8f026b7939fa7caa8c19eb6"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000065.exr",
+          "size_bytes": 55874,
+          "sha256": "29764686d87d5fcb70ba717771699d3a0db18e450e0ef38cfb6a5bd8a0cb7b1d"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000065.json",
+          "size_bytes": 3176,
+          "sha256": "f4176dec25211e17d8cd8f3de869da91857d11e82f9e3602a6b1d2d358f45067"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000065.json",
+          "size_bytes": 1994,
+          "sha256": "40b0108464e6535ecd8f6528c3ba2c5bc64211256b7dc5f898643063df6ad948"
+        }
+      }
+    },
+    "66": {
+      "state": "COMPLETE",
+      "motion": "sit_down",
+      "camera": "medium_shot",
+      "render_seconds": 1.819137,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000066.png",
+          "size_bytes": 354327,
+          "sha256": "914fbb9b81e427685266b59a1ce536da908679213c043d0e471180398a693b64"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000066.exr",
+          "size_bytes": 132922,
+          "sha256": "94202433e777e6dd436eee397625111a6b632d9b41c6f20a52ac87492a61beaf"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000066.exr",
+          "size_bytes": 51680,
+          "sha256": "5f354b78fd39b3a79592e664c6dc111439ea2b04d768a3829017ec0aadd2200f"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000066.json",
+          "size_bytes": 2922,
+          "sha256": "12fd3485a5258237bcdd46f588f12b8dbbf97ac8787a5208702fd7d141dc7ddc"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000066.json",
+          "size_bytes": 1984,
+          "sha256": "9b34c21b9c741424389b1ac90fc214298d3170fa3bf76ed88678cd79e4a939db"
+        }
+      }
+    },
+    "67": {
+      "state": "COMPLETE",
+      "motion": "stand_up",
+      "camera": "medium_shot",
+      "render_seconds": 1.791113,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000067.png",
+          "size_bytes": 350755,
+          "sha256": "b28d070b0391abde416808afccdcdc14648d25a60a137d2cc5112f2ca627a341"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000067.exr",
+          "size_bytes": 130979,
+          "sha256": "aefb7c11016893fddd7d9bb73035d6762f815ef71923eccb9126e2b52674ef55"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000067.exr",
+          "size_bytes": 49648,
+          "sha256": "e9a4d350dfa7a23d5892f1d8502317bacd63cf4efafb9e8e9ff1753191e8c786"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000067.json",
+          "size_bytes": 3085,
+          "sha256": "03f650fa5e98dc643a837df0a9893dc130261320fde95d56dd447cc580f08360"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000067.json",
+          "size_bytes": 1996,
+          "sha256": "fb9d6d84e8f05b3c1730a85e9a70a5a403b02e682cdcc16d25c6cf3c8d11cc36"
+        }
+      }
+    },
+    "68": {
+      "state": "COMPLETE",
+      "motion": "stand_up",
+      "camera": "medium_shot",
+      "render_seconds": 1.896321,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000068.png",
+          "size_bytes": 350463,
+          "sha256": "f22fed28de1e1e31e4355d8ae96e2aba9901025f7041cf5fa8a7f96be43fd953"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000068.exr",
+          "size_bytes": 131676,
+          "sha256": "8f51de32de89558c8948a061f1927e586d64353b7b39e6e4383bb030cc469d4f"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000068.exr",
+          "size_bytes": 48676,
+          "sha256": "6e47a78b65c21f5a8ec9743f88ee02d5c0ef736b5a468008cb0c038be1dd3133"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000068.json",
+          "size_bytes": 3172,
+          "sha256": "f0afa2659369c597267d7e2250e6bcfc7feb5ae38c9e7a2474ae551478cfdc49"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000068.json",
+          "size_bytes": 1996,
+          "sha256": "ae5942c9d70b39f16c6c70c741a1ded60aaa8cf4b250885eaa1fafdcc330a4ae"
+        }
+      }
+    },
+    "69": {
+      "state": "COMPLETE",
+      "motion": "stand_up",
+      "camera": "medium_shot",
+      "render_seconds": 1.900008,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000069.png",
+          "size_bytes": 353209,
+          "sha256": "ceb46f93efb1cb96a7b43ceea68a0c88179e070e65638fc661549bcf5af2d5f6"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000069.exr",
+          "size_bytes": 132155,
+          "sha256": "a40c718d8b148df0ff384698e87dfe2daaedd981dd36cc8b905f680873ef08c7"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000069.exr",
+          "size_bytes": 51449,
+          "sha256": "e415a911403e3658d1d6933f024188c80695621382ab2c41f92af197a46ed4fe"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000069.json",
+          "size_bytes": 3158,
+          "sha256": "7214aa619c0cd709ebf7887094ffe671047cb2079587577d422a1c74c19c3bef"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000069.json",
+          "size_bytes": 1995,
+          "sha256": "dbf839a4555503dbd4c754edfde751b2f2498925db4ef93ef72d9e14b95b5de3"
+        }
+      }
+    },
+    "70": {
+      "state": "COMPLETE",
+      "motion": "stand_up",
+      "camera": "medium_shot",
+      "render_seconds": 1.907934,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000070.png",
+          "size_bytes": 354658,
+          "sha256": "208159bd6ff35e78fde084d22f53e25466a92aea4d912465c8ede1d096aa1f30"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000070.exr",
+          "size_bytes": 133152,
+          "sha256": "99fd23cd356867c05ff5b0b7bc7d808c64012a042782364f65348165e6291225"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000070.exr",
+          "size_bytes": 50891,
+          "sha256": "72f3ab3c37f1224125c3b00f526f424dd5c2a4e1adc761f421cc08cd58aa75fd"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000070.json",
+          "size_bytes": 3166,
+          "sha256": "01872c2885296e7c7c736a51575cfd8b0b53b2a4dd1fed58ba6be52033f42a7e"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000070.json",
+          "size_bytes": 1994,
+          "sha256": "51afff6d205009457129498bf8a2f2e66037f6a757e648688a1417f6125dfa6f"
+        }
+      }
+    },
+    "71": {
+      "state": "COMPLETE",
+      "motion": "stand_up",
+      "camera": "medium_shot",
+      "render_seconds": 1.954523,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000071.png",
+          "size_bytes": 355647,
+          "sha256": "b7a6d79e789508e3e48b0a0884b01e531da13d50c93429a4e2fbc3bd62a9ad93"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000071.exr",
+          "size_bytes": 133052,
+          "sha256": "92aeec5f3b7931f26c2b5e9e15e9d65262ef94c780b244641fdeb610bde7134b"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000071.exr",
+          "size_bytes": 51242,
+          "sha256": "a8b867ea79fd66a822ef882546949e0c0fc8f29ca8115d05f773042f9b765778"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000071.json",
+          "size_bytes": 3171,
+          "sha256": "14aa2cea54e89a34d902d12a0a347d6a8e6c1f0f28f00d32557ea93152229951"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000071.json",
+          "size_bytes": 1999,
+          "sha256": "7a79547349a89c6580391bf1bf0849afd8d4bf263997d29a46a95f6503cf2081"
+        }
+      }
+    },
+    "72": {
+      "state": "COMPLETE",
+      "motion": "stand_up",
+      "camera": "medium_shot",
+      "render_seconds": 1.900494,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000072.png",
+          "size_bytes": 354646,
+          "sha256": "672f5eb3cad0b303304615a7be951e898fddbe3846c7821f5e9895c4266d7c87"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000072.exr",
+          "size_bytes": 132922,
+          "sha256": "f2aa45e66aff17f1ccbf5219fcc2f5f3993eb39193457cf5be2ac0ae4027a8e7"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000072.exr",
+          "size_bytes": 51680,
+          "sha256": "68656e25eec113c41291ea20942c85d129e5b89c9552ad0ccb2b343d794511f5"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000072.json",
+          "size_bytes": 2922,
+          "sha256": "fe67fbc2fb2be0856afac864f024cf7a35953ed89dc5565aa1582f6a518fdc41"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000072.json",
+          "size_bytes": 1984,
+          "sha256": "135c0b5e75e2c7a11e4754d5ed32babc1fbba986b0597965619c1afe3ec578e9"
+        }
+      }
+    },
+    "73": {
+      "state": "COMPLETE",
+      "motion": "stand_up",
+      "camera": "medium_shot",
+      "render_seconds": 1.893292,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000073.png",
+          "size_bytes": 354635,
+          "sha256": "2b3731517415ea0cbea8f0aafc9756acd4b37a26dc8c2f4d9ab69a9590063999"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000073.exr",
+          "size_bytes": 134839,
+          "sha256": "68b27b2034b8cfd09f47933d47225055da9db02a1b0d9f08d28c14b1f40c3de3"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000073.exr",
+          "size_bytes": 50567,
+          "sha256": "476dd5fcb9f9745fa4e6c7ef82e190f94981666c949dd99913456f8406c89be4"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000073.json",
+          "size_bytes": 3174,
+          "sha256": "4d9b41df3ec3aeb18329e332c04d9c773ea3d0155e2a00397fdeac056d3b85f7"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000073.json",
+          "size_bytes": 1998,
+          "sha256": "b186f6933872b87946a919cc4334d583f93b6cdd94d34f5957a62495fd02521b"
+        }
+      }
+    },
+    "74": {
+      "state": "COMPLETE",
+      "motion": "stand_up",
+      "camera": "medium_shot",
+      "render_seconds": 1.94981,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000074.png",
+          "size_bytes": 352939,
+          "sha256": "c65cb65ce0facbf60565f3f160085dc70f7915efa519cbbfb88678004718e270"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000074.exr",
+          "size_bytes": 130971,
+          "sha256": "d9350f51907b5ed6e9e5d08a2345599d1dfd5a9e3f6629fda322d0a8a2992834"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000074.exr",
+          "size_bytes": 51614,
+          "sha256": "6ae938273b480a63c83a1e33de19f8a70014200ac7753623a5a4e65c0626c324"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000074.json",
+          "size_bytes": 3167,
+          "sha256": "04a1240e34742e72eb18bf4578ef02fb3e7419bc1671517e61ac7ec04db59c44"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000074.json",
+          "size_bytes": 1993,
+          "sha256": "3e5d28908553ec26c8bc05a7d943c7c8a8a77845568f9d8f20b074cd67057464"
+        }
+      }
+    },
+    "75": {
+      "state": "COMPLETE",
+      "motion": "stand_up",
+      "camera": "medium_shot",
+      "render_seconds": 1.935364,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000075.png",
+          "size_bytes": 350509,
+          "sha256": "aef188ce8ded447b2ae585f498814e1abd707aead09de21c5f59c20de08f1158"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000075.exr",
+          "size_bytes": 133150,
+          "sha256": "37034739a1bdf683d556746cd41b0f4316877d298dd1074a010071431d34ab69"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000075.exr",
+          "size_bytes": 49433,
+          "sha256": "ca634df387003bcfc4dedf4a4553af24c7a34488ec4f3a16660c8946d86a7844"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000075.json",
+          "size_bytes": 3158,
+          "sha256": "23747ff0c1f1c17d8738ca92ac55a3acc640e427510c3ecf5405f885d43204bb"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000075.json",
+          "size_bytes": 1993,
+          "sha256": "35ab96da14c5850d146329ad409c293fc76458e767b47f5deca3b6fa91de2a7f"
+        }
+      }
+    },
+    "76": {
+      "state": "COMPLETE",
+      "motion": "stand_up",
+      "camera": "medium_shot",
+      "render_seconds": 1.897145,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000076.png",
+          "size_bytes": 349605,
+          "sha256": "65abd87f8763e4ff75ce2de9244216a39b251a2fff40ce3af9f0ef489bd6fae2"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000076.exr",
+          "size_bytes": 129438,
+          "sha256": "1013597c5c9228e9987276dc0c4974fcd4609b450d18ce98508bc1caed6d51c5"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000076.exr",
+          "size_bytes": 48561,
+          "sha256": "02d02541016df3111e1cc4024ea11ba25afad293bacd33099dfbb7df6a84df07"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000076.json",
+          "size_bytes": 3172,
+          "sha256": "7104d6cca22c1f08e1caf1728092237c932b0880bfa4f5def80d53b1a3de75dd"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000076.json",
+          "size_bytes": 2000,
+          "sha256": "f8deaf50fb6612c82bc7c6aa38a4860a44b6edced9c1a321376dab7b74ce7373"
+        }
+      }
+    },
+    "77": {
+      "state": "COMPLETE",
+      "motion": "stand_up",
+      "camera": "medium_shot",
+      "render_seconds": 2.007103,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000077.png",
+          "size_bytes": 350755,
+          "sha256": "dc55f9911f430be126777aacbaf9c2a69d7730b486bf2b25009ec17506dd0c0d"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000077.exr",
+          "size_bytes": 130979,
+          "sha256": "00c735af48a39d4aac6a9cc588587de918822e6b8ba237ecfb22cc4a5f87c613"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000077.exr",
+          "size_bytes": 49648,
+          "sha256": "5716b22f1f1cf01ab0686a487c9dde9cd0b48a69d1f7ef549940088511087495"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000077.json",
+          "size_bytes": 3086,
+          "sha256": "6c6f14ad7318eddffc4ea344ee589c70e62c695f527463e3cac466d8889ec7ea"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000077.json",
+          "size_bytes": 1996,
+          "sha256": "7cf7c09629e8815af27cd148ff35ffbe17c74f19dfe8acbcb225f9630c68d3d5"
+        }
+      }
+    },
+    "78": {
+      "state": "COMPLETE",
+      "motion": "look_at",
+      "camera": "medium_shot",
+      "render_seconds": 1.940559,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000078.png",
+          "size_bytes": 354576,
+          "sha256": "ff5b7d6988d17fc66fa9fab5a168cef2fb094a91eafd08a3eaa2d30e00d43cd9"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000078.exr",
+          "size_bytes": 132922,
+          "sha256": "0ca32313c3425235ed7aebf53337b89bd9f152c62a0b986d85a5b2642f9cf933"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000078.exr",
+          "size_bytes": 51680,
+          "sha256": "23eb49fe804c1e17f148a8c4c4d66e9d8a7db87fc677f802aaa31dacbeebb8c5"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000078.json",
+          "size_bytes": 2915,
+          "sha256": "4a577a2f3f5b6859edfde5b7591297887805647410139d98d5d4927f0d59170e"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000078.json",
+          "size_bytes": 1984,
+          "sha256": "e6a9d0d1316842b92970714e5426cc018408a6e3825a8ed1dc7f9d24a9129a06"
+        }
+      }
+    },
+    "79": {
+      "state": "COMPLETE",
+      "motion": "look_at",
+      "camera": "medium_shot",
+      "render_seconds": 1.946251,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000079.png",
+          "size_bytes": 354980,
+          "sha256": "816f58bcfb2e56536f89759336cc4033f30c4541468502a433d6942370e45db5"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000079.exr",
+          "size_bytes": 143841,
+          "sha256": "ea22f5090079d023e9cd92401b6481e27b649af532131647edd1621669e1acbe"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000079.exr",
+          "size_bytes": 53643,
+          "sha256": "c8a1ce822421e9f364eab7576fdaf757058dd7bebd3e09a2e61b782183d117ec"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000079.json",
+          "size_bytes": 3000,
+          "sha256": "874cec295d26edcf6b7dfa3c41ef4fbecd24946bfc07decf3fc60885e348d387"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000079.json",
+          "size_bytes": 1985,
+          "sha256": "4cb3efcc056a529b8667f930635c9dfbac061314349456a9fc88bd6bf5c2f63d"
+        }
+      }
+    },
+    "81": {
+      "state": "COMPLETE",
+      "motion": "look_at",
+      "camera": "dolly_in",
+      "render_seconds": 1.954762,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000081.png",
+          "size_bytes": 354963,
+          "sha256": "eb22ada91b4b4e668a5d2129cf4541df17b5198bdfe4e7a8b444c292eea14e09"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000081.exr",
+          "size_bytes": 137570,
+          "sha256": "05b1959aba452592e4e9787661ff35dd4d24b799c749ab027ee25e5e45e0a6c6"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000081.exr",
+          "size_bytes": 52831,
+          "sha256": "8bcbf523e3f72dc679d2bbb36599004dac27e4139e2a8eedf29035abb83850fa"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000081.json",
+          "size_bytes": 3003,
+          "sha256": "4fa8a5041c8a2f77d9e020acdf64d29986d45a70422355281a149551d4677315"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000081.json",
+          "size_bytes": 1991,
+          "sha256": "466573fa45beb082af2e63478518f905d7238fd1eba5f073a3dc92ab2261f140"
+        }
+      }
+    },
+    "82": {
+      "state": "COMPLETE",
+      "motion": "look_at",
+      "camera": "dolly_in",
+      "render_seconds": 1.96287,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000082.png",
+          "size_bytes": 354807,
+          "sha256": "4236edf8e81c604ccb48041f52a1e35efd333c82b1b9a0711d04612ac1e27a08"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000082.exr",
+          "size_bytes": 131469,
+          "sha256": "2061d42691998fdf8c7ee22b739d4f0920c6f88cfdec51f71af7e76398785a5b"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000082.exr",
+          "size_bytes": 51980,
+          "sha256": "3ae9b3a094b07bc17d3021f849e7e383d12ec6d97cf1cfc7922b3d27b7636491"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000082.json",
+          "size_bytes": 3000,
+          "sha256": "fd0fe4690ababfffd85fc7a16346c0a1b76819c4149acfc3f6b5e04dd5bd9403"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000082.json",
+          "size_bytes": 1994,
+          "sha256": "25a0b94419027f2bf4565ac9587ab93916cc5a9403ee4aade23f5bda085e8f1c"
+        }
+      }
+    },
+    "83": {
+      "state": "COMPLETE",
+      "motion": "look_at",
+      "camera": "dolly_in",
+      "render_seconds": 1.942271,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000083.png",
+          "size_bytes": 354261,
+          "sha256": "9cd63974b7a293a0856808cafa107756efd3fe6380cc33a1b5426dc80513bb82"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000083.exr",
+          "size_bytes": 125797,
+          "sha256": "e7f4965813cf927e84ec829dc56a39335a98150c49fc667609a1235ef0b7967a"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000083.exr",
+          "size_bytes": 50388,
+          "sha256": "d99e642b0560506c27694dcffdb0b8641d1c708df8a79ee26715ac54c1ccfcce"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000083.json",
+          "size_bytes": 2917,
+          "sha256": "666a57c95961f42e9cb67f2ce2729452428a56126957da1d21254b52af7ab0a1"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000083.json",
+          "size_bytes": 1981,
+          "sha256": "8bf487ae8d66ee8d6aa65caeb76ebe7b58eb7cc1ab5c3c73f210c649864856a0"
+        }
+      }
+    },
+    "84": {
+      "state": "COMPLETE",
+      "motion": "look_at",
+      "camera": "dolly_in",
+      "render_seconds": 1.957564,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000084.png",
+          "size_bytes": 357484,
+          "sha256": "6c83742b5d5eb03590f6f452148e288495b8bf8c0bb9652488f0b44f1ef32a65"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000084.exr",
+          "size_bytes": 133622,
+          "sha256": "09c5bc7748975f02185ac26af06523c9871dc2ff0166724cbed08aef340bb3e7"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000084.exr",
+          "size_bytes": 52062,
+          "sha256": "5b2d1006c6f6867f964836764abbba67fafbd5589561f86a75bd58a3a6b55d82"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000084.json",
+          "size_bytes": 3001,
+          "sha256": "a0846c006d137a7c588b02d3c898658fab138f207c275e9cb454c68d7a690265"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000084.json",
+          "size_bytes": 1995,
+          "sha256": "747440340e3cfeb975fbbde151ddfe8a64588ea3f9c10aff55add2323ba705d1"
+        }
+      }
+    },
+    "85": {
+      "state": "COMPLETE",
+      "motion": "look_at",
+      "camera": "dolly_in",
+      "render_seconds": 1.891786,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000085.png",
+          "size_bytes": 358744,
+          "sha256": "ac2553a4f45a4b7a9cdfee015597bd32e3e3d3cfe5d3488f05c976aad5e23cc0"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000085.exr",
+          "size_bytes": 138113,
+          "sha256": "59723554889af0e281ccd1b70cdd350d128115eb99f7c7d1a13b495db80a67cf"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000085.exr",
+          "size_bytes": 52373,
+          "sha256": "5f6b62a9b0e7d2403a554aad3b9354a23f07c7199e51c0fdd4420cb454e67889"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000085.json",
+          "size_bytes": 3004,
+          "sha256": "d168989ef2cfeb90221707c4ff393fc581f55dbc705a4b8ed7c479bdbe566dfe"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000085.json",
+          "size_bytes": 1991,
+          "sha256": "3a14210272753efcd9e6b9fb85c8878863df3e315bc8f15e2f1cd5220117a14a"
+        }
+      }
+    },
+    "86": {
+      "state": "COMPLETE",
+      "motion": "look_at",
+      "camera": "dolly_in",
+      "render_seconds": 1.913303,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000086.png",
+          "size_bytes": 358791,
+          "sha256": "6234cbf4baa0629f13e710359f58d996b08219a9062be87ba7ab075f7da7a9ac"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000086.exr",
+          "size_bytes": 139889,
+          "sha256": "c2d5a558eb4585bdc2845f84307df8ef43909228472b8af894d797f9b9e6240e"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000086.exr",
+          "size_bytes": 52540,
+          "sha256": "c1d049de465ecc02f2cf013720c742f0051c659f66704bf2135a6cb092405a19"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000086.json",
+          "size_bytes": 3004,
+          "sha256": "253ed778220b00166741b35545373e708ff355664165e3ff054c50c1517d4844"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000086.json",
+          "size_bytes": 1992,
+          "sha256": "8151c76d0f77e0befc4e3b50aad56c6a193b2e6b7a11c10106f108e9de7c37d3"
+        }
+      }
+    },
+    "87": {
+      "state": "COMPLETE",
+      "motion": "look_at",
+      "camera": "dolly_in",
+      "render_seconds": 2.446112,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000087.png",
+          "size_bytes": 357362,
+          "sha256": "73462df7b5269087af78500a3b98e0cbaae5bfbe5f8af66cc484cb14ae59476d"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000087.exr",
+          "size_bytes": 139847,
+          "sha256": "080f1bd84a7d620da5bb5db3f9529fdcec0a917281aaa91f287ca4e5ee15d41e"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000087.exr",
+          "size_bytes": 52324,
+          "sha256": "507d467926e05d8b8f447254bf901bd4eeb90af24a487c8ad9593e694a37479d"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000087.json",
+          "size_bytes": 3001,
+          "sha256": "62dc1e1452a0a89ff3654651eaff0231d76e7bf51370e2432d1bb9c9b1b7ad7c"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000087.json",
+          "size_bytes": 1988,
+          "sha256": "feb0311be542869a9e8c042315b0eb2cbf46f499c5038f76e81e5879e73d7d81"
+        }
+      }
+    },
+    "88": {
+      "state": "COMPLETE",
+      "motion": "look_at",
+      "camera": "dolly_in",
+      "render_seconds": 2.638579,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000088.png",
+          "size_bytes": 354285,
+          "sha256": "24b9a460041a78c975bc0c3c98ce273307522d2281dd6ec67f13f3c77d404d62"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000088.exr",
+          "size_bytes": 130095,
+          "sha256": "2fcf456bb7b385cc200d325b489282a7f8852031cbeb8abe5e192cfb10b81b9a"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000088.exr",
+          "size_bytes": 51504,
+          "sha256": "6c8a8d76ddbaa99347131ba21f9c7795cca0b2504077d4179390e05ab3c2be08"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000088.json",
+          "size_bytes": 2918,
+          "sha256": "1f49b1819b1b21befd52cdc47bc105fba6a71694144aae0bb68baec677ad93c2"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000088.json",
+          "size_bytes": 1982,
+          "sha256": "ea0c42ea175fd99f4bf74bae83fab243f5874887f80ce677f1a7eaf2e938efc7"
+        }
+      }
+    },
+    "89": {
+      "state": "COMPLETE",
+      "motion": "talk_gesture",
+      "camera": "dolly_in",
+      "render_seconds": 2.159734,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000089.png",
+          "size_bytes": 354475,
+          "sha256": "b6219a9452d31b4f9935fa1d29c35ed7244833b75d60535cc4cc6c2b6c86e494"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000089.exr",
+          "size_bytes": 131927,
+          "sha256": "dabb96272cf9a8b074e7f27a9e3bda5162ee7a9d893d60ff94973ba4d5faa700"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000089.exr",
+          "size_bytes": 48393,
+          "sha256": "a67ea6cfa18a64e4e16206db3d38ebcb85b1c9cd696ed1288079d9dd7c38e00b"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000089.json",
+          "size_bytes": 2980,
+          "sha256": "dc320ab97532d5837f9c6deefe6f57946676a4dbaea9abdb422a0851702ac89b"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000089.json",
+          "size_bytes": 1981,
+          "sha256": "0422588edad4abfe680f60919f6c033b986c1335951a2d9860727785480478ad"
+        }
+      }
+    },
+    "90": {
+      "state": "COMPLETE",
+      "motion": "talk_gesture",
+      "camera": "dolly_in",
+      "render_seconds": 2.118085,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000090.png",
+          "size_bytes": 354686,
+          "sha256": "a8546a60d1d5955758d13da4cfbbab1c4b19610960fe35be7f46a2e089e28bfe"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000090.exr",
+          "size_bytes": 131636,
+          "sha256": "fa07f835f20f27609e66e3c1c427bca8a558f7e6f169228f19b29e7d16949c48"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000090.exr",
+          "size_bytes": 50107,
+          "sha256": "5daf37f3741f164ea3aee8ed68ac492e7fe8792bc9fb88f6bc9a0a99b2b57f83"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000090.json",
+          "size_bytes": 3051,
+          "sha256": "bc03c0119b0d72e079e20dbbe008f9b7f8fa5f80f8c862ac1794603d5d130429"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000090.json",
+          "size_bytes": 1990,
+          "sha256": "19f92848c723a3689d474f75e8baf72a99f1542b1ab4ea8e456c14ba688a1dcb"
+        }
+      }
+    },
+    "91": {
+      "state": "COMPLETE",
+      "motion": "talk_gesture",
+      "camera": "dolly_in",
+      "render_seconds": 2.09233,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000091.png",
+          "size_bytes": 355313,
+          "sha256": "f0fe430989892bb82ac48cdb99d688d4cf8e65d8dd7749e559c91c333ebcfc26"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000091.exr",
+          "size_bytes": 127862,
+          "sha256": "92d21321a90c0935121007aa6f329d87c2436a024bd89da8202ed0d0b9739d1a"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000091.exr",
+          "size_bytes": 49768,
+          "sha256": "32982b294d296c0ba1ad223c39e680ff184a4136fd0301d86346043017db5bfe"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000091.json",
+          "size_bytes": 3048,
+          "sha256": "d779aa1ed817de8018755d89bb66beac39d84267c8a403511fe4914b42ee26b9"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000091.json",
+          "size_bytes": 1993,
+          "sha256": "a4edd9f2d8145bf5b53777c417aed73581e7a643d8b17e4a1504541cf41d2ef8"
+        }
+      }
+    },
+    "92": {
+      "state": "COMPLETE",
+      "motion": "talk_gesture",
+      "camera": "dolly_in",
+      "render_seconds": 2.20486,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000092.png",
+          "size_bytes": 356836,
+          "sha256": "4c9322477146e3271d00275a656379a240002cbc7654e4d1397ee2e1f982aa75"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000092.exr",
+          "size_bytes": 137204,
+          "sha256": "a6722158db44254f240591256baee580bb435db4fe71dbd101a9503dea38c2c1"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000092.exr",
+          "size_bytes": 52449,
+          "sha256": "3ec136d8b1480c3b44024fd91899108ec282dea60a5790844efb901433683b29"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000092.json",
+          "size_bytes": 3048,
+          "sha256": "0e90cbd953978b460ca4af61e02f75203b2f011b6e98f1e88a5b7fdb008848bd"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000092.json",
+          "size_bytes": 1994,
+          "sha256": "479e0d7daa838ed87914231662949812e020ee67e6a35bf0db082da39e4b50f8"
+        }
+      }
+    },
+    "93": {
+      "state": "COMPLETE",
+      "motion": "talk_gesture",
+      "camera": "dolly_in",
+      "render_seconds": 2.708542,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000093.png",
+          "size_bytes": 358658,
+          "sha256": "b6e7123ab169b212af8003d754611f52e8fac0e17e02912ace8b0fe35aadc76d"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000093.exr",
+          "size_bytes": 136104,
+          "sha256": "0f03901b0fe7aba1e5a6aa7356f53c75154e2c68cf03220aa0983882ceb849b1"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000093.exr",
+          "size_bytes": 49887,
+          "sha256": "5385f64f8b5b351984a05b73fc763f0f942e3f567f7a685858c7c9c348bee420"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000093.json",
+          "size_bytes": 3052,
+          "sha256": "c35b0922bda94e459c64dcb7eb552df622b06e9df017b8259ab4fdd1b0970699"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000093.json",
+          "size_bytes": 1995,
+          "sha256": "bbff83cd70b75a195e85b17e795b959358d653c5994a0d89944423246f60ebee"
+        }
+      }
+    },
+    "94": {
+      "state": "COMPLETE",
+      "motion": "talk_gesture",
+      "camera": "dolly_in",
+      "render_seconds": 2.077665,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000094.png",
+          "size_bytes": 357690,
+          "sha256": "be1b82c199db6406a3975ec39ddc45a517ff48a404a12ee800ec9a70ed57206f"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000094.exr",
+          "size_bytes": 137310,
+          "sha256": "28ef3ff93e0f4b0c741cd8959a139217c843a7509bc3491c9e1dd2cf24f1f5a7"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000094.exr",
+          "size_bytes": 48647,
+          "sha256": "dc881f74e31fc518d158248d678952bc2b77d31903d1d094855c250c612269f9"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000094.json",
+          "size_bytes": 2983,
+          "sha256": "cfac17189cf394c3a30b3764813ffe268f73d505531f67694c86ea330bcee3f0"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000094.json",
+          "size_bytes": 1980,
+          "sha256": "3fe01d62c4ccd59988cc878e057ebd3f04ba80bc48fc20b1c6bb0ff8420bad73"
+        }
+      }
+    },
+    "95": {
+      "state": "COMPLETE",
+      "motion": "talk_gesture",
+      "camera": "dolly_in",
+      "render_seconds": 2.239848,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000095.png",
+          "size_bytes": 356844,
+          "sha256": "c33db09ae413b24b012de6821b3d6b9ce1ac263610e07bea064529a5851508f4"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000095.exr",
+          "size_bytes": 138643,
+          "sha256": "d6975e5919b149eda1488bdb9dd676cb26a143f642ebc5f055765f852bad5dd9"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000095.exr",
+          "size_bytes": 49118,
+          "sha256": "ebc00b1fa19197e37f5afb8bfac578b3d9ddef16a67d6b04d8eaa124e301b95a"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000095.json",
+          "size_bytes": 3051,
+          "sha256": "e0a42b0e335b38ee3f853645b6853718b998587f6ca22337aea5968242187da9"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000095.json",
+          "size_bytes": 1993,
+          "sha256": "b053b42fb56fc6760a9512426a31ae83bd79fbf4845c6b842c5c00f2c9d624ef"
+        }
+      }
+    },
+    "96": {
+      "state": "COMPLETE",
+      "motion": "talk_gesture",
+      "camera": "dolly_in",
+      "render_seconds": 2.232716,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000096.png",
+          "size_bytes": 354772,
+          "sha256": "e7adeda7fabd1bb1420d2c3038da0d9dbd553ba8ceb38aae99a7ad1adb144cb6"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000096.exr",
+          "size_bytes": 138288,
+          "sha256": "af8baab51937e4c51af5433a7205e80c224b8364c23b90ca32fb64356c3bcabf"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000096.exr",
+          "size_bytes": 50175,
+          "sha256": "2072e43fdc5d165b1191e27e3fbc7a6469697baf67011e31b917610abae25d84"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000096.json",
+          "size_bytes": 3049,
+          "sha256": "cb3cd448b9007a58f83a996b8ea075d0608d305d6600df4649488e858bdc0d4a"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000096.json",
+          "size_bytes": 1991,
+          "sha256": "e235325cbeb8937f05772393ec6261fe5ba2825b15bd4809178804302dfc910c"
+        }
+      }
+    },
+    "97": {
+      "state": "COMPLETE",
+      "motion": "talk_gesture",
+      "camera": "dolly_in",
+      "render_seconds": 2.31592,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000097.png",
+          "size_bytes": 355352,
+          "sha256": "dadb91b1e54c15409558cd2472650be8bdced281e9fe3a38a25a1eebcb54bc97"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000097.exr",
+          "size_bytes": 138433,
+          "sha256": "c7c1c3ad3a8f197726309f17c984ead3a3d140f0f49722d63e27d1df2054d9be"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000097.exr",
+          "size_bytes": 50007,
+          "sha256": "bf24c85ef075dc9fe20084f824d5271ba1451254553db56bccb430e187af3ec9"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000097.json",
+          "size_bytes": 3048,
+          "sha256": "55d51605815fb588f34042ef0473456e348c5cdd0477d6f9e0873c91e25b9f91"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000097.json",
+          "size_bytes": 1994,
+          "sha256": "16dbfd20568c3c3e97b76e494373f48a415fa9372185df72b91d25e458c02f96"
+        }
+      }
+    },
+    "98": {
+      "state": "COMPLETE",
+      "motion": "talk_gesture",
+      "camera": "dolly_in",
+      "render_seconds": 2.165969,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000098.png",
+          "size_bytes": 355027,
+          "sha256": "6ac56d41447f0fff705f61de60e381d2eda10e1792d60b7b84b763d295bda059"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000098.exr",
+          "size_bytes": 143865,
+          "sha256": "922b86b4067434be37e8d479679e486b8ea3173690a6446e4604762e09eae9ed"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000098.exr",
+          "size_bytes": 50218,
+          "sha256": "1b96ad853356ab968f93be032d3ba5bbddf8dae35892932e7eda9fb51618250b"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000098.json",
+          "size_bytes": 3050,
+          "sha256": "f998229ef2f3aca705cc6c16266b56983539bb24e257d154429eb8499e2fc69f"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000098.json",
+          "size_bytes": 1995,
+          "sha256": "c58572477c37f62189fd31147120757cbb8fa18d088322f7c0fca11b4eacc659"
+        }
+      }
+    },
+    "99": {
+      "state": "COMPLETE",
+      "motion": "talk_gesture",
+      "camera": "dolly_in",
+      "render_seconds": 2.226449,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000099.png",
+          "size_bytes": 355203,
+          "sha256": "d293a62b5299cbe121457d35abbf37d52e27aad5c2519a568408668dd3fcfe98"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000099.exr",
+          "size_bytes": 141145,
+          "sha256": "a0cbe5af62616bf93bdcd9b8092e11366b9834b066a5b5618565d73b1c314338"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000099.exr",
+          "size_bytes": 49680,
+          "sha256": "3794e22ec5eb5c911c80882a0b4e92ce53bf86da517fbd107adfeaf9fbb3b15b"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000099.json",
+          "size_bytes": 2982,
+          "sha256": "bb3c23379720dbc1ddf9ee00a044dbc7f554cd8fcbe9e1c10087ed04e29ffbf9"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000099.json",
+          "size_bytes": 1986,
+          "sha256": "23c6636e543c86db113e4a83ff35ede78d4fbbb7c00e5f4251e0c277d1f85dc6"
+        }
+      }
+    },
+    "100": {
+      "state": "COMPLETE",
+      "motion": "reach",
+      "camera": "dolly_in",
+      "render_seconds": 2.205255,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000100.png",
+          "size_bytes": 349773,
+          "sha256": "fdfc00aab076dfa07c04bf8beea982f77fd2e720daf2c6d9eedea410c5e6be04"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000100.exr",
+          "size_bytes": 127411,
+          "sha256": "9d799e6d7da069622db8adf2ede74cf22fb4e5494d65e798033441a48bbeec16"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000100.exr",
+          "size_bytes": 42905,
+          "sha256": "2e8c622dfa64ced8f9da3d0778d7fc3b660cd1f58e15e0c6b670cad0109f04c7"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000100.json",
+          "size_bytes": 2948,
+          "sha256": "6f709b989d09881ccfa78629ef3dac880b15053fc74d70846b9ab2eee25d5469"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000100.json",
+          "size_bytes": 1978,
+          "sha256": "85ec7263c0cf7a06fd97dd119e72e5e7d8e0fe85e224ec788bb2337882291771"
+        }
+      }
+    },
+    "101": {
+      "state": "COMPLETE",
+      "motion": "reach",
+      "camera": "dolly_in",
+      "render_seconds": 2.410593,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000101.png",
+          "size_bytes": 350546,
+          "sha256": "16066e5c705d994538b59037d8f611c12f1550d39f887d5c76dea5cdc14952e0"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000101.exr",
+          "size_bytes": 124683,
+          "sha256": "58d496196ec3d2cae262ad09711c7085a9e85cb144bef4fa6e5714eddb52ffbe"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000101.exr",
+          "size_bytes": 42174,
+          "sha256": "5be825cadd592cb585afff8515cebd6ed22ef6d61b764b6b963f2f42cae12137"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000101.json",
+          "size_bytes": 3011,
+          "sha256": "3c9e17379e69474c69891080d148d45097f986ce6cef531ebf2f65d96f46b46a"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000101.json",
+          "size_bytes": 1998,
+          "sha256": "cddb52337e47dce9489e19f6254250e8be9dbcb3bfb9acc245b4712ff51364c4"
+        }
+      }
+    },
+    "102": {
+      "state": "COMPLETE",
+      "motion": "reach",
+      "camera": "dolly_in",
+      "render_seconds": 2.308675,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000102.png",
+          "size_bytes": 351682,
+          "sha256": "d6b4248808068bd8ae50bf326d882701726203cebe8d3ff8b54c9c8f55626fba"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000102.exr",
+          "size_bytes": 127531,
+          "sha256": "3717a9e9bd08592a9b38a4d73b99e4f894023cd2469dd59af2493b41e7dffd40"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000102.exr",
+          "size_bytes": 42464,
+          "sha256": "1fc56d369db90c7b61f6e92d0a471438838c9c2a92e68b8b14447636d623161f"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000102.json",
+          "size_bytes": 3014,
+          "sha256": "3ec6566250007a5e2aa123b1b84630ce4b2927d7a9f3dd3c5905fc7784371284"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000102.json",
+          "size_bytes": 1985,
+          "sha256": "00e883f563c9411ca3f14323de198e5e0c44e369a122a914304a4731bb024622"
+        }
+      }
+    },
+    "103": {
+      "state": "COMPLETE",
+      "motion": "reach",
+      "camera": "dolly_in",
+      "render_seconds": 2.041214,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000103.png",
+          "size_bytes": 351317,
+          "sha256": "0351b60e178f2f5dd01b3db18ef20a068499878676dea2e083e6563a6e8e75ff"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000103.exr",
+          "size_bytes": 128219,
+          "sha256": "84bceca32933d8c0939e6564f0b51e7a77f3d13a402053f3fd1e43ff4a39c454"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000103.exr",
+          "size_bytes": 41893,
+          "sha256": "e284880ee5c41c81f3ecbb4714b090948f8c4fa2479837e081185626d9f18d47"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000103.json",
+          "size_bytes": 3013,
+          "sha256": "240558f8f4b91c32b230e3d3e692166336610e5f6528da64de8777fa9cfa6e6f"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000103.json",
+          "size_bytes": 1992,
+          "sha256": "fc1df46ec52d701300c7f381deffa2316b4333525b24ca0ada92540d8515e273"
+        }
+      }
+    },
+    "104": {
+      "state": "COMPLETE",
+      "motion": "reach",
+      "camera": "dolly_in",
+      "render_seconds": 2.100988,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000104.png",
+          "size_bytes": 350575,
+          "sha256": "6a9f848e2d1d5d90a4816462e13f8f556b03e75331bb6da758cbf73d2ac641bf"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000104.exr",
+          "size_bytes": 126041,
+          "sha256": "282877cff4e822c68b4b0fdb15ce3ed9dd6daf6898a2094cbd010d86f3bdb848"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000104.exr",
+          "size_bytes": 42410,
+          "sha256": "d77be78e84771d8aeec25979c55b3ce67108eb6aa69da1b1932f4ce0db58bdb4"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000104.json",
+          "size_bytes": 3012,
+          "sha256": "c2a2725ea3a5365ae71ff23d0a29ac42ba0265a86cd37fb3807d4b87b0a170f1"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000104.json",
+          "size_bytes": 1993,
+          "sha256": "f049f4f98113347f5f706d93fb68a669c93b20d39b0b369b66cec8f7ad4e4261"
+        }
+      }
+    },
+    "105": {
+      "state": "COMPLETE",
+      "motion": "reach",
+      "camera": "dolly_in",
+      "render_seconds": 2.141966,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000105.png",
+          "size_bytes": 349450,
+          "sha256": "a517b89aeaee7f7a2232e6afddd9bc293400c891e3ad108539e5da520bb06b37"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000105.exr",
+          "size_bytes": 130751,
+          "sha256": "54ddc20f5adb1ab11cccabf7934cb920dde2456ff71bcb9e3a3a9cbffbafe25a"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000105.exr",
+          "size_bytes": 43232,
+          "sha256": "15697d9c668d0bc8cac518b4434df3635f0f37afc8855c7d8f9a96b3316da9b7"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000105.json",
+          "size_bytes": 2952,
+          "sha256": "2b0f9806fa833ac2de74256ab6d9c3fe007f42a3a03f1d25b053a2c6c88bc8da"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000105.json",
+          "size_bytes": 1983,
+          "sha256": "5732aea6bdb6ec3b1b5c06c5ea76a1a200df8ad422ba3b8d7f7f0ac8b8b1307f"
+        }
+      }
+    },
+    "106": {
+      "state": "COMPLETE",
+      "motion": "reach",
+      "camera": "dolly_in",
+      "render_seconds": 2.082366,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000106.png",
+          "size_bytes": 348938,
+          "sha256": "b461478d33aa68ac3cbf1e7a9c9268d2c5b88246ed1667b6fc75e58383bab52d"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000106.exr",
+          "size_bytes": 131906,
+          "sha256": "5eba87348d04b4ea9e28abf567e2d9ea84cf6e9376ba70710ebde47c19a8e00d"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000106.exr",
+          "size_bytes": 42701,
+          "sha256": "83b78721ae81b3c23c100a5b92c1a14cfddb7823b7e82dabb022ff8ea2245a5e"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000106.json",
+          "size_bytes": 3011,
+          "sha256": "66a9da2530b60e89fd3ba11ceec9df6e3baa70ef99759593bdd1bf908e91701c"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000106.json",
+          "size_bytes": 1989,
+          "sha256": "f692b03fe89d8261f115d74a55cc08009bc50866e924367b52a500956f928115"
+        }
+      }
+    },
+    "107": {
+      "state": "COMPLETE",
+      "motion": "reach",
+      "camera": "dolly_in",
+      "render_seconds": 2.039209,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000107.png",
+          "size_bytes": 347672,
+          "sha256": "09868a199c4a86781dc412e9f9f786b362c59b267875d315b0d0aff39e5151dd"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000107.exr",
+          "size_bytes": 133243,
+          "sha256": "2e6b8e014fdcdf7b627732b49969f76cde4123b35a0942512c0ebf307ec2d5af"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000107.exr",
+          "size_bytes": 43016,
+          "sha256": "4172dc3fc43fceadf4ddad42a9c5e2541aadf3b1e24ae33a1b22da7020c94eb9"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000107.json",
+          "size_bytes": 3014,
+          "sha256": "5ac0711c63ad790310d601d7176361381ce5e1855b5bdd3a1387b744f3f11d50"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000107.json",
+          "size_bytes": 1997,
+          "sha256": "15ed9b1e898268c05f855280002e82bd7bdb2ebaeb1a19b2fc38986f73dbb418"
+        }
+      }
+    },
+    "108": {
+      "state": "COMPLETE",
+      "motion": "reach",
+      "camera": "orbit",
+      "render_seconds": 2.160555,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000108.png",
+          "size_bytes": 344570,
+          "sha256": "0d153ecf96250149fe9c40698e9f5ef9bd303378860834367c1608e92a8f78f9"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000108.exr",
+          "size_bytes": 946850,
+          "sha256": "78eec5bb9063b03bb33dc5a3d0e8a0769f4512d73645d3447a4da9eb77286b32"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000108.exr",
+          "size_bytes": 53712,
+          "sha256": "f510196d2af9ae28e6a15841a0b33d64c225c32e9ecbf365e0a77ecd4ef15a32"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000108.json",
+          "size_bytes": 3013,
+          "sha256": "2901684b05cc31743ba5643227ea3602b9596bb01ef492b4c378add0d95f5a48"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000108.json",
+          "size_bytes": 1988,
+          "sha256": "2c8cebf8d9c3401ab4782cd228549c33921948bf6353a0e9cefb1d84a873a4bf"
+        }
+      }
+    },
+    "109": {
+      "state": "COMPLETE",
+      "motion": "reach",
+      "camera": "orbit",
+      "render_seconds": 2.027336,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000109.png",
+          "size_bytes": 342689,
+          "sha256": "4bc48f108717ae9a2ab1c3400878c54f5191e5f157e2ebf315e731339c122a17"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000109.exr",
+          "size_bytes": 942891,
+          "sha256": "7bfd0664f052a112f18cf493aeb91a78d1ea7c58d68ac2f4cb111e0b99231821"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000109.exr",
+          "size_bytes": 53903,
+          "sha256": "cb0c3f40402207588e9a85b2056f6fef617b68ac6268804bba06d900dc760f12"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000109.json",
+          "size_bytes": 3011,
+          "sha256": "19309128038dbb7f5ef94ef2b8b5cf5ec635e5ff2fa70d5cf3975da057dbe9c5"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000109.json",
+          "size_bytes": 1989,
+          "sha256": "09f105e6c520d061e430204e73c1a878d42313c070b908b34ffe23f3a5f622c6"
+        }
+      }
+    },
+    "110": {
+      "state": "COMPLETE",
+      "motion": "reach",
+      "camera": "orbit",
+      "render_seconds": 2.111195,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000110.png",
+          "size_bytes": 341644,
+          "sha256": "0cabd418d9c2e94c6c39fac6a210f217e710a3f4ad8033cba41c075aee532a06"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000110.exr",
+          "size_bytes": 942876,
+          "sha256": "bdd5edd59c838f9ac26c205fb75e5d6a8eec4baa2c0041a4904ac0b7f4c6edd9"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000110.exr",
+          "size_bytes": 54538,
+          "sha256": "e9c932d59bc0c9ba03bd70fe473404c73fd48c1673be081b81366b317d505a91"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000110.json",
+          "size_bytes": 2950,
+          "sha256": "8023a15890dad1851c8f76f7a70bb662a40e3dd41cc189efedf165b6a698b729"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000110.json",
+          "size_bytes": 1981,
+          "sha256": "f0c9e285cec7b7ca35d73c8098b5051809b11a8765431df22acf675fec5c3050"
+        }
+      }
+    },
+    "111": {
+      "state": "COMPLETE",
+      "motion": "point",
+      "camera": "orbit",
+      "render_seconds": 2.093854,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000111.png",
+          "size_bytes": 338893,
+          "sha256": "c4acab94a759ef5a5e9fbce8d4563398be9a69c423a95775b02d00f49b0acbb4"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000111.exr",
+          "size_bytes": 923223,
+          "sha256": "4965b2b794232c3993fd2f943331147d9313beb9b65e0283f2eb9bd6c0372209"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000111.exr",
+          "size_bytes": 53434,
+          "sha256": "9b76ec0e9617018ad3353ccdc881aa9d4d3bb38026070b489b74d69688f004eb"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000111.json",
+          "size_bytes": 2951,
+          "sha256": "8a3c2ddf99c4b061c2b0da83dfd17c90f499770bec445d51958e3d62eb67808c"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000111.json",
+          "size_bytes": 1980,
+          "sha256": "204b3e30fb13e86a86861cfc4f2aacfa049bce8a8143b9ab863620d51131db88"
+        }
+      }
+    },
+    "112": {
+      "state": "COMPLETE",
+      "motion": "point",
+      "camera": "orbit",
+      "render_seconds": 2.042462,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000112.png",
+          "size_bytes": 339158,
+          "sha256": "2309684f01540a7f569405bfcaefa630dba6e9ea18a0f2b5cd5c586ce3b06ecb"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000112.exr",
+          "size_bytes": 927218,
+          "sha256": "77c170074688ed765480057d34bda9415cd22e52afee9fb7cd0d59046bda1fb3"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000112.exr",
+          "size_bytes": 53812,
+          "sha256": "267d2f02c5e134119d0c370bf7e054f09105184d1b59e80facdd1fe2ec05587c"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000112.json",
+          "size_bytes": 3013,
+          "sha256": "8988955c46133afd8c965f530f6446aef99e5b25944770aed38f0ff5ca1434e5"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000112.json",
+          "size_bytes": 1990,
+          "sha256": "1c9176c99601acb590949b3e3b36e8e8f194c5799f7c33755d4691bc20ebed18"
+        }
+      }
+    },
+    "113": {
+      "state": "COMPLETE",
+      "motion": "point",
+      "camera": "orbit",
+      "render_seconds": 2.069722,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000113.png",
+          "size_bytes": 338360,
+          "sha256": "54e04d107761ca7f47b2ee18c6e50cc615089fb11ad42980a9ed9c7a07a74c97"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000113.exr",
+          "size_bytes": 917707,
+          "sha256": "0c85df0dc1a24daf308418bc21ed3e90c205d7b615dcea761eee59101bb19baf"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000113.exr",
+          "size_bytes": 54223,
+          "sha256": "ac768db0f0617d3408a5365ed5ba1cab939e0646b636a10c6389ee28fc4150f6"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000113.json",
+          "size_bytes": 3015,
+          "sha256": "f34b4da662b7162ade29fb9a597397bba1a77f0f63e092fa848922da60edb481"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000113.json",
+          "size_bytes": 1990,
+          "sha256": "412f6830defd4310447bc6f22443213cbe0101ce607344f25ff08a97c3d7e1c0"
+        }
+      }
+    },
+    "114": {
+      "state": "COMPLETE",
+      "motion": "point",
+      "camera": "orbit",
+      "render_seconds": 2.001881,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000114.png",
+          "size_bytes": 337484,
+          "sha256": "b2c151f3edcc8000f8650a48700e49bba721c03d3c635a3818dc9c904d089170"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000114.exr",
+          "size_bytes": 840326,
+          "sha256": "302913b10380d9d746e7fefec69fb2de9118efa39862bdf6c68d28516472ea71"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000114.exr",
+          "size_bytes": 54303,
+          "sha256": "2eda917295705dbfc74df5279f68cbfc856ae8532b00c146ee70f9c4f01f72f5"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000114.json",
+          "size_bytes": 3016,
+          "sha256": "54a60fa6eb7476ae62f888e3a804949e88c968af3899b1b698fdeb412429b1ae"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000114.json",
+          "size_bytes": 1990,
+          "sha256": "e11c96da34a0d097df714633279aac97b729b0ff627b525486c20a880ef11794"
+        }
+      }
+    },
+    "115": {
+      "state": "COMPLETE",
+      "motion": "point",
+      "camera": "orbit",
+      "render_seconds": 1.95374,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000115.png",
+          "size_bytes": 335690,
+          "sha256": "a0f3c066ae3e9d8c91ba51d9ce2bccd568b1f860d77d4c469f91b664761ef344"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000115.exr",
+          "size_bytes": 911090,
+          "sha256": "2ef9122d268df794f97b29ba905691f308b59be07877498a1348e1a9c3f68ffb"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000115.exr",
+          "size_bytes": 53753,
+          "sha256": "8b5e45d6c9428616f5d0a0e82d8d25de619f85990407470d9a637962fd4819e2"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000115.json",
+          "size_bytes": 3014,
+          "sha256": "59f0c8a6318c24fd38312e2a4a8cb08007457efbd2bf145ffcd645502eef6bf7"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000115.json",
+          "size_bytes": 1994,
+          "sha256": "1395a578e5305f4349ea0d4e379c49043750a14389b1347b1e74feaf36c6996f"
+        }
+      }
+    },
+    "116": {
+      "state": "COMPLETE",
+      "motion": "point",
+      "camera": "orbit",
+      "render_seconds": 2.030094,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000116.png",
+          "size_bytes": 334440,
+          "sha256": "3b8102dbad458dbf34361ca4c77e9f42e4ee81d9bea183038fd989c9f453779c"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000116.exr",
+          "size_bytes": 895957,
+          "sha256": "d62f55d31be49f82bc744aac19374db6f1adf7137c7a4c6a2c25d120ec1202c7"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000116.exr",
+          "size_bytes": 54564,
+          "sha256": "8761e5002524180b9c8f6418620866358513e0ceac8982f93ee885015f684997"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000116.json",
+          "size_bytes": 2954,
+          "sha256": "aa75343508ffc9f9ae948b59ba31ee8eb5a6137351e547d762f081b62feeca7d"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000116.json",
+          "size_bytes": 1981,
+          "sha256": "00c8a820026caf4ea7eb256c1b49173b2766a9c7f9439c410db903e3ee899cb1"
+        }
+      }
+    },
+    "117": {
+      "state": "COMPLETE",
+      "motion": "point",
+      "camera": "orbit",
+      "render_seconds": 1.925781,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000117.png",
+          "size_bytes": 334731,
+          "sha256": "bce96a2d16a5dea8e159c89638775c100268f7237f915681a069400818f4ad7e"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000117.exr",
+          "size_bytes": 666769,
+          "sha256": "72ca65d9ad7e3f455a426a8bb092e321035d4f020b51fe32b1c074d148d06c41"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000117.exr",
+          "size_bytes": 54879,
+          "sha256": "ab52065e6439798fcd55d9e9a43e45d3c1cc2e385dbcdb071bda29ed2070a938"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000117.json",
+          "size_bytes": 3012,
+          "sha256": "fa004f29f38db11a0443eac491a76563ac99efded151b6a87537c2af3853c0ee"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000117.json",
+          "size_bytes": 1993,
+          "sha256": "1e6dd1853930249266c32bbe4798a3b6600203977466d3a86a11a599bd47434e"
+        }
+      }
+    },
+    "118": {
+      "state": "COMPLETE",
+      "motion": "point",
+      "camera": "orbit",
+      "render_seconds": 1.917637,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000118.png",
+          "size_bytes": 334372,
+          "sha256": "6ff9ce88f4e23aee25e63735ba781b896d8b512ac6f7a12cd08e5622968b0b4f"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000118.exr",
+          "size_bytes": 892796,
+          "sha256": "77f6510bb6c31ded8e38ba59061d0c4ff9ad4a0a7edee6246f7ed4882ecd70be"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000118.exr",
+          "size_bytes": 54659,
+          "sha256": "d27c1ae2d0f9a603f7208625f0c51f61c335824726dd0d107b31446023dbb341"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000118.json",
+          "size_bytes": 3015,
+          "sha256": "e9fb52b470db70decbb5a2ada6e2a6db59fb553c9017ba667a1b5654bfd2ecca"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000118.json",
+          "size_bytes": 1997,
+          "sha256": "aafaf0789766665d4a24316a8fa1fbf98e4ddf646a2ba9e713898c5031aa320a"
+        }
+      }
+    },
+    "119": {
+      "state": "COMPLETE",
+      "motion": "point",
+      "camera": "orbit",
+      "render_seconds": 1.960496,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000119.png",
+          "size_bytes": 333765,
+          "sha256": "f984f41b3ee8c3063c50ee2f0be4956352874a3c5567b948fa12ab9ce6a2cf4f"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000119.exr",
+          "size_bytes": 883051,
+          "sha256": "29bf51c7df8547c2ce45a170de56edee58d341bd634f86a3c580a14fb210484f"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000119.exr",
+          "size_bytes": 55478,
+          "sha256": "fe1d15e1ac87490af747e3e364032cb4cd5dddb7031e7072f1b27cc69956151c"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000119.json",
+          "size_bytes": 3014,
+          "sha256": "8721820329284949a9b66b585e8b21cfe6b863977523de1d1498c8f0d5b24075"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000119.json",
+          "size_bytes": 1993,
+          "sha256": "90a350de0e40d6de97a646e470464ede21f50d7e5a4849af4ad4c89e37142ce3"
+        }
+      }
+    },
+    "121": {
+      "state": "COMPLETE",
+      "motion": "point",
+      "camera": "orbit",
+      "render_seconds": 1.905441,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000121.png",
+          "size_bytes": 332004,
+          "sha256": "fb0163f7cb11160520438adab44b946b2943cd6ce7a5e6cb79f81e37b427f063"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000121.exr",
+          "size_bytes": 875201,
+          "sha256": "b3a5c9f36dc9de1204e275faab62d53dbfcd35353656e22f1cb6473f1d49bf5d"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000121.exr",
+          "size_bytes": 56135,
+          "sha256": "b9e6c5839e63a89bff5a1914ce11b525edaa968316effc458f40d4c69a4409b2"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000121.json",
+          "size_bytes": 2952,
+          "sha256": "bc016b36863b57db9243c28ea8137a23c54a64e240b1839fc367ae28d5fba296"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000121.json",
+          "size_bytes": 1980,
+          "sha256": "922535cc7c8ef07590f8613ced264e9746873c74d29db74ab2568fab1bd2529c"
+        }
+      }
+    },
+    "122": {
+      "state": "COMPLETE",
+      "motion": "head_nod",
+      "camera": "orbit",
+      "render_seconds": 1.90968,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000122.png",
+          "size_bytes": 340187,
+          "sha256": "72856f789391e7cc090566f45851050d290f328addce9f22278bae1e6c6cc69f"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000122.exr",
+          "size_bytes": 885993,
+          "sha256": "f69d984875429f25b0aad3d827977780cac58cdad45fc11e688225d7d49c7674"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000122.exr",
+          "size_bytes": 65761,
+          "sha256": "d3814559733ad56e45b016a3f693f6d0521be2f0e2a6e4ccc7a839705adf35f5"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000122.json",
+          "size_bytes": 2918,
+          "sha256": "c2e0c70a6ad56216a63527e7ee82728f22a308419d439ba44b13761277ca5da7"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000122.json",
+          "size_bytes": 1979,
+          "sha256": "6ad58e0bed44f315aaf20ca724dc3d2733d5087747b6d0bdf54f2883556336a6"
+        }
+      }
+    },
+    "123": {
+      "state": "COMPLETE",
+      "motion": "head_nod",
+      "camera": "orbit",
+      "render_seconds": 1.960905,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000123.png",
+          "size_bytes": 344068,
+          "sha256": "cd994afccff1b80328fbea5bfa0242554b2bf879d7187dfee925c415f3191adc"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000123.exr",
+          "size_bytes": 848655,
+          "sha256": "7664649c7898eb426f1f010198b726b1cde712f6252e5f5ce6236dc0456f79ac"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000123.exr",
+          "size_bytes": 75365,
+          "sha256": "030673151eb84bb5685f885dcf3c0bed231a06782b883a1c5f83a199594b5051"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000123.json",
+          "size_bytes": 3011,
+          "sha256": "71bc2a3b04b0c1db3d47b1e6d3e395446589a4e4332ddd5be8d40e7a3c1d5ed4"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000123.json",
+          "size_bytes": 1993,
+          "sha256": "4c823868c686d09bba732251626f96dd2955acb4909d6423142dcf71e30ec628"
+        }
+      }
+    },
+    "124": {
+      "state": "COMPLETE",
+      "motion": "head_nod",
+      "camera": "orbit",
+      "render_seconds": 1.911247,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000124.png",
+          "size_bytes": 346537,
+          "sha256": "040030bc0a65637215cb52452d338b1c8c3a2a48ff155efd46a6ed67fe4925a4"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000124.exr",
+          "size_bytes": 864181,
+          "sha256": "e4d1f9f96448a89e1324406bdde806ae06064fb90ed31dbb6be0455e1d10cd75"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000124.exr",
+          "size_bytes": 82067,
+          "sha256": "e389455478d5a0b3448bf58f1276ea4476073d41235ea05595e36ca0743217b8"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000124.json",
+          "size_bytes": 3014,
+          "sha256": "1531421d8fe995df962d075b3ee553c95d5021c3ca77155063745fd54d1f37c8"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000124.json",
+          "size_bytes": 1994,
+          "sha256": "518f4d48fb902c5dec0ab54e4d060ef7623054b1e73229017fc2d1575ec32c85"
+        }
+      }
+    },
+    "125": {
+      "state": "COMPLETE",
+      "motion": "head_nod",
+      "camera": "orbit",
+      "render_seconds": 1.840279,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000125.png",
+          "size_bytes": 346854,
+          "sha256": "709a957d5b46249972fd8e5e4d130eee67f241aa5f63a88e271d6b5687ba29d6"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000125.exr",
+          "size_bytes": 894039,
+          "sha256": "2a9a427d41f45da8ac7c17c5c39fb2c3fb2b3d8411bfefcb87a8a76811d9d001"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000125.exr",
+          "size_bytes": 81908,
+          "sha256": "a42301ba7c32ea6c96460efe50dae78c3dd6368920058392fc32464919ab540c"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000125.json",
+          "size_bytes": 3015,
+          "sha256": "f0f5fe8885843420e05b14be150b6c3dd1ca837a42b1dce8229234429e51b6b2"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000125.json",
+          "size_bytes": 1991,
+          "sha256": "7151c83ddf0c00a658fdab7434de0500a1f042a40e433a49ee7ac3c0259c5ce1"
+        }
+      }
+    },
+    "126": {
+      "state": "COMPLETE",
+      "motion": "head_nod",
+      "camera": "orbit",
+      "render_seconds": 1.884791,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000126.png",
+          "size_bytes": 342481,
+          "sha256": "bdfbc2961bba3273f1c4260147d20df498755fb749c53814ab63358f920a81b4"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000126.exr",
+          "size_bytes": 875573,
+          "sha256": "cdd140748a8d79046798c648e6cc0bff1b8e194b83daa63a405ec267ba01ea9e"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000126.exr",
+          "size_bytes": 74271,
+          "sha256": "039c2e2e46de4448ff1c19cbe735f0d09fe8f10126dc3e9991915b429041eb6d"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000126.json",
+          "size_bytes": 3012,
+          "sha256": "75298f9c40c51586867a85c9f8a2406bae2cce9acc1965f395ffc4671186c848"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000126.json",
+          "size_bytes": 1994,
+          "sha256": "1f86f6f8ef83c8a6ff3397a1b6d0f4c84bda9313b6d2882a8ff808a3543ee795"
+        }
+      }
+    },
+    "127": {
+      "state": "COMPLETE",
+      "motion": "head_nod",
+      "camera": "orbit",
+      "render_seconds": 1.762107,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000127.png",
+          "size_bytes": 337315,
+          "sha256": "94d9cc53113268b0d43056da8567bebc7c748881704ee3abc7cb19b1c3cf663b"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000127.exr",
+          "size_bytes": 860989,
+          "sha256": "4c39e5def10e5680dec4dcfd1c6016ad46d3357e53f29058eb3e235c88977226"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000127.exr",
+          "size_bytes": 65415,
+          "sha256": "37f577724acc4fa3400aaa3df2ef20533fda5f9fce37d97a085a670fe45ffa23"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000127.json",
+          "size_bytes": 2922,
+          "sha256": "9dda7d2d22cc2adec900b2173a083cf2e262e04748446b36cb34a0360349a471"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000127.json",
+          "size_bytes": 1981,
+          "sha256": "46868e2277ea58cdef1c64724c9de8fea50b37d4d6147734ec5b3b4f4df410a6"
+        }
+      }
+    },
+    "128": {
+      "state": "COMPLETE",
+      "motion": "head_nod",
+      "camera": "orbit",
+      "render_seconds": 1.772809,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000128.png",
+          "size_bytes": 336196,
+          "sha256": "d197d8b12c21fbca0fbf7627a4c61b7719aab502d3ea0000e4a642664ebdf6e2"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000128.exr",
+          "size_bytes": 836218,
+          "sha256": "79dbdd8f715ffbd84f22e36f5ef2ed7a4d673102dd9148c490c271d510faf6ab"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000128.exr",
+          "size_bytes": 64085,
+          "sha256": "dd709c2f122c5d04c3ee7361b7f172696a271296ca7517f6d50693a2baf3121d"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000128.json",
+          "size_bytes": 3012,
+          "sha256": "721fd7ab62f2c83ec0209d4384a492a30aa702296ecc40e808bcc8448a43bec1"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000128.json",
+          "size_bytes": 1991,
+          "sha256": "c5dacac3b4ceefb2b74aeb7973d202047a8e910a305c24d59077318aaa11415c"
+        }
+      }
+    },
+    "129": {
+      "state": "COMPLETE",
+      "motion": "head_nod",
+      "camera": "orbit",
+      "render_seconds": 1.814665,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000129.png",
+          "size_bytes": 336207,
+          "sha256": "cb87ae556d459dcb58c23e47bdd37efc945167df1d725a4057b447b477906684"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000129.exr",
+          "size_bytes": 853523,
+          "sha256": "645eb362cb8c6453b9311a0d770881b2be4cba543323b6ff36c8e52f6f6d83cc"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000129.exr",
+          "size_bytes": 63855,
+          "sha256": "9d9318a454b44a95909d6d9745a513df6ba6b06d8f252bafc1522ec0103c5b63"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000129.json",
+          "size_bytes": 3015,
+          "sha256": "42d56d85517c7ad21a3303ca81ad177fd6c90bac9e7e3f5a9c2a5bce6e96a69e"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000129.json",
+          "size_bytes": 1993,
+          "sha256": "5d45e466a8fae0a09e4580d98d057838743ec07620371b23f4ef6eceec2ab9eb"
+        }
+      }
+    },
+    "130": {
+      "state": "COMPLETE",
+      "motion": "head_nod",
+      "camera": "orbit",
+      "render_seconds": 1.741708,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000130.png",
+          "size_bytes": 335110,
+          "sha256": "410c0cd7504f12ab87486a6d49ee0580b698cf119e63a8b398866eb305f39392"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000130.exr",
+          "size_bytes": 835008,
+          "sha256": "aaf2cdfe5cadd6845b36e45ac3d539c179d078a04f60639152d50b78cdb187e6"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000130.exr",
+          "size_bytes": 63688,
+          "sha256": "ade8d47baaaca92deaf7969d6a58babc6d36ecea7027f9daddb09cf42ccb5076"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000130.json",
+          "size_bytes": 3014,
+          "sha256": "da67757be177700f8f16c7c86941317c3dbb52f2b311c991d25d12be7f6c479c"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000130.json",
+          "size_bytes": 1992,
+          "sha256": "53f2cb0d9c3716fe9e7b51814c3b514e77df1785d9d9c30845bc5121245b7488"
+        }
+      }
+    },
+    "131": {
+      "state": "COMPLETE",
+      "motion": "head_nod",
+      "camera": "orbit",
+      "render_seconds": 1.729924,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000131.png",
+          "size_bytes": 334162,
+          "sha256": "d6f069fb0cf4fd368e198f8320857385d34b60b8a732b480b6692322b14d899c"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000131.exr",
+          "size_bytes": 843671,
+          "sha256": "8db13079b9108a14849757ba1ad90d55dc9e7d000ec8f73bc4e1a3bde44ae288"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000131.exr",
+          "size_bytes": 63813,
+          "sha256": "b03a5c2905272c7dc7083dfa987b3f87b711bf288ec37e9b80c2bacacf23e406"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000131.json",
+          "size_bytes": 3011,
+          "sha256": "ed4f74004150ab85b9016bf7daa0de6c2f87884a17ec3af6ec6d705f3b6106b8"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000131.json",
+          "size_bytes": 1991,
+          "sha256": "c0f85d2c217b7c9b00b50e6e62a14f5e790804c8a9d63fe0d1eff0b7b1d5cc64"
+        }
+      }
+    },
+    "132": {
+      "state": "COMPLETE",
+      "motion": "head_nod",
+      "camera": "orbit",
+      "render_seconds": 1.745294,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000132.png",
+          "size_bytes": 334234,
+          "sha256": "b7cbd94c6d225d43a48b9d44f8b87310691f49d6a2f512a242944ee18e850a02"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000132.exr",
+          "size_bytes": 839237,
+          "sha256": "9d3261b2bf6d1b2244048907611e1400e133f356465af29b066522e399be521f"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000132.exr",
+          "size_bytes": 63490,
+          "sha256": "db867843957c606602291d0fc721349217036b238d8c487b928a8b8a83cf9853"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000132.json",
+          "size_bytes": 2921,
+          "sha256": "67be0f6636ee2e5072f913d18991818d944cee811a19a944f3653daa728f0082"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000132.json",
+          "size_bytes": 1983,
+          "sha256": "1fde74c3a1f9a88740e61a744e40ee4bdb0d9447635b1105c19fac65fafc0b80"
+        }
+      }
+    },
+    "133": {
+      "state": "COMPLETE",
+      "motion": "head_shake",
+      "camera": "orbit",
+      "render_seconds": 1.745547,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000133.png",
+          "size_bytes": 333517,
+          "sha256": "0bfa02dce7fd882592afbebfeb759797f023d7dfba316b9d23cc51ff0b98b6ca"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000133.exr",
+          "size_bytes": 640012,
+          "sha256": "b7803774ae59d4b0156144a734ee52a0c2a4b60ac6733199a29922909c6f59ae"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000133.exr",
+          "size_bytes": 63061,
+          "sha256": "5a1df7eb2c2bb0af5b1c1c28e9fc44e6df34c9844c998bceb19686f8a0fdb2c2"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000133.json",
+          "size_bytes": 2920,
+          "sha256": "9ba103e0bb88044148cbdb41b5dcee03824693117b3a17e6b6f6ba955070f9c4"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000133.json",
+          "size_bytes": 1980,
+          "sha256": "bf1bbbc037ece3475fb178a2f03e4341af9f818b5dfda8696a01501a2cb9dede"
+        }
+      }
+    },
+    "134": {
+      "state": "COMPLETE",
+      "motion": "head_shake",
+      "camera": "orbit",
+      "render_seconds": 1.713037,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000134.png",
+          "size_bytes": 336250,
+          "sha256": "24c545fef0f3a120ee1a3dfb0a61b18cf4545bcd2c7a7e4a43d1eabb5046d257"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000134.exr",
+          "size_bytes": 835069,
+          "sha256": "045e5c616d1e7466ee3e849b7240439ba4881dd6534a11306e6163bbb59bef93"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000134.exr",
+          "size_bytes": 65816,
+          "sha256": "1cd3a2f8b501d2d56a9b74f7ded3e4fab79ad9b2ea128462fb2d2b629b9728ef"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000134.json",
+          "size_bytes": 3009,
+          "sha256": "8a42e9e0e86ba811c4410d05e22f5e4b61ea45224c957625e8ac34e1860d4c8a"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000134.json",
+          "size_bytes": 1990,
+          "sha256": "241b4c95c962e0c26cd0177ee9d15c404e4dacc67d66c375d88013e6b626260f"
+        }
+      }
+    },
+    "135": {
+      "state": "COMPLETE",
+      "motion": "head_shake",
+      "camera": "close_up",
+      "render_seconds": 2.084369,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000135.png",
+          "size_bytes": 348644,
+          "sha256": "a4c27ba7114dbc09005e67985109a2b78fc9a69d664d6abaaa808b3cb241d066"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000135.exr",
+          "size_bytes": 90231,
+          "sha256": "05254601b8b7dd1de5edf7916971093fa62bffc1245f914ca187b0d7e6f369dc"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000135.exr",
+          "size_bytes": 28069,
+          "sha256": "83f31dc27d5bd0f719bd7d0bbe36920ff16d03d0c2e735189c16bee2c926a593"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000135.json",
+          "size_bytes": 3012,
+          "sha256": "69900b27e0f655631e471b7fc7267db2f8719914ad947a235432ebdb6f331b51"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000135.json",
+          "size_bytes": 1997,
+          "sha256": "9531eb90df3e9a83ade00cefb386e1c2d8974306e182822010226b9e18411cce"
+        }
+      }
+    },
+    "136": {
+      "state": "COMPLETE",
+      "motion": "head_shake",
+      "camera": "close_up",
+      "render_seconds": 2.065898,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000136.png",
+          "size_bytes": 349088,
+          "sha256": "31d527438791acdf90d0f49f804343c0513b305288d09918ba4397eaa861cc8b"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000136.exr",
+          "size_bytes": 90231,
+          "sha256": "299e9e6f72db53cf7f6223b51b75db28e16b07af45ca145ea1c834288b819425"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000136.exr",
+          "size_bytes": 28069,
+          "sha256": "65157900bd1e69f0a2c5da67eacbc96829b95687a10854557436694e3f5c99f9"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000136.json",
+          "size_bytes": 3013,
+          "sha256": "6577491ec8b867364f8fd33d9b2bf312b39fe3b3ef73b10ecc992173f746d8e1"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000136.json",
+          "size_bytes": 1997,
+          "sha256": "52147cbf802055c31037a5e2c5541afab1436f4a976ec762fe66b83bd90ac880"
+        }
+      }
+    },
+    "137": {
+      "state": "COMPLETE",
+      "motion": "head_shake",
+      "camera": "close_up",
+      "render_seconds": 2.06505,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000137.png",
+          "size_bytes": 343832,
+          "sha256": "e022ee26d5fae584b4c57c399ca73586bbbc554e5eaa90e21b3b7eb27069a31d"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000137.exr",
+          "size_bytes": 87211,
+          "sha256": "fd4db6b13d6604ca7ec91439ac46504fa8c7e1d6cf43ad8305c693fe29f10c79"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000137.exr",
+          "size_bytes": 27665,
+          "sha256": "d68a6204254acd7896f57f18ef62cbc71db3102657f3d8e3586aa854951a4f7e"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000137.json",
+          "size_bytes": 3010,
+          "sha256": "f73a57ab85ba2a8e91413842afe9a79dab081b83ac433885001e241a3211b580"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000137.json",
+          "size_bytes": 1999,
+          "sha256": "5d3521b3d5db1b5ce98b162a2b17ec636cbd90e1e8addb8037a2b8cd9372e698"
+        }
+      }
+    },
+    "138": {
+      "state": "COMPLETE",
+      "motion": "head_shake",
+      "camera": "close_up",
+      "render_seconds": 2.628816,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000138.png",
+          "size_bytes": 334264,
+          "sha256": "5503eef97983cbdb1dc618ac122ac9edfc0c7a6cc3cd607c82743a01658e9b83"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000138.exr",
+          "size_bytes": 86693,
+          "sha256": "52e575c42f91a13d3088772d4e5b5f279af1437f9317b46c508901a3530ff73d"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000138.exr",
+          "size_bytes": 29302,
+          "sha256": "962d9e68ff79dcfec6890f44c9938087ac3c03b0848ec4e3ffd7cd8601cb66fa"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000138.json",
+          "size_bytes": 2923,
+          "sha256": "621e38053df803a7b7efbb7e011c09bc92f9dc562920c7e385c5d315d2729746"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000138.json",
+          "size_bytes": 1991,
+          "sha256": "c44e6b15a6ba3d54300c8469c4a380cac7936d0dde88b0aea41cecad140c5705"
+        }
+      }
+    },
+    "139": {
+      "state": "COMPLETE",
+      "motion": "head_shake",
+      "camera": "close_up",
+      "render_seconds": 2.159728,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000139.png",
+          "size_bytes": 328394,
+          "sha256": "2862a264a5820d65ce471acb3789e8e5c0d8fda980f0a35920b8a237c9f17ec7"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000139.exr",
+          "size_bytes": 87302,
+          "sha256": "664da7ad3b80e77746ba3cefc3996354a2974f6921287b6e6a6bcb042f633b49"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000139.exr",
+          "size_bytes": 28748,
+          "sha256": "2e550559ca032416bbe531a2796947eb03a97f723266f7897f73034c5554837c"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000139.json",
+          "size_bytes": 3011,
+          "sha256": "8b88e2d3fe0736bce99bf17038a2d932821577102e2c2ccf5f42d0fd90906f13"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000139.json",
+          "size_bytes": 1999,
+          "sha256": "b0b8c8c2fd3460e4f67bbe2338219e8017ce3b444d010417f8e1a826f3c69a51"
+        }
+      }
+    },
+    "140": {
+      "state": "COMPLETE",
+      "motion": "head_shake",
+      "camera": "close_up",
+      "render_seconds": 2.031666,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000140.png",
+          "size_bytes": 327622,
+          "sha256": "7a0fa884f6f490cd84f36463d2092f3927c93058b6b4ac627a38dd06accaa039"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000140.exr",
+          "size_bytes": 90040,
+          "sha256": "bd6118e6a81b2d1b993145bcc67b08a1672fc30dec5e4ffb50b72ee4c043d03d"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000140.exr",
+          "size_bytes": 29117,
+          "sha256": "99ef549757b77ff035e333abe09828996a83b17f0482edc96eaeee83d0f98ada"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000140.json",
+          "size_bytes": 3014,
+          "sha256": "c562b5d8cdff5bea7e0842378f4af1170f5c1f213e9850e4273dd86c8f794391"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000140.json",
+          "size_bytes": 1997,
+          "sha256": "d85070b2f40b850dc35663dda5bb8096c63e6485d7ea9a9efb5c2a46c686d3b2"
+        }
+      }
+    },
+    "141": {
+      "state": "COMPLETE",
+      "motion": "head_shake",
+      "camera": "close_up",
+      "render_seconds": 2.09349,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000141.png",
+          "size_bytes": 327860,
+          "sha256": "8729b87f644b0a17149bc466f6b8bb55b7972c0ba27fda72425a9c4c90a8f72f"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000141.exr",
+          "size_bytes": 90040,
+          "sha256": "47d9aac3237bcfac25fa161574803cc840da32802730b02b61e79bd8a61a43fb"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000141.exr",
+          "size_bytes": 29117,
+          "sha256": "9c30274cf7749932d8acc6182c323acc03b1623d1a0bd26cea2658e4b05b3c2a"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000141.json",
+          "size_bytes": 3013,
+          "sha256": "a083a965a6bf46d72050b217dd629b78493d25eaf41f5a9196cb563aa21fd782"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000141.json",
+          "size_bytes": 1997,
+          "sha256": "6d936ca77629be72b86fdaeb05887b16cd70206ce98a39ce8ae6f6b284db4920"
+        }
+      }
+    },
+    "142": {
+      "state": "COMPLETE",
+      "motion": "head_shake",
+      "camera": "close_up",
+      "render_seconds": 2.09618,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000142.png",
+          "size_bytes": 328327,
+          "sha256": "3896f1671514acbcbf99ad85cd6ee2e1d09474b83577344672e5b41140c4983f"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000142.exr",
+          "size_bytes": 87302,
+          "sha256": "06aa7ea45cbd5cc4fe7dcf5139e2b65a38a0db409102100b796e90d569f218ff"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000142.exr",
+          "size_bytes": 28748,
+          "sha256": "69bfca6b7db13c451e1ccd699fcb8aa2bbda118564321acc9ae2a9c0905c0af7"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000142.json",
+          "size_bytes": 3010,
+          "sha256": "ac9ea124301c0c4dd66c9e8148a3db0e618a322eadf01fdf84edd0bf8871dca2"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000142.json",
+          "size_bytes": 1999,
+          "sha256": "2668e086fceb0485c00b90e7211f4f9e9ef56ca701dfc6c6cb4db2450ede5202"
+        }
+      }
+    },
+    "143": {
+      "state": "COMPLETE",
+      "motion": "head_shake",
+      "camera": "close_up",
+      "render_seconds": 2.016445,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000143.png",
+          "size_bytes": 333778,
+          "sha256": "e9c59891159fd66fcf30b0e7cb1cdafe695007953e6abf1189cc3a017b5aa7e6"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000143.exr",
+          "size_bytes": 86693,
+          "sha256": "cac232d5bb16efb89be89a1c820544fb5431e4e06b908f0f9a934aaf6c862a12"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000143.exr",
+          "size_bytes": 29302,
+          "sha256": "760a25f9823d443285ad16129b2eae13f2a0a52bf259534a5dca53cdedaeb8b7"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000143.json",
+          "size_bytes": 2923,
+          "sha256": "f2ac6ce6a5bbf4a4e971e4b2c957352f6cba522e58c5970868d3b7748fea48ff"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000143.json",
+          "size_bytes": 1991,
+          "sha256": "85e9910573944534874246fee4e2555e0625c454a4a627f8b06baeea43f8a477"
+        }
+      }
+    },
+    "144": {
+      "state": "COMPLETE",
+      "motion": "head_shake",
+      "camera": "close_up",
+      "render_seconds": 2.123936,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000144.png",
+          "size_bytes": 333778,
+          "sha256": "2ecb6c872bfcafe9b143d0acb80a89108cf35a43f0514873c19a07f08ceb19bf"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000144.exr",
+          "size_bytes": 86693,
+          "sha256": "c98144d0d6f6a2079b93de14aad7e3debdb85bd59c066d5d1e18787d8a5de391"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000144.exr",
+          "size_bytes": 29302,
+          "sha256": "74f3385e45f7acc6b9d13d0453fcec443a447d85338af011a840db0610d41a11"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000144.json",
+          "size_bytes": 2923,
+          "sha256": "292d891fc07a29096f8e0196b915fe24821209abb9efffa9ca62897c858ba141"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000144.json",
+          "size_bytes": 1991,
+          "sha256": "ce1b0eadf2fd83434af0a31897057251d56633524c042ca3ac5d0e9522f54f12"
+        }
+      }
+    },
+    "145": {
+      "state": "COMPLETE",
+      "motion": "head_shake",
+      "camera": "close_up",
+      "render_seconds": 2.043927,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000145.png",
+          "size_bytes": 333778,
+          "sha256": "3a9ee1c3bd00c47413e3e937f692697b528c9990e646bca3646a397a43d8ceb8"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000145.exr",
+          "size_bytes": 86693,
+          "sha256": "1dbaa7d336e9914d7f5e5f9786d75872192b8e1c4f73e8153725bc5df45acc1b"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000145.exr",
+          "size_bytes": 29302,
+          "sha256": "8a984512143d70c215be5884872ff69eb743f8a2d454254e3a757dd20b59f27b"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000145.json",
+          "size_bytes": 2923,
+          "sha256": "80023e5d29603cef398dce1c608fef565a652ee02efc8f4df99330141add2848"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000145.json",
+          "size_bytes": 1991,
+          "sha256": "eb1deeb1c700b2d04949b0022b4d98b62067cc45a8243df3def2c2a7242b7954"
+        }
+      }
+    },
+    "146": {
+      "state": "COMPLETE",
+      "motion": "head_shake",
+      "camera": "close_up",
+      "render_seconds": 2.043896,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000146.png",
+          "size_bytes": 333778,
+          "sha256": "aab5739a30be71169ef141da266ba7cbfe8a3e2bd6433aa3267ccc28f408ded7"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000146.exr",
+          "size_bytes": 86693,
+          "sha256": "ebaa49bc46903f5bf7ed2456dd418e63ed9f85f537c1ed23d131a4f754702ff1"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000146.exr",
+          "size_bytes": 29302,
+          "sha256": "c4b5fb59ccf7dbce6104c1160792c1a2471c437377707f73f12d3845d50f3499"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000146.json",
+          "size_bytes": 2923,
+          "sha256": "c7932a1dd9825cf9875522f2abed23a48fe0b661f9de633398144028fb766449"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000146.json",
+          "size_bytes": 1991,
+          "sha256": "21ad1972226f0b43818502720626be69f92050daa753f08fa46696d7b17454dd"
+        }
+      }
+    },
+    "147": {
+      "state": "COMPLETE",
+      "motion": "head_shake",
+      "camera": "close_up",
+      "render_seconds": 2.074939,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000147.png",
+          "size_bytes": 333778,
+          "sha256": "14ac28ae792b3fe4d8878412c51bdb1c2c7583a70f7412ec85658b78f7d4896f"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000147.exr",
+          "size_bytes": 86693,
+          "sha256": "b5128f6afabbf16f3e4f3c2fd9ffa1d4796d599afdbd17a383965a9ef5daf9b4"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000147.exr",
+          "size_bytes": 29302,
+          "sha256": "a219a3fdbe52f14b4538c23508fccd3c4443648a2b65e295037f0025acb28912"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000147.json",
+          "size_bytes": 2923,
+          "sha256": "ecf52ace46e522dfab8e7a3dd7e4457031560f37b5c2d31e07ced4544a70ce6d"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000147.json",
+          "size_bytes": 1991,
+          "sha256": "f143015c76e797847c3bb276b2586154d6d229d97b2b6ea8eed5ea4d0e25a97d"
+        }
+      }
+    },
+    "148": {
+      "state": "COMPLETE",
+      "motion": "head_shake",
+      "camera": "close_up",
+      "render_seconds": 2.100913,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000148.png",
+          "size_bytes": 333778,
+          "sha256": "d460257bb881cdc206e7619217a54d33e7be875c2f7b6426b4aa3efeade01794"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000148.exr",
+          "size_bytes": 86693,
+          "sha256": "8a2942ce0d3c2bc3f03f35b0cd44f7b8abf769340caca99ec4fcdb2095102aab"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000148.exr",
+          "size_bytes": 29302,
+          "sha256": "956bf96ec2c77764225208660feb5f2f6963a238b96649487ffb353c60d107ce"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000148.json",
+          "size_bytes": 2923,
+          "sha256": "663392cdcb060c0400e755ab0c2ebb08dde2d21874ea9ef72921045836ab22a9"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000148.json",
+          "size_bytes": 1991,
+          "sha256": "bc497d21be399d6f7a565b2862aa277edc60713ea2e4a609ad2a7b177e382b25"
+        }
+      }
+    },
+    "149": {
+      "state": "COMPLETE",
+      "motion": "head_shake",
+      "camera": "close_up",
+      "render_seconds": 2.046321,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000149.png",
+          "size_bytes": 333778,
+          "sha256": "d6c50d4af026069816ab5d7c67bc816ba35f8053053fe73dff5fd2463fddbc24"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000149.exr",
+          "size_bytes": 86693,
+          "sha256": "dfedaf79d249f0fec8960e51aded166e7a9873da37035e46a21e4810aaf2f158"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000149.exr",
+          "size_bytes": 29302,
+          "sha256": "e9c8032562eb5ce72a02be73724fd5b8aca8cf32789c1b7da836be8274eae313"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000149.json",
+          "size_bytes": 2923,
+          "sha256": "56a70d302420693fce7531db24a3a3cf58b8ed25a445634ec3426fd589c9154a"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000149.json",
+          "size_bytes": 1991,
+          "sha256": "31ba89ebba16e53ed8ab6b8936f09d0222ed1d819c3e681f085c77b31de01373"
+        }
+      }
+    },
+    "150": {
+      "state": "COMPLETE",
+      "motion": "head_shake",
+      "camera": "close_up",
+      "render_seconds": 2.022896,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000150.png",
+          "size_bytes": 333778,
+          "sha256": "44e62f1cd8f3499cd7e460c6d2b3b677a1d08bb241d88a9c4fda3b864b319b0d"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000150.exr",
+          "size_bytes": 86693,
+          "sha256": "2963fdbc70640971a93489e8c62629f8bd7ef22e6f2ccfcd8139f8efea3f1b1b"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000150.exr",
+          "size_bytes": 29302,
+          "sha256": "4494ae484cbd635e443e2957d32497269b9a51d19982ec6a6dc9de95545758d6"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000150.json",
+          "size_bytes": 2923,
+          "sha256": "539db02fae8b6eb867a5a15f89fb293c906945b980fb43168290a7fe85efeccb"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000150.json",
+          "size_bytes": 1991,
+          "sha256": "5effd361a8a9c70d897022c535c48b5344ce3fd84f319d7fec3667d8fee18ef0"
+        }
+      }
+    },
+    "151": {
+      "state": "COMPLETE",
+      "motion": "head_shake",
+      "camera": "close_up",
+      "render_seconds": 2.089703,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000151.png",
+          "size_bytes": 333778,
+          "sha256": "80f37f006fc84739c1b8316b7da2847678f2bd31ff0afc8dbd019d195dd89a57"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000151.exr",
+          "size_bytes": 86693,
+          "sha256": "d826514b0d586c2315da3dd6ee229aaa979b6aa6b7d4dd5ae64303509994d0e2"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000151.exr",
+          "size_bytes": 29302,
+          "sha256": "3c875376bc9c69e7a1639d6b75e9f5f7ea6bc52c01ef96c155480c86fc0dd3bc"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000151.json",
+          "size_bytes": 2923,
+          "sha256": "ea0cd4d54bd35d4ae326543e2ecbe22cf6011b1051d9738df1c06a33f517c2e1"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000151.json",
+          "size_bytes": 1991,
+          "sha256": "caa7e45fc43e3a5be16f8a36dea76a92fc2d8eea6031463e4ff4850157e25ad7"
+        }
+      }
+    },
+    "152": {
+      "state": "COMPLETE",
+      "motion": "head_shake",
+      "camera": "close_up",
+      "render_seconds": 2.070352,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000152.png",
+          "size_bytes": 333778,
+          "sha256": "939bc037cb79d3e4524b089ced0ac3808e474ef7a6d7509cc808222e9e65baa8"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000152.exr",
+          "size_bytes": 86693,
+          "sha256": "9d4c773f46120d1c6e1c019fe0b5d221c9038fe79882ce84e617de55e8c8d17b"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000152.exr",
+          "size_bytes": 29302,
+          "sha256": "121589974eccf71c6fb9a472635c40a82489f2b8bab26c8ddd85d4e42b95d5c3"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000152.json",
+          "size_bytes": 2923,
+          "sha256": "c6b18821ca77a6e22125bcd94452cc3e816a653bd5bacd78ac083f755a38d477"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000152.json",
+          "size_bytes": 1991,
+          "sha256": "3075b15b585532e08b1c2df3c54eb0c062baa1e45f2450bbe8e8ceb9edfbafa2"
+        }
+      }
+    },
+    "153": {
+      "state": "COMPLETE",
+      "motion": "head_shake",
+      "camera": "close_up",
+      "render_seconds": 2.064637,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000153.png",
+          "size_bytes": 333778,
+          "sha256": "4a5a3032a0a5e051947136de4e43f755a36b86de7aee2df05fff531c412466c9"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000153.exr",
+          "size_bytes": 86693,
+          "sha256": "d95ce9688aac3ac5bb69f3b31ee7ec709425f23f5e1fdf5bf756e61dc7de20d9"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000153.exr",
+          "size_bytes": 29302,
+          "sha256": "599b08332a543f3f5c5df8d068028a6c6899930eaa587989fce09501deeacc33"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000153.json",
+          "size_bytes": 2923,
+          "sha256": "9524be41fcc8ea6ca4071237a6c2b5d64c735809a364e96141fe59d61c5ba5ba"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000153.json",
+          "size_bytes": 1991,
+          "sha256": "8e23cefab25432868d85c8432d389007518adf2113eaccdb48b8daecf4ce989a"
+        }
+      }
+    },
+    "154": {
+      "state": "COMPLETE",
+      "motion": "head_shake",
+      "camera": "close_up",
+      "render_seconds": 2.03925,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000154.png",
+          "size_bytes": 333778,
+          "sha256": "d230be6fd05b6958d30e51dae23aab1e289f83707d34b5bc34429def180a436c"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000154.exr",
+          "size_bytes": 86693,
+          "sha256": "a6d34925391f6de3bef8f1b2e03335857b4e1b35b3efe97a02f3fee212e9f923"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000154.exr",
+          "size_bytes": 29302,
+          "sha256": "c619f764444164ebe2ea3b5b93ae18296da0cc88a63e21c401a04d5b664cf627"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000154.json",
+          "size_bytes": 2923,
+          "sha256": "fe05c7f03389f6236da01b678071dac0015d5ebac99f4590f7179e82734bfb12"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000154.json",
+          "size_bytes": 1991,
+          "sha256": "6c4d6d03f9fa5b03960be05150cebc2df4e01fc567eb143f41ddc570fe1c3f33"
+        }
+      }
+    },
+    "155": {
+      "state": "COMPLETE",
+      "motion": "head_shake",
+      "camera": "close_up",
+      "render_seconds": 2.152135,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000155.png",
+          "size_bytes": 333778,
+          "sha256": "0cef594dc48fcb1d77ed7ad0c4274cdb197bcccbe805a5c29d910efc8011fb54"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000155.exr",
+          "size_bytes": 86693,
+          "sha256": "eac4d42f4b4f2bbbf01ee8b8ceade50cccf0de372f01d4368c698ea0b0568956"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000155.exr",
+          "size_bytes": 29302,
+          "sha256": "93df53e30a842518ade02d372943d4fa3554fe8f1cbea78de6499c4792c79937"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000155.json",
+          "size_bytes": 2923,
+          "sha256": "43c427bef838f15ec7f318b49ffcb227bdc61b4786ac76e88151660ffe367fc3"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000155.json",
+          "size_bytes": 1991,
+          "sha256": "dbfa2154bb0bd4f5685b0633c65be2562900cfae9418675a5cb58a97e9e7f314"
+        }
+      }
+    },
+    "156": {
+      "state": "COMPLETE",
+      "motion": "head_shake",
+      "camera": "close_up",
+      "render_seconds": 2.112904,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000156.png",
+          "size_bytes": 333778,
+          "sha256": "dd1a1f45fbe51c6e4a418bba8c9cca7a078163ec7ebe54e883cb9a6182b67d75"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000156.exr",
+          "size_bytes": 86693,
+          "sha256": "8faea4e42abc471aeb2b0964a03a5fb5f24d3495ea353ced16aaf1ff4e478e10"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000156.exr",
+          "size_bytes": 29302,
+          "sha256": "2684d9a0321118bced6444898ed4e7cd42b62c4610211811ed1872006dc89b70"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000156.json",
+          "size_bytes": 2923,
+          "sha256": "514f05c86b28e209c497251d92703711cb6f5b55d9d98a30b9dd0afd054b7b49"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000156.json",
+          "size_bytes": 1991,
+          "sha256": "8652048afbe2784fe4710bbec98176deeec54601f0747cd066d748abbb9e7504"
+        }
+      }
+    },
+    "157": {
+      "state": "COMPLETE",
+      "motion": "head_shake",
+      "camera": "close_up",
+      "render_seconds": 1.990673,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000157.png",
+          "size_bytes": 333778,
+          "sha256": "0245baebed4f791b31a634995315b9a44bb22a10ec905801d82c4d0cddb2842c"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000157.exr",
+          "size_bytes": 86693,
+          "sha256": "734b118c60f05c7ce37f5638b076be2e69dbd70a98da42d93beae790b845f654"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000157.exr",
+          "size_bytes": 29302,
+          "sha256": "ee0f49eae0b2acb8cf545cddfc8d76c749d1ef6cfd958976d02ff5686de5f615"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000157.json",
+          "size_bytes": 2923,
+          "sha256": "16abe24275696c90df6088217dd82be48817c2d378a6f084e27a9bf111bb1bbe"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000157.json",
+          "size_bytes": 1991,
+          "sha256": "83836f0c6a8c31f497a236f7ebcf7156d315b7087966349c0aaf913deab5a131"
+        }
+      }
+    },
+    "158": {
+      "state": "COMPLETE",
+      "motion": "head_shake",
+      "camera": "close_up",
+      "render_seconds": 2.076983,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000158.png",
+          "size_bytes": 333778,
+          "sha256": "37fc6529b3759080f59bd1ad908b6c8be09127c66195e98463e78b27e9c0625a"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000158.exr",
+          "size_bytes": 86693,
+          "sha256": "1781e6a9613904a6966cd9a72ed26f34b4a0b77650d588e0ecfa73f154779ba9"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000158.exr",
+          "size_bytes": 29302,
+          "sha256": "b9e64d316acc15a2d360909289f8ab52ff1914b32f356ef552f97c12edae2be4"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000158.json",
+          "size_bytes": 2923,
+          "sha256": "0a607e3ddbc068305b68a620ef378f961aed2fab9ba84d6770f1f5a42e6236ab"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000158.json",
+          "size_bytes": 1991,
+          "sha256": "e24c3f5a3d7dfe6b5b036e4f5f187a78548c8fa10ad4f00f45ee2138f748dc5d"
+        }
+      }
+    },
+    "159": {
+      "state": "COMPLETE",
+      "motion": "head_shake",
+      "camera": "close_up",
+      "render_seconds": 2.056459,
+      "outputs": {
+        "rgb": {
+          "relative_path": "frames/rgb/frame_000159.png",
+          "size_bytes": 333778,
+          "sha256": "6f4f4d9073863555e2cc5887335581f0a0ae0e675a7613fe81efbde7257e14a2"
+        },
+        "depth": {
+          "relative_path": "frames/depth/frame_000159.exr",
+          "size_bytes": 86693,
+          "sha256": "c1caca51d78adb27270a6fafc88ffe3f06e6452be3f6df2c4d94c5fb66d72414"
+        },
+        "normal": {
+          "relative_path": "frames/normal/frame_000159.exr",
+          "size_bytes": 29302,
+          "sha256": "3952aedea4f6e026f56214cdd16040aec62f42ce2c60cc3840ef438e48b5597a"
+        },
+        "pose": {
+          "relative_path": "poses/pose_000159.json",
+          "size_bytes": 2923,
+          "sha256": "7084d335e642773cbdf0ca57d03359893c4697b79249eaf9342b3d214a160d15"
+        },
+        "projection": {
+          "relative_path": "camera_projection/projection_000159.json",
+          "size_bytes": 1991,
+          "sha256": "5c717b4cc10aa77056fddef6969b9f3da98850c2ec4a130bd9f45353543d795c"
+        }
+      }
+    }
+  },
+  "scene_file": {
+    "relative_path": "rig_demo.blend",
+    "size_bytes": 661824,
+    "sha256": "b7c729e95b0fbb576a3e305cecb693117c245eb59454e77a928104aa3b77b1d2"
+  },
+  "video": {
+    "relative_path": "video/rig_demo.mp4",
+    "size_bytes": 460278,
+    "sha256": "bb24408bfcf05f973fdc9fa2c37509bea4f3f83b2e9f0e555738b86705ae4026",
+    "fps": 16,
+    "frame_count": 160
+  }
+}

@@ -1,0 +1,24 @@
+Raw and Blender selected FCurve lists agree 6 files, non-empty 5
+build_rig_demo.py 46a66b039f337b93bcca0b7f6517af0996287b0f
+test_motion_camera_rig.py 7cf58feb5acce6b9d7806263ba73de0d0beb215e
+camera_library.py 9de92c04f9c4a8a5b0714b810629f59179f8bf9b
+render_expression_quality_grid.py bbbd0b44245daa3789af4dc44bdb35413222fb5f
+build_animation_demo.py 58126152772a467a936eeb586677810c2683dee5
+build_cp0111_v2.py 46c8d761ed06d3421fc0a599813428e0eaa97bcc
+build_arman_candidates.py bdf4956863d04f1b36a504fc5cc67e930239088e
+complete_character_rig_probe.py 594af6a821c19df00bf265dc7e0ee4a821845b1a
+motion_library.py 4f43d49f21ba8481e981cbf11e1094a1b981623d
+strict lip-weighted witness 10 [569, 720] ['DEF-lip.T.R.001', 'DEF-lip.B.R.001']
+strict lip-weighted witness 48 [569, 688] ['DEF-lip.T.R.001', 'DEF-lip.B.R.001']
+strict lip-weighted witness 80 [566, 659] ['DEF-lip.T.R.001', 'DEF-lip.B.R.001']
+strict lip-weighted witness 200 [658, 9893] ['DEF-lip.B.R.001', 'DEF-lip.T.R']
+strict lip-weighted witness 224 [569, 720] ['DEF-lip.T.R.001', 'DEF-lip.B.R.001']
+strict lip-weighted witness 240 [658, 9893] ['DEF-lip.B.R.001', 'DEF-lip.T.R']
+turn 44 1.0995574287564276 1.22173 [0.0, -1.22173, 0.0]
+turn 55 -1.0995574287564276 -1.22173 [0.0, 1.22173, 0.0]
+foot.L head 12 [-0.299816, -0.010498, -0.85] inside platform box True
+foot.L head 17 [-0.299816, 0.010498, -0.85] inside platform box True
+foot.L head 22 [-0.299816, -0.010498, -0.85] inside platform box True
+foot.L head 23 [-0.29904, -0.023974, -0.85] inside platform box True
+foot.L head 28 [-0.29904, 0.023974, -0.85] inside platform box True
+foot.L head 33 [-0.29904, -0.023974, -0.85] inside platform box True

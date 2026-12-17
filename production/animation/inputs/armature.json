@@ -1,0 +1,230 @@
+{
+  "schema_version": "1.0",
+  "skeleton_id": "simple_humanoid_v1",
+  "bones": [
+    {
+      "name": "root",
+      "parent": null,
+      "head": [
+        0,
+        0,
+        0
+      ],
+      "tail": [
+        0,
+        0,
+        0.9
+      ]
+    },
+    {
+      "name": "spine",
+      "parent": "root",
+      "head": [
+        0,
+        0,
+        0.9
+      ],
+      "tail": [
+        0,
+        0,
+        2.25
+      ]
+    },
+    {
+      "name": "neck",
+      "parent": "spine",
+      "head": [
+        0,
+        0,
+        2.25
+      ],
+      "tail": [
+        0,
+        0,
+        2.65
+      ]
+    },
+    {
+      "name": "head",
+      "parent": "neck",
+      "head": [
+        0,
+        0,
+        2.65
+      ],
+      "tail": [
+        0,
+        0,
+        3.35
+      ]
+    },
+    {
+      "name": "upper_arm.L",
+      "parent": "spine",
+      "head": [
+        -0.25,
+        0,
+        2.1
+      ],
+      "tail": [
+        -0.8,
+        0,
+        1.55
+      ]
+    },
+    {
+      "name": "forearm.L",
+      "parent": "upper_arm.L",
+      "head": [
+        -0.8,
+        0,
+        1.55
+      ],
+      "tail": [
+        -0.95,
+        0,
+        0.9
+      ]
+    },
+    {
+      "name": "hand.L",
+      "parent": "forearm.L",
+      "head": [
+        -0.95,
+        0,
+        0.9
+      ],
+      "tail": [
+        -0.98,
+        0,
+        0.62
+      ]
+    },
+    {
+      "name": "upper_arm.R",
+      "parent": "spine",
+      "head": [
+        0.25,
+        0,
+        2.1
+      ],
+      "tail": [
+        0.8,
+        0,
+        1.55
+      ]
+    },
+    {
+      "name": "forearm.R",
+      "parent": "upper_arm.R",
+      "head": [
+        0.8,
+        0,
+        1.55
+      ],
+      "tail": [
+        0.95,
+        0,
+        0.9
+      ]
+    },
+    {
+      "name": "hand.R",
+      "parent": "forearm.R",
+      "head": [
+        0.95,
+        0,
+        0.9
+      ],
+      "tail": [
+        0.98,
+        0,
+        0.62
+      ]
+    },
+    {
+      "name": "thigh.L",
+      "parent": "root",
+      "head": [
+        -0.22,
+        0,
+        0.9
+      ],
+      "tail": [
+        -0.28,
+        0,
+        0.0
+      ]
+    },
+    {
+      "name": "shin.L",
+      "parent": "thigh.L",
+      "head": [
+        -0.28,
+        0,
+        0.0
+      ],
+      "tail": [
+        -0.3,
+        0,
+        -0.85
+      ]
+    },
+    {
+      "name": "foot.L",
+      "parent": "shin.L",
+      "head": [
+        -0.3,
+        0,
+        -0.85
+      ],
+      "tail": [
+        -0.3,
+        -0.35,
+        -0.95
+      ]
+    },
+    {
+      "name": "thigh.R",
+      "parent": "root",
+      "head": [
+        0.22,
+        0,
+        0.9
+      ],
+      "tail": [
+        0.28,
+        0,
+        0.0
+      ]
+    },
+    {
+      "name": "shin.R",
+      "parent": "thigh.R",
+      "head": [
+        0.28,
+        0,
+        0.0
+      ],
+      "tail": [
+        0.3,
+        0,
+        -0.85
+      ]
+    },
+    {
+      "name": "foot.R",
+      "parent": "shin.R",
+      "head": [
+        0.3,
+        0,
+        -0.85
+      ],
+      "tail": [
+        0.3,
+        -0.35,
+        -0.95
+      ]
+    }
+  ]
+}
