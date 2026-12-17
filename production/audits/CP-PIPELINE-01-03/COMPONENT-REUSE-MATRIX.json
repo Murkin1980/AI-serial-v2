@@ -1,0 +1,142 @@
+[
+  {
+    "function": "Канон и сценарий",
+    "current": "Bible + script breakdown",
+    "external": "TV adapt_draft_script",
+    "recommendation": "Оставить Git, импортировать только черновик",
+    "constraint": "дублирование канона, LLM"
+  },
+  {
+    "function": "Планы",
+    "current": "PILOT_DIRECTOR_SHOT_LIST",
+    "external": "TV batch_build_workflow",
+    "recommendation": "маппинг shot_id → nodeId",
+    "constraint": "локальная запись графа"
+  },
+  {
+    "function": "Нарезка референса",
+    "current": "ручная разметка в доступной выборке",
+    "external": "TV analyze_reference",
+    "recommendation": "кандидат для локальных разрешённых файлов",
+    "constraint": "FFmpeg, URL выключить"
+  },
+  {
+    "function": "Внешность",
+    "current": "master sheets, Gemini JSON",
+    "external": "TV characterIds, ref_image",
+    "recommendation": "оставить master SHA, сверять план",
+    "constraint": "дрейф, цена провайдера"
+  },
+  {
+    "function": "Композиция",
+    "current": "Blender Director",
+    "external": "TV stage_update",
+    "recommendation": "Director точнее для текущих поз",
+    "constraint": "разные оси, повторная сцена"
+  },
+  {
+    "function": "Материалы",
+    "current": "PNG, EXR, JSON",
+    "external": "TV import_asset",
+    "recommendation": "PNG напрямую, EXR отдельно",
+    "constraint": "потеря точности при конверсии"
+  },
+  {
+    "function": "Глубина",
+    "current": "EXR контрольные точки",
+    "external": "VACE depth",
+    "recommendation": "валидировать единицы и маску",
+    "constraint": "нет прямого EXR в TV"
+  },
+  {
+    "function": "Поза",
+    "current": "neutral-pose-map-v1",
+    "external": "Wan prepare_source",
+    "recommendation": "проекция суставов → растр конкретного workflow",
+    "constraint": "JSON не видеовход"
+  },
+  {
+    "function": "I2V",
+    "current": "VIDEO_GENERATION_JOBS",
+    "external": "TV first_frame, OpenField generate_video",
+    "recommendation": "адаптер свойств модели",
+    "constraint": "кредиты либо VRAM"
+  },
+  {
+    "function": "V2V",
+    "current": "контракт",
+    "external": "TV video-to-video, VACE",
+    "recommendation": "выбирать после теста контрольного видео",
+    "constraint": "удалённый GPU"
+  },
+  {
+    "function": "ComfyUI",
+    "current": "ComfyUI v2 и 7 MP4 T2V",
+    "external": "OpenField MCP → HTTP",
+    "recommendation": "повторно изучить клиент при наличии сервера",
+    "constraint": "не ставить второй backend"
+  },
+  {
+    "function": "Озвучка",
+    "current": "синхронная дорожка не подтверждена",
+    "external": "TV generateAudio, Montage local voices",
+    "recommendation": "разделять голос и анимацию",
+    "constraint": "права голоса и веса"
+  },
+  {
+    "function": "Губы",
+    "current": "MPFB Visemes",
+    "external": "Rhubarb cues, TV lipsync",
+    "recommendation": "приоритет Rigify + mapping cues",
+    "constraint": "нет collision solver"
+  },
+  {
+    "function": "Монтаж",
+    "current": "assemble_video.py",
+    "external": "TV stitch_video, Film actions",
+    "recommendation": "сохранить FFmpeg, сравнить микс",
+    "constraint": "дубль при простом concat"
+  },
+  {
+    "function": "Субтитры",
+    "current": "проверенный SRT конвейер не найден",
+    "external": "TV buildSrtFromCues",
+    "recommendation": "кандидат вместо своего форматтера",
+    "constraint": "проверить шрифты RU/KZ"
+  },
+  {
+    "function": "Техконтроль",
+    "current": "ffprobe",
+    "external": "TV inspect_media",
+    "recommendation": "только если добавляет данные к ffprobe",
+    "constraint": "не заменяет просмотр"
+  },
+  {
+    "function": "Повтор",
+    "current": "test_resume.py, манифесты",
+    "external": "TV get_job/run_node, Montage revision",
+    "recommendation": "связать ID и hashes",
+    "constraint": "двойная оплата при таймауте"
+  },
+  {
+    "function": "Бюджет",
+    "current": "нулевой предел",
+    "external": "Higgsfield quote",
+    "recommendation": "использовать принцип запрета неизвестной цены",
+    "constraint": "исходный порог 5 USD непригоден"
+  },
+  {
+    "function": "Плагины",
+    "current": "Studio",
+    "external": "OpenFilm actionTable",
+    "recommendation": "только пример контракта",
+    "constraint": "лишний runtime и доступ"
+  },
+  {
+    "function": "Мастер",
+    "current": "локальная сборка",
+    "external": "TV MP4",
+    "recommendation": "сохранить FFmpeg, пересобирать из принятых клипов",
+    "constraint": "проверять fps, цвет и звук"
+  }
+]

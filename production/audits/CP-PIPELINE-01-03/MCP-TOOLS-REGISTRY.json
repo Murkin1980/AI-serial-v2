@@ -1,0 +1,3185 @@
+{
+  "sha": "979c2eb0afb5dcd727b1d38895527fbc0f5c6e78",
+  "standard": 41,
+  "scoped_extra": 1,
+  "method": "Static Zod projection, not SDK output. Unknown keys restricted conservatively. Handler-level constraints still apply. Dependencies are lexical call hints, not a resolved graph. Output summaries refer to structuredContent + JSON text. Cost, keys and offline are risk assessments. No invocation.",
+  "tools": [
+    {
+      "name": "opentv_account_login",
+      "scope": "standard",
+      "purpose": "Sign in to OpenDesign",
+      "source": "server/mcp/tools.ts",
+      "line": 1024,
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "required": [],
+        "additionalProperties": false
+      },
+      "zod": "{}",
+      "dependencies": [
+        "accountResult"
+      ],
+      "status": "VERIFIED_IN_SOURCE",
+      "runtime": "NOT_VERIFIED",
+      "output": "URL входа и состояние авторизации",
+      "API": "account/provider possible",
+      "cost": "no direct tariff identified; compute excluded",
+      "offline": "unverified remote dependency",
+      "use": "block at $0"
+    },
+    {
+      "name": "opentv_account_status",
+      "scope": "standard",
+      "purpose": "Check OpenDesign Sign-in",
+      "source": "server/mcp/tools.ts",
+      "line": 1032,
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "required": [],
+        "additionalProperties": false
+      },
+      "zod": "{}",
+      "dependencies": [
+        "accountResult"
+      ],
+      "status": "VERIFIED_IN_SOURCE",
+      "runtime": "NOT_VERIFIED",
+      "output": "статус учётной записи",
+      "API": "account/provider possible",
+      "cost": "no direct tariff identified; compute excluded",
+      "offline": "unverified remote dependency",
+      "use": "optional; outside smoke scope"
+    },
+    {
+      "name": "opentv_doctor",
+      "scope": "standard",
+      "purpose": "Headless Environment & Runtime Doctor",
+      "source": "server/mcp/tools.ts",
+      "line": 1040,
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "includeModelsSummary": {
+            "type": "boolean"
+          }
+        },
+        "required": [],
+        "additionalProperties": false
+      },
+      "zod": "{\n      includeModelsSummary: z.boolean().optional(),\n    }",
+      "dependencies": [
+        "accountHint",
+        "accountSummary",
+        "all",
+        "deps.projectScope",
+        "deps.projectStore",
+        "deps.providers",
+        "deps.skillStore",
+        "deps.state",
+        "ffmpegMedia.getMediaToolStatus",
+        "find",
+        "getAccountStatus",
+        "getProject",
+        "includes",
+        "listMcpResourceCatalogAsync",
+        "listModels",
+        "listProjects",
+        "listProviders",
+        "mcpServerInfo",
+        "readRuntimeState",
+        "trim"
+      ],
+      "status": "VERIFIED_IN_SOURCE",
+      "runtime": "NOT_VERIFIED",
+      "output": "готовность среды и провайдеров",
+      "API": "account/provider possible",
+      "cost": "no direct tariff identified; compute excluded",
+      "offline": "unverified remote dependency",
+      "use": "optional; outside smoke scope"
+    },
+    {
+      "name": "opentv_list_projects",
+      "scope": "standard",
+      "purpose": "List Projects",
+      "source": "server/mcp/tools.ts",
+      "line": 1143,
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "limit": {
+            "type": "integer",
+            "exclusiveMinimum": 0,
+            "maximum": 200
+          }
+        },
+        "required": [],
+        "additionalProperties": false
+      },
+      "zod": "{\n      limit: z.number().int().positive().max(200).optional(),\n    }",
+      "dependencies": [
+        "deps.projectStore",
+        "listProjects",
+        "slice"
+      ],
+      "status": "VERIFIED_IN_SOURCE",
+      "runtime": "NOT_VERIFIED",
+      "output": "список проектов",
+      "API": "no mandatory key identified in handler",
+      "cost": "no direct tariff identified; compute excluded",
+      "offline": "local inputs possible; no isolation proof",
+      "use": "optional; outside smoke scope"
+    },
+    {
+      "name": "opentv_create_project",
+      "scope": "standard",
+      "purpose": "Create Project",
+      "source": "server/mcp/tools.ts",
+      "line": 1160,
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "short-drama",
+              "comic-drama",
+              "video",
+              "custom"
+            ]
+          },
+          "aspectRatio": {
+            "type": "string",
+            "enum": [
+              "auto",
+              "9:16",
+              "16:9",
+              "1:1",
+              "4:3",
+              "3:4"
+            ]
+          },
+          "description": {
+            "type": "string"
+          },
+          "rootDir": {
+            "type": "string"
+          },
+          "tags": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "name"
+        ],
+        "additionalProperties": false
+      },
+      "zod": "{\n      name: z.string().min(1),\n      kind: z.enum(['short-drama', 'comic-drama', 'video', 'custom']).optional(),\n      aspectRatio: ASPECT_RATIO_ENUM.optional(),\n      description: z.string().optional(),\n      rootDir: z.string().optional(),\n      tags: z.array(z.string()).optional(),\n    }",
+      "dependencies": [
+        "buildStudioPreviewUrl",
+        "clientProject",
+        "createMcpProject",
+        "createProject",
+        "deps.projectStore",
+        "deps.tracker",
+        "deps.trackingContext",
+        "deps.turn",
+        "emitEvent",
+        "linkFolder",
+        "rememberCurrent",
+        "resolveStudioOrigin",
+        "trackWorkCreated"
+      ],
+      "status": "VERIFIED_IN_SOURCE",
+      "runtime": "NOT_VERIFIED",
+      "output": "новый проект и адрес просмотра",
+      "API": "no mandatory key identified in handler",
+      "cost": "no direct tariff identified; compute excluded",
+      "offline": "local inputs possible; no isolation proof",
+      "use": "optional; outside smoke scope"
+    },
+    {
+      "name": "opentv_open_project",
+      "scope": "standard",
+      "purpose": "Open Project",
+      "source": "server/mcp/tools.ts",
+      "line": 1208,
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "projectId": {
+            "type": "string"
+          },
+          "rootDir": {
+            "type": "string"
+          },
+          "canvasId": {
+            "type": "string"
+          }
+        },
+        "required": [],
+        "additionalProperties": false
+      },
+      "zod": "{\n      projectId: z.string().optional(),\n      rootDir: z.string().optional(),\n      canvasId: z.string().optional(),\n    }",
+      "dependencies": [
+        "buildStudioPreviewUrl",
+        "clientProject",
+        "deps.projectStore",
+        "getCanvas",
+        "getProject",
+        "linkFolder",
+        "rememberCurrent",
+        "resolveStudioOrigin"
+      ],
+      "status": "VERIFIED_IN_SOURCE",
+      "runtime": "NOT_VERIFIED",
+      "output": "проект и активный холст",
+      "API": "no mandatory key identified in handler",
+      "cost": "no direct tariff identified; compute excluded",
+      "offline": "local inputs possible; no isolation proof",
+      "use": "optional; outside smoke scope"
+    },
+    {
+      "name": "opentv_export_project",
+      "scope": "standard",
+      "purpose": "Export Project Archive",
+      "source": "server/mcp/tools.ts",
+      "line": 1244,
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "projectId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "outputPath": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "projectId"
+        ],
+        "additionalProperties": false
+      },
+      "zod": "{\n      projectId: z.string().min(1),\n      outputPath: z.string().optional(),\n    }",
+      "dependencies": [
+        "basename",
+        "deps.projectScope",
+        "deps.projectStore",
+        "deps.signal",
+        "deps.tracker",
+        "deps.trackingContext",
+        "deps.turn",
+        "dirname",
+        "exportProjectZip",
+        "getProject",
+        "join",
+        "mkdir",
+        "now",
+        "projectAccessFor",
+        "resolve",
+        "trackExportFinished",
+        "writeArchive",
+        "writeFile"
+      ],
+      "status": "VERIFIED_IN_SOURCE",
+      "runtime": "NOT_VERIFIED",
+      "output": "экспорт проекта",
+      "API": "no mandatory key identified in handler",
+      "cost": "no direct tariff identified; compute excluded",
+      "offline": "local inputs possible; no isolation proof",
+      "use": "optional; outside smoke scope"
+    },
+    {
+      "name": "opentv_list_canvases",
+      "scope": "standard",
+      "purpose": "List Canvases",
+      "source": "server/mcp/tools.ts",
+      "line": 1308,
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "projectId": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "projectId"
+        ],
+        "additionalProperties": false
+      },
+      "zod": "{\n      projectId: z.string().min(1),\n    }",
+      "dependencies": [
+        "deps.projectStore",
+        "listCanvases"
+      ],
+      "status": "VERIFIED_IN_SOURCE",
+      "runtime": "NOT_VERIFIED",
+      "output": "список холстов",
+      "API": "no mandatory key identified in handler",
+      "cost": "no direct tariff identified; compute excluded",
+      "offline": "local inputs possible; no isolation proof",
+      "use": "optional; outside smoke scope"
+    },
+    {
+      "name": "opentv_create_canvas",
+      "scope": "standard",
+      "purpose": "Create Canvas",
+      "source": "server/mcp/tools.ts",
+      "line": 1324,
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "projectId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "name": {
+            "type": "string"
+          },
+          "activate": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "projectId"
+        ],
+        "additionalProperties": false
+      },
+      "zod": "{\n      projectId: z.string().min(1),\n      name: z.string().optional(),\n      activate: z.boolean().optional(),\n    }",
+      "dependencies": [
+        "createCanvas",
+        "deps.projectStore",
+        "deps.turn",
+        "emitEvent",
+        "rememberCurrent"
+      ],
+      "status": "VERIFIED_IN_SOURCE",
+      "runtime": "NOT_VERIFIED",
+      "output": "созданный холст",
+      "API": "no mandatory key identified in handler",
+      "cost": "no direct tariff identified; compute excluded",
+      "offline": "local inputs possible; no isolation proof",
+      "use": "optional; outside smoke scope"
+    },
+    {
+      "name": "opentv_get_canvas",
+      "scope": "standard",
+      "purpose": "Get Canvas",
+      "source": "server/mcp/tools.ts",
+      "line": 1349,
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "projectId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "canvasId": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "projectId"
+        ],
+        "additionalProperties": false
+      },
+      "zod": "{\n      projectId: z.string().min(1),\n      canvasId: z.string().optional(),\n    }",
+      "dependencies": [
+        "deps.projectStore",
+        "deps.providers",
+        "getCanvas",
+        "normalizeCanvasMedia",
+        "rememberCurrent"
+      ],
+      "status": "VERIFIED_IN_SOURCE",
+      "runtime": "NOT_VERIFIED",
+      "output": "граф и ревизия",
+      "API": "no mandatory key identified in handler",
+      "cost": "no direct tariff identified; compute excluded",
+      "offline": "local inputs possible; no isolation proof",
+      "use": "optional; outside smoke scope"
+    },
+    {
+      "name": "opentv_get_node",
+      "scope": "standard",
+      "purpose": "Get Canvas Node",
+      "source": "server/mcp/tools.ts",
+      "line": 1368,
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "projectId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "canvasId": {
+            "type": "string"
+          },
+          "nodeId": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "projectId",
+          "nodeId"
+        ],
+        "additionalProperties": false
+      },
+      "zod": "{\n      projectId: z.string().min(1),\n      canvasId: z.string().optional(),\n      nodeId: z.string().min(1),\n    }",
+      "dependencies": [
+        "deps.projectStore",
+        "deps.providers",
+        "find",
+        "getCanvas",
+        "normalizeCanvasMedia",
+        "rememberCurrent"
+      ],
+      "status": "VERIFIED_IN_SOURCE",
+      "runtime": "NOT_VERIFIED",
+      "output": "данные узла",
+      "API": "no mandatory key identified in handler",
+      "cost": "no direct tariff identified; compute excluded",
+      "offline": "local inputs possible; no isolation proof",
+      "use": "optional; outside smoke scope"
+    },
+    {
+      "name": "opentv_add_node",
+      "scope": "standard",
+      "purpose": "Add Canvas Node",
+      "source": "server/mcp/tools.ts",
+      "line": 1404,
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "projectId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "canvasId": {
+            "type": "string"
+          },
+          "expectedRevision": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$",
+            "description": "Optional 64-char SHA-256 canvasRevision from opentv_get_canvas for optimistic concurrency control."
+          },
+          "id": {
+            "type": "string"
+          },
+          "type": {
+            "type": "string",
+            "enum": [
+              "text",
+              "script",
+              "image",
+              "video",
+              "director",
+              "editor",
+              "audio",
+              "stage3d"
+            ]
+          },
+          "position": {
+            "type": "object",
+            "properties": {
+              "x": {
+                "type": "number"
+              },
+              "y": {
+                "type": "number"
+              }
+            },
+            "required": [
+              "x",
+              "y"
+            ],
+            "additionalProperties": false
+          },
+          "label": {
+            "type": "string"
+          },
+          "prompt": {
+            "type": "string"
+          },
+          "negativePrompt": {
+            "type": "string"
+          },
+          "dialogueText": {
+            "type": "string"
+          },
+          "model": {
+            "type": "string"
+          },
+          "providerId": {
+            "type": "string"
+          },
+          "mode": {
+            "type": "string"
+          },
+          "aspectRatio": {
+            "type": "string",
+            "enum": [
+              "auto",
+              "9:16",
+              "16:9",
+              "1:1",
+              "4:3",
+              "3:4"
+            ]
+          },
+          "resolution": {
+            "type": "string",
+            "enum": [
+              "480p",
+              "720p",
+              "1080p",
+              "1k",
+              "1.5k",
+              "2k",
+              "3k",
+              "4k",
+              "1K",
+              "1.5K",
+              "2K",
+              "3K",
+              "4K"
+            ]
+          },
+          "durationSec": {
+            "type": "number",
+            "exclusiveMinimum": 0,
+            "maximum": 60
+          },
+          "generateAudio": {
+            "type": "boolean"
+          },
+          "voiceId": {
+            "type": "string"
+          },
+          "autoSelectVoice": {
+            "type": "boolean",
+            "description": "Use the model default or first supported voice for a new voiceover."
+          },
+          "speakerVoice": {
+            "type": "string"
+          },
+          "audioTrackKind": {
+            "type": "string",
+            "enum": [
+              "voiceover",
+              "bgm",
+              "sfx"
+            ]
+          },
+          "seed": {
+            "type": "integer"
+          },
+          "fps": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "width": {
+            "type": "integer",
+            "exclusiveMinimum": 0
+          },
+          "height": {
+            "type": "integer",
+            "exclusiveMinimum": 0
+          },
+          "autoCreateWorkflow": {
+            "type": "boolean"
+          },
+          "presets": {
+            "type": "object",
+            "properties": {
+              "styleId": {
+                "type": "string"
+              },
+              "paletteId": {
+                "type": "string"
+              },
+              "compositionId": {
+                "type": "string"
+              },
+              "rhythmId": {
+                "type": "string"
+              },
+              "cameraId": {
+                "type": "string"
+              },
+              "characterIds": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "styleIds": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "paletteIds": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "compositionIds": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "rhythmIds": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "cameraIds": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "required": [],
+            "additionalProperties": false
+          },
+          "data": {
+            "type": "object",
+            "additionalProperties": {}
+          }
+        },
+        "required": [
+          "projectId",
+          "type"
+        ],
+        "additionalProperties": false
+      },
+      "zod": "{\n      projectId: z.string().min(1),\n      canvasId: z.string().optional(),\n      expectedRevision: EXPECTED_REVISION_SCHEMA,\n      id: z.string().optional(),\n      type: NODE_TYPE_ENUM,\n      position: z.object({ x: z.number(), y: z.number() }).optional(),\n      label: z.string().optional(),\n      prompt: z.string().optional(),\n      negativePrompt: z.string().optional(),\n      dialogueText: z.string().optional(),\n      model: z.string().optional(),\n      providerId: z.string().optional(),\n      mode: z.string().optional(),\n      aspectRatio: ASPECT_RATIO_ENUM.optional(),\n      resolution: RESOLUTION_ENUM.optional(),\n      durationSec: z.number().positive().max(60).optional(),\n      generateAudio: z.boolean().optional(),\n      voiceId: z.string().optional(),\n      autoSelectVoice: z.boolean().optional().describe('Use the model default or first supported voice for a new voiceover.'),\n      speakerVoice: z.string().optional(),\n      audioTrackKind: z.enum(['voiceover', 'bgm', 'sfx']).optional(),\n      seed: z.number().int().optional(),\n      fps: z.number().positive().optional(),\n      width: z.number().int().positive().optional(),\n      height: z.number().int().positive().optional(),\n      autoCreateWorkflow: z.boolean().optional(),\n      presets: STYLE_PRESETS_SCHEMA,\n      data: z.record(z.string(), z.unknown()).optional(),\n    }",
+      "dependencies": [
+        "addNode",
+        "bindNewNodeModel",
+        "deps.projectStore",
+        "deps.providers",
+        "deps.signal",
+        "emitEvent",
+        "normalizeNodeStylePresets",
+        "rememberCurrent",
+        "report"
+      ],
+      "status": "VERIFIED_IN_SOURCE",
+      "runtime": "NOT_VERIFIED",
+      "output": "добавленный узел",
+      "API": "no mandatory key identified in handler",
+      "cost": "no direct tariff identified; compute excluded",
+      "offline": "local inputs possible; no isolation proof",
+      "use": "optional; outside smoke scope"
+    },
+    {
+      "name": "opentv_update_node",
+      "scope": "standard",
+      "purpose": "Update Canvas Node",
+      "source": "server/mcp/tools.ts",
+      "line": 1494,
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "projectId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "canvasId": {
+            "type": "string"
+          },
+          "expectedRevision": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$",
+            "description": "Optional 64-char SHA-256 canvasRevision from opentv_get_canvas for optimistic concurrency control."
+          },
+          "nodeId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "position": {
+            "type": "object",
+            "properties": {
+              "x": {
+                "type": "number"
+              },
+              "y": {
+                "type": "number"
+              }
+            },
+            "required": [
+              "x",
+              "y"
+            ],
+            "additionalProperties": false
+          },
+          "label": {
+            "type": "string"
+          },
+          "prompt": {
+            "type": "string"
+          },
+          "negativePrompt": {
+            "type": "string"
+          },
+          "dialogueText": {
+            "type": "string"
+          },
+          "model": {
+            "type": "string"
+          },
+          "providerId": {
+            "type": "string"
+          },
+          "mode": {
+            "type": "string"
+          },
+          "aspectRatio": {
+            "type": "string",
+            "enum": [
+              "auto",
+              "9:16",
+              "16:9",
+              "1:1",
+              "4:3",
+              "3:4"
+            ]
+          },
+          "resolution": {
+            "type": "string",
+            "enum": [
+              "480p",
+              "720p",
+              "1080p",
+              "1k",
+              "1.5k",
+              "2k",
+              "3k",
+              "4k",
+              "1K",
+              "1.5K",
+              "2K",
+              "3K",
+              "4K"
+            ]
+          },
+          "durationSec": {
+            "type": "number",
+            "exclusiveMinimum": 0,
+            "maximum": 60
+          },
+          "generateAudio": {
+            "type": "boolean"
+          },
+          "voiceId": {
+            "type": "string"
+          },
+          "speakerVoice": {
+            "type": "string"
+          },
+          "audioTrackKind": {
+            "type": "string",
+            "enum": [
+              "voiceover",
+              "bgm",
+              "sfx"
+            ]
+          },
+          "activeTakeIndex": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "presets": {
+            "type": "object",
+            "properties": {
+              "styleId": {
+                "type": "string"
+              },
+              "paletteId": {
+                "type": "string"
+              },
+              "compositionId": {
+                "type": "string"
+              },
+              "rhythmId": {
+                "type": "string"
+              },
+              "cameraId": {
+                "type": "string"
+              },
+              "characterIds": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "styleIds": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "paletteIds": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "compositionIds": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "rhythmIds": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "cameraIds": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "required": [],
+            "additionalProperties": false
+          },
+          "data": {
+            "type": "object",
+            "additionalProperties": {}
+          }
+        },
+        "required": [
+          "projectId",
+          "nodeId"
+        ],
+        "additionalProperties": false
+      },
+      "zod": "{\n      projectId: z.string().min(1),\n      canvasId: z.string().optional(),\n      expectedRevision: EXPECTED_REVISION_SCHEMA,\n      nodeId: z.string().min(1),\n      position: z.object({ x: z.number(), y: z.number() }).optional(),\n      label: z.string().optional(),\n      prompt: z.string().optional(),\n      negativePrompt: z.string().optional(),\n      dialogueText: z.string().optional(),\n      model: z.string().optional(),\n      providerId: z.string().optional(),\n      mode: z.string().optional(),\n      aspectRatio: ASPECT_RATIO_ENUM.optional(),\n      resolution: RESOLUTION_ENUM.optional(),\n      durationSec: z.number().positive().max(60).optional(),\n      generateAudio: z.boolean().optional(),\n      voiceId: z.string().optional(),\n      speakerVoice: z.string().optional(),\n      audioTrackKind: z.enum(['voiceover', 'bgm', 'sfx']).optional(),\n      activeTakeIndex: z.number().int().min(0).optional(),\n      presets: STYLE_PRESETS_SCHEMA,\n      data: z.record(z.string(), z.unknown()).optional(),\n    }",
+      "dependencies": [
+        "assign",
+        "deps.projectStore",
+        "deps.providers",
+        "emitEvent",
+        "enrichAssetRefsWithDimensions",
+        "ffmpegMedia.probeMedia",
+        "find",
+        "findIndex",
+        "getCanvas",
+        "isArray",
+        "isInteger",
+        "modelUpdateModes",
+        "normalizeNodeStylePresets",
+        "prepareAudioModelUpdate",
+        "projectAccess",
+        "reconcileAudioNodeModelUpdate",
+        "rememberCurrent",
+        "resolveInputAsset",
+        "resolveNodeModelBinding",
+        "take"
+      ],
+      "status": "VERIFIED_IN_SOURCE",
+      "runtime": "NOT_VERIFIED",
+      "output": "изменённый узел",
+      "API": "no mandatory key identified in handler",
+      "cost": "no direct tariff identified; compute excluded",
+      "offline": "local inputs possible; no isolation proof",
+      "use": "optional; outside smoke scope"
+    },
+    {
+      "name": "opentv_delete_node",
+      "scope": "standard",
+      "purpose": "Delete Canvas Node",
+      "source": "server/mcp/tools.ts",
+      "line": 1769,
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "projectId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "canvasId": {
+            "type": "string"
+          },
+          "expectedRevision": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$",
+            "description": "Optional 64-char SHA-256 canvasRevision from opentv_get_canvas for optimistic concurrency control."
+          },
+          "nodeId": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "projectId",
+          "nodeId"
+        ],
+        "additionalProperties": false
+      },
+      "zod": "{\n      projectId: z.string().min(1),\n      canvasId: z.string().optional(),\n      expectedRevision: EXPECTED_REVISION_SCHEMA,\n      nodeId: z.string().min(1),\n    }",
+      "dependencies": [
+        "deleteNode",
+        "deps.projectStore",
+        "emitEvent",
+        "rememberCurrent"
+      ],
+      "status": "VERIFIED_IN_SOURCE",
+      "runtime": "NOT_VERIFIED",
+      "output": "ID удалённого узла",
+      "API": "no mandatory key identified in handler",
+      "cost": "no direct tariff identified; compute excluded",
+      "offline": "local inputs possible; no isolation proof",
+      "use": "optional; outside smoke scope"
+    },
+    {
+      "name": "opentv_connect_nodes",
+      "scope": "standard",
+      "purpose": "Connect Canvas Nodes",
+      "source": "server/mcp/tools.ts",
+      "line": 1804,
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "projectId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "canvasId": {
+            "type": "string"
+          },
+          "expectedRevision": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$",
+            "description": "Optional 64-char SHA-256 canvasRevision from opentv_get_canvas for optimistic concurrency control."
+          },
+          "source": {
+            "type": "string",
+            "minLength": 1
+          },
+          "target": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sourceHandle": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "targetHandle": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "in",
+                  "prompt",
+                  "first_frame",
+                  "last_frame",
+                  "ref_image",
+                  "video",
+                  "audio",
+                  "first-frame",
+                  "start_frame",
+                  "last-frame",
+                  "end_frame",
+                  "ref-image",
+                  "reference"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Use first_frame or last_frame for video frames, ref_image for references only, prompt, video or audio for other inputs. Omit or use in for legacy routing."
+          },
+          "label": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "projectId",
+          "source",
+          "target"
+        ],
+        "additionalProperties": false
+      },
+      "zod": "{\n      projectId: z.string().min(1),\n      canvasId: z.string().optional(),\n      expectedRevision: EXPECTED_REVISION_SCHEMA,\n      source: z.string().min(1),\n      target: z.string().min(1),\n      sourceHandle: z.string().nullable().optional(),\n      targetHandle: TARGET_HANDLE_SCHEMA,\n      label: z.string().optional(),\n    }",
+      "dependencies": [
+        "connectNodes",
+        "deps.projectStore",
+        "emitEvent",
+        "normalizeTargetHandle",
+        "rememberCurrent"
+      ],
+      "status": "VERIFIED_IN_SOURCE",
+      "runtime": "NOT_VERIFIED",
+      "output": "созданная связь",
+      "API": "no mandatory key identified in handler",
+      "cost": "no direct tariff identified; compute excluded",
+      "offline": "local inputs possible; no isolation proof",
+      "use": "optional; outside smoke scope"
+    },
+    {
+      "name": "opentv_disconnect_nodes",
+      "scope": "standard",
+      "purpose": "Disconnect Canvas Nodes",
+      "source": "server/mcp/tools.ts",
+      "line": 1846,
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "projectId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "canvasId": {
+            "type": "string"
+          },
+          "expectedRevision": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$",
+            "description": "Optional 64-char SHA-256 canvasRevision from opentv_get_canvas for optimistic concurrency control."
+          },
+          "edgeId": {
+            "type": "string"
+          },
+          "source": {
+            "type": "string"
+          },
+          "target": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "projectId"
+        ],
+        "additionalProperties": false
+      },
+      "zod": "{\n      projectId: z.string().min(1),\n      canvasId: z.string().optional(),\n      expectedRevision: EXPECTED_REVISION_SCHEMA,\n      edgeId: z.string().optional(),\n      source: z.string().optional(),\n      target: z.string().optional(),\n    }",
+      "dependencies": [
+        "deps.projectStore",
+        "disconnectNodes",
+        "emitEvent",
+        "rememberCurrent"
+      ],
+      "status": "VERIFIED_IN_SOURCE",
+      "runtime": "NOT_VERIFIED",
+      "output": "изменения связей",
+      "API": "no mandatory key identified in handler",
+      "cost": "no direct tariff identified; compute excluded",
+      "offline": "local inputs possible; no isolation proof",
+      "use": "optional; outside smoke scope"
+    },
+    {
+      "name": "opentv_batch_build_workflow",
+      "scope": "standard",
+      "purpose": "Batch Build Workflow",
+      "source": "server/mcp/tools.ts",
+      "line": 1888,
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "projectId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "canvasId": {
+            "type": "string"
+          },
+          "expectedRevision": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$",
+            "description": "Optional 64-char SHA-256 canvasRevision from opentv_get_canvas for optimistic concurrency control."
+          },
+          "replaceExisting": {
+            "type": "boolean"
+          },
+          "nodes": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "key": {
+                  "type": "string"
+                },
+                "refId": {
+                  "type": "string"
+                },
+                "type": {
+                  "type": "string",
+                  "enum": [
+                    "text",
+                    "script",
+                    "image",
+                    "video",
+                    "director",
+                    "editor",
+                    "audio",
+                    "stage3d"
+                  ]
+                },
+                "position": {
+                  "type": "object",
+                  "properties": {
+                    "x": {
+                      "type": "number"
+                    },
+                    "y": {
+                      "type": "number"
+                    }
+                  },
+                  "required": [
+                    "x",
+                    "y"
+                  ],
+                  "additionalProperties": false
+                },
+                "label": {
+                  "type": "string"
+                },
+                "prompt": {
+                  "type": "string"
+                },
+                "negativePrompt": {
+                  "type": "string"
+                },
+                "dialogueText": {
+                  "type": "string"
+                },
+                "model": {
+                  "type": "string"
+                },
+                "providerId": {
+                  "type": "string"
+                },
+                "mode": {
+                  "type": "string"
+                },
+                "aspectRatio": {
+                  "type": "string",
+                  "enum": [
+                    "auto",
+                    "9:16",
+                    "16:9",
+                    "1:1",
+                    "4:3",
+                    "3:4"
+                  ]
+                },
+                "resolution": {
+                  "type": "string",
+                  "enum": [
+                    "480p",
+                    "720p",
+                    "1080p",
+                    "1k",
+                    "1.5k",
+                    "2k",
+                    "3k",
+                    "4k",
+                    "1K",
+                    "1.5K",
+                    "2K",
+                    "3K",
+                    "4K"
+                  ]
+                },
+                "durationSec": {
+                  "type": "number",
+                  "exclusiveMinimum": 0,
+                  "maximum": 60
+                },
+                "generateAudio": {
+                  "type": "boolean"
+                },
+                "voiceId": {
+                  "type": "string"
+                },
+                "speakerVoice": {
+                  "type": "string"
+                },
+                "audioTrackKind": {
+                  "type": "string",
+                  "enum": [
+                    "voiceover",
+                    "bgm",
+                    "sfx"
+                  ]
+                },
+                "seed": {
+                  "type": "integer"
+                },
+                "fps": {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                },
+                "width": {
+                  "type": "integer",
+                  "exclusiveMinimum": 0
+                },
+                "height": {
+                  "type": "integer",
+                  "exclusiveMinimum": 0
+                },
+                "autoCreateWorkflow": {
+                  "type": "boolean"
+                },
+                "presets": {
+                  "type": "object",
+                  "properties": {
+                    "styleId": {
+                      "type": "string"
+                    },
+                    "paletteId": {
+                      "type": "string"
+                    },
+                    "compositionId": {
+                      "type": "string"
+                    },
+                    "rhythmId": {
+                      "type": "string"
+                    },
+                    "cameraId": {
+                      "type": "string"
+                    },
+                    "characterIds": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    },
+                    "styleIds": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    },
+                    "paletteIds": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    },
+                    "compositionIds": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    },
+                    "rhythmIds": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    },
+                    "cameraIds": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    }
+                  },
+                  "required": [],
+                  "additionalProperties": false
+                },
+                "data": {
+                  "type": "object",
+                  "additionalProperties": {}
+                }
+              },
+              "required": [
+                "type"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "edges": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "source": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "target": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "sourceKey": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "targetKey": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "sourceHandle": {
+                  "anyOf": [
+                    {
+                      "type": "string"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "targetHandle": {
+                  "anyOf": [
+                    {
+                      "type": "string",
+                      "enum": [
+                        "in",
+                        "prompt",
+                        "first_frame",
+                        "last_frame",
+                        "ref_image",
+                        "video",
+                        "audio",
+                        "first-frame",
+                        "start_frame",
+                        "last-frame",
+                        "end_frame",
+                        "ref-image",
+                        "reference"
+                      ]
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ],
+                  "description": "Use first_frame or last_frame for video frames, ref_image for references only, prompt, video or audio for other inputs. Omit or use in for legacy routing."
+                },
+                "label": {
+                  "type": "string"
+                }
+              },
+              "required": [],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": [
+          "projectId",
+          "nodes"
+        ],
+        "additionalProperties": false
+      },
+      "zod": "{\n      projectId: z.string().min(1),\n      canvasId: z.string().optional(),\n      expectedRevision: EXPECTED_REVISION_SCHEMA,\n      replaceExisting: z.boolean().optional(),\n      nodes: z.array(\n        z.object({\n          id: z.string().optional(),\n          key: z.string().optional(),\n          refId: z.string().optional(),\n          type: NODE_TYPE_ENUM,\n          position: z.object({ x: z.number(), y: z.number() }).optional(),\n          label: z.string().optional(),\n          prompt: z.string().optional(),\n          negativePrompt: z.string().optional(),\n          dialogueText: z.string().optional(),\n          model: z.string().optional(),\n          providerId: z.string().optional(),\n          mode: z.string().optional(),\n          aspectRatio: ASPECT_RATIO_ENUM.optional(),\n          resolution: RESOLUTION_ENUM.optional(),\n          durationSec: z.number().positive().max(60).optional(),\n          generateAudio: z.boolean().optional(),\n          voiceId: z.string().optional(),\n          speakerVoice: z.string().optional(),\n          audioTrackKind: z.enum(['voiceover', 'bgm', 'sfx']).optional(),\n          seed: z.number().int().optional(),\n          fps: z.number().positive().optional(),\n          width: z.number().int().positive().optional(),\n          height: z.number().int().positive().optional(),\n          autoCreateWorkflow: z.boolean().optional(),\n          presets: STYLE_PRESETS_SCHEMA,\n          data: z.record(z.string(), z.unknown()).optional(),\n        }),\n      ),\n      edges: z\n        .array(\n          z.object({\n            id: z.string().optional(),\n            source: z.string().min(1).optional(),\n            target: z.string().min(1).optional(),\n            sourceKey: z.string().min(1).optional(),\n            targetKey: z.string().min(1).optional(),\n            sourceHandle: z.string().nullable().optional(),\n            targetHandle: TARGET_HANDLE_SCHEMA,\n            label: z.string().optional(),\n          }),\n        )\n        .optional(),\n    }",
+      "dependencies": [
+        "Map",
+        "Set",
+        "add",
+        "all",
+        "assign",
+        "audioTrackForBinding",
+        "bind",
+        "defaultLabelForType",
+        "deps.projectStore",
+        "deps.providers",
+        "emitEvent",
+        "ensureNonOverlappingLayout",
+        "entries",
+        "floor",
+        "fromEntries",
+        "get",
+        "has",
+        "loadGraphModels",
+        "mutateCanvas",
+        "normalizeNodeStylePresets",
+        "normalizeTargetHandle",
+        "push",
+        "randomUUID",
+        "reduce",
+        "rememberCurrent",
+        "report",
+        "resolveNodeModelBinding",
+        "sanitizeId",
+        "set",
+        "slice",
+        "some",
+        "trim"
+      ],
+      "status": "VERIFIED_IN_SOURCE",
+      "runtime": "NOT_VERIFIED",
+      "output": "граф и карта псевдонимов",
+      "API": "no mandatory key identified in handler",
+      "cost": "no direct tariff identified; compute excluded",
+      "offline": "local inputs possible; no isolation proof",
+      "use": "optional; outside smoke scope"
+    },
+    {
+      "name": "opentv_run_node",
+      "scope": "standard",
+      "purpose": "Run Canvas Node",
+      "source": "server/mcp/tools.ts",
+      "line": 2194,
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "projectId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "canvasId": {
+            "type": "string"
+          },
+          "nodeId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "autoCreateWorkflow": {
+            "type": "boolean"
+          },
+          "overrides": {
+            "type": "object",
+            "properties": {
+              "model": {
+                "type": "string"
+              },
+              "prompt": {
+                "type": "string"
+              },
+              "dialogueText": {
+                "type": "string"
+              },
+              "aspectRatio": {
+                "type": "string",
+                "enum": [
+                  "auto",
+                  "9:16",
+                  "16:9",
+                  "1:1",
+                  "4:3",
+                  "3:4"
+                ]
+              },
+              "resolution": {
+                "type": "string",
+                "enum": [
+                  "480p",
+                  "720p",
+                  "1080p",
+                  "1k",
+                  "1.5k",
+                  "2k",
+                  "3k",
+                  "4k",
+                  "1K",
+                  "1.5K",
+                  "2K",
+                  "3K",
+                  "4K"
+                ]
+              },
+              "durationSec": {
+                "type": "number",
+                "exclusiveMinimum": 0,
+                "maximum": 60
+              },
+              "generateAudio": {
+                "type": "boolean"
+              },
+              "mode": {
+                "type": "string"
+              }
+            },
+            "required": [],
+            "additionalProperties": false
+          },
+          "requiredProviderId": {
+            "type": "string",
+            "x-trim": true,
+            "minLength": 1,
+            "maxLength": 100,
+            "description": "Standalone MCP media source. Studio uses the user’s turn settings."
+          },
+          "expectedRevision": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$",
+            "description": "Optional 64-char SHA-256 canvasRevision from opentv_get_canvas for optimistic concurrency control."
+          },
+          "idempotencyKey": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 128
+          }
+        },
+        "required": [
+          "projectId",
+          "nodeId"
+        ],
+        "additionalProperties": false
+      },
+      "zod": "{\n      projectId: z.string().min(1),\n      canvasId: z.string().optional(),\n      nodeId: z.string().min(1),\n      autoCreateWorkflow: z.boolean().optional(),\n      overrides: z\n        .object({\n          model: z.string().optional(),\n          prompt: z.string().optional(),\n          dialogueText: z.string().optional(),\n          aspectRatio: ASPECT_RATIO_ENUM.optional(),\n          resolution: RESOLUTION_ENUM.optional(),\n          durationSec: z.number().positive().max(60).optional(),\n          generateAudio: z.boolean().optional(),\n          mode: z.string().optional(),\n        })\n        .optional(),\n      requiredProviderId: z.string().trim().min(1).max(100).optional()\n        .describe('Standalone MCP media source. Studio uses the user’s turn settings.'),\n      expectedRevision: EXPECTED_REVISION_SCHEMA,\n      idempotencyKey: z.string().min(1).max(128).optional(),\n    }",
+      "dependencies": [
+        "buildStudioPreviewUrl",
+        "deps.conversationKey",
+        "deps.executor",
+        "deps.signal",
+        "deps.trackingContext",
+        "deps.turn",
+        "executionOptions",
+        "rememberCurrent",
+        "resolveStudioOrigin",
+        "runNode",
+        "workflowAccess"
+      ],
+      "status": "VERIFIED_IN_SOURCE",
+      "runtime": "NOT_VERIFIED",
+      "output": "задание узла или результат",
+      "API": "provider dependent",
+      "cost": "unknown; deny",
+      "offline": "unverified remote dependency",
+      "use": "block at $0"
+    },
+    {
+      "name": "opentv_run_workflow",
+      "scope": "standard",
+      "purpose": "Run Canvas Workflow",
+      "source": "server/mcp/tools.ts",
+      "line": 2260,
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "projectId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "canvasId": {
+            "type": "string"
+          },
+          "nodeIds": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 1
+          },
+          "all": {
+            "const": true
+          },
+          "concurrency": {
+            "type": "integer",
+            "exclusiveMinimum": 0,
+            "maximum": 8
+          },
+          "stopOnError": {
+            "type": "boolean"
+          },
+          "requiredProviderId": {
+            "type": "string",
+            "x-trim": true,
+            "minLength": 1,
+            "maxLength": 100,
+            "description": "Standalone MCP media source. Studio uses the user’s turn settings."
+          },
+          "expectedRevision": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$",
+            "description": "Optional 64-char SHA-256 canvasRevision from opentv_get_canvas for optimistic concurrency control."
+          },
+          "idempotencyKey": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 128
+          }
+        },
+        "required": [
+          "projectId"
+        ],
+        "additionalProperties": false
+      },
+      "zod": "{\n      projectId: z.string().min(1),\n      canvasId: z.string().optional(),\n      nodeIds: z.array(z.string().min(1)).min(1).optional(),\n      all: z.literal(true).optional(),\n      concurrency: z.number().int().positive().max(8).optional(),\n      stopOnError: z.boolean().optional(),\n      requiredProviderId: z.string().trim().min(1).max(100).optional()\n        .describe('Standalone MCP media source. Studio uses the user’s turn settings.'),\n      expectedRevision: EXPECTED_REVISION_SCHEMA,\n      idempotencyKey: z.string().min(1).max(128).optional(),\n    }",
+      "dependencies": [
+        "buildStudioPreviewUrl",
+        "deps.conversationKey",
+        "deps.executor",
+        "deps.signal",
+        "deps.trackingContext",
+        "deps.turn",
+        "executionOptions",
+        "parseWorkflowScope",
+        "rememberCurrent",
+        "resolveStudioOrigin",
+        "runWorkflow",
+        "workflowAccess"
+      ],
+      "status": "VERIFIED_IN_SOURCE",
+      "runtime": "NOT_VERIFIED",
+      "output": "задание графа или результат",
+      "API": "provider dependent",
+      "cost": "unknown; deny",
+      "offline": "unverified remote dependency",
+      "use": "block at $0"
+    },
+    {
+      "name": "opentv_list_models",
+      "scope": "standard",
+      "purpose": "List Available AI Models",
+      "source": "server/mcp/tools.ts",
+      "line": 2313,
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "modality": {
+            "type": "string",
+            "enum": [
+              "text",
+              "image",
+              "video",
+              "audio"
+            ]
+          },
+          "providerId": {
+            "type": "string"
+          },
+          "query": {
+            "type": "string"
+          },
+          "costTier": {
+            "type": "string",
+            "enum": [
+              "budget-10x",
+              "standard",
+              "flagship"
+            ]
+          },
+          "supportsFirstLastFrame": {
+            "type": "boolean"
+          },
+          "supportsReferenceImages": {
+            "type": "boolean"
+          },
+          "supportsAudioOutput": {
+            "type": "boolean"
+          },
+          "refresh": {
+            "type": "boolean"
+          },
+          "limit": {
+            "type": "integer",
+            "exclusiveMinimum": 0,
+            "maximum": 500
+          }
+        },
+        "required": [],
+        "additionalProperties": false
+      },
+      "zod": "{\n      modality: z.enum(['text', 'image', 'video', 'audio']).optional(),\n      providerId: z.string().optional(),\n      query: z.string().optional(),\n      costTier: z.enum(['budget-10x', 'standard', 'flagship']).optional(),\n      supportsFirstLastFrame: z.boolean().optional(),\n      supportsReferenceImages: z.boolean().optional(),\n      supportsAudioOutput: z.boolean().optional(),\n      refresh: z.boolean().optional(),\n      limit: z.number().int().positive().max(500).optional(),\n    }",
+      "dependencies": [
+        "deps.projectScope",
+        "deps.providers",
+        "isModelAvailable",
+        "listModels",
+        "slice",
+        "sort",
+        "toModelInputContract"
+      ],
+      "status": "VERIFIED_IN_SOURCE",
+      "runtime": "NOT_VERIFIED",
+      "output": "каталог моделей",
+      "API": "account/provider possible",
+      "cost": "no direct tariff identified; compute excluded",
+      "offline": "unverified remote dependency",
+      "use": "optional; outside smoke scope"
+    },
+    {
+      "name": "opentv_list_assets",
+      "scope": "standard",
+      "purpose": "List Project Assets",
+      "source": "server/mcp/tools.ts",
+      "line": 2384,
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "projectId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "image",
+              "video",
+              "audio",
+              "script",
+              "other"
+            ]
+          },
+          "category": {
+            "type": "string",
+            "enum": [
+              "character",
+              "scene",
+              "item",
+              "image",
+              "video",
+              "final",
+              "audio",
+              "script",
+              "other"
+            ]
+          }
+        },
+        "required": [
+          "projectId"
+        ],
+        "additionalProperties": false
+      },
+      "zod": "{\n      projectId: z.string().min(1),\n      kind: z.enum(['image', 'video', 'audio', 'script', 'other']).optional(),\n      category: ASSET_CATEGORY_ENUM.optional(),\n    }",
+      "dependencies": [
+        "deps.projectStore",
+        "listProjectAssets"
+      ],
+      "status": "VERIFIED_IN_SOURCE",
+      "runtime": "NOT_VERIFIED",
+      "output": "список ресурсов",
+      "API": "no mandatory key identified in handler",
+      "cost": "no direct tariff identified; compute excluded",
+      "offline": "local inputs possible; no isolation proof",
+      "use": "optional; outside smoke scope"
+    },
+    {
+      "name": "opentv_import_asset",
+      "scope": "standard",
+      "purpose": "Import Local Asset to Project & Canvas",
+      "source": "server/mcp/tools.ts",
+      "line": 2409,
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "projectId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sourcePath": {
+            "type": "string",
+            "minLength": 1
+          },
+          "assetRelativePath": {
+            "type": "string",
+            "minLength": 1
+          },
+          "filename": {
+            "type": "string",
+            "minLength": 1
+          },
+          "category": {
+            "type": "string",
+            "enum": [
+              "character",
+              "scene",
+              "item",
+              "image",
+              "video",
+              "final",
+              "audio",
+              "script",
+              "other"
+            ]
+          },
+          "role": {
+            "type": "string",
+            "enum": [
+              "first_frame",
+              "end_frame",
+              "reference",
+              "character",
+              "scene",
+              "clip",
+              "final",
+              "voiceover",
+              "bgm",
+              "sfx",
+              "output"
+            ]
+          },
+          "canvasId": {
+            "type": "string"
+          },
+          "attachToNodeId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "attachTarget": {
+            "type": "string",
+            "enum": [
+              "input",
+              "output"
+            ]
+          },
+          "createNode": {
+            "type": "boolean"
+          },
+          "nodeLabel": {
+            "type": "string"
+          },
+          "position": {
+            "type": "object",
+            "properties": {
+              "x": {
+                "type": "number"
+              },
+              "y": {
+                "type": "number"
+              }
+            },
+            "required": [
+              "x",
+              "y"
+            ],
+            "additionalProperties": false
+          },
+          "expectedRevision": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$",
+            "description": "Optional 64-char SHA-256 canvasRevision from opentv_get_canvas for optimistic concurrency control."
+          }
+        },
+        "required": [
+          "projectId"
+        ],
+        "additionalProperties": false
+      },
+      "zod": "{\n      projectId: z.string().min(1),\n      sourcePath: z.string().min(1).optional(),\n      assetRelativePath: z.string().min(1).optional(),\n      filename: z.string().min(1).optional(),\n      category: ASSET_CATEGORY_ENUM.optional(),\n      role: ASSET_ROLE_ENUM.optional(),\n      canvasId: z.string().optional(),\n      attachToNodeId: z.string().min(1).optional(),\n      attachTarget: z.enum(['input', 'output']).optional(),\n      createNode: z.boolean().optional(),\n      nodeLabel: z.string().optional(),\n      position: z.object({ x: z.number(), y: z.number() }).optional(),\n      expectedRevision: EXPECTED_REVISION_SCHEMA,\n    }",
+      "dependencies": [
+        "deps.projectStore",
+        "importProjectAssetAndAttach",
+        "rememberCurrent"
+      ],
+      "status": "VERIFIED_IN_SOURCE",
+      "runtime": "NOT_VERIFIED",
+      "output": "ресурс и привязка к узлу",
+      "API": "no mandatory key identified in handler",
+      "cost": "no direct tariff identified; compute excluded",
+      "offline": "local inputs possible; no isolation proof",
+      "use": "candidate: ingest or finishing",
+      "handlerConstraint": "sourcePath or assetRelativePath"
+    },
+    {
+      "name": "opentv_analyze_reference",
+      "scope": "standard",
+      "purpose": "Ingest & Break Down Reference Video",
+      "source": "server/mcp/tools.ts",
+      "line": 2463,
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "projectId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "canvasId": {
+            "type": "string"
+          },
+          "videoUrl": {
+            "type": "string",
+            "format": "uri"
+          },
+          "filePath": {
+            "type": "string",
+            "minLength": 1
+          },
+          "relativePath": {
+            "type": "string",
+            "minLength": 1
+          },
+          "startSec": {
+            "type": "number",
+            "minimum": 0
+          },
+          "endSec": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "maxDurationSec": {
+            "type": "number",
+            "minimum": 1,
+            "maximum": 300
+          },
+          "maxShots": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 60
+          }
+        },
+        "required": [
+          "projectId"
+        ],
+        "additionalProperties": false
+      },
+      "zod": "{\n      projectId: z.string().min(1),\n      canvasId: z.string().optional(),\n      videoUrl: z.string().url().optional(),\n      filePath: z.string().min(1).optional(),\n      relativePath: z.string().min(1).optional(),\n      startSec: z.number().finite().nonnegative().optional(),\n      endSec: z.number().finite().positive().optional(),\n      maxDurationSec: z.number().finite().min(1).max(300).optional(),\n      maxShots: z.number().int().min(1).max(60).optional(),\n    }",
+      "dependencies": [
+        "Date",
+        "basename",
+        "deps.projectStore",
+        "deps.state",
+        "detectRemakeShots",
+        "dirname",
+        "downloadVideo",
+        "emitEvent",
+        "extractShotAssets",
+        "floor",
+        "getCanvas",
+        "getProject",
+        "importAssetFile",
+        "isFinite",
+        "join",
+        "max",
+        "min",
+        "mkdir",
+        "mkdtemp",
+        "padStart",
+        "probeRemakeInput",
+        "push",
+        "resolveAssetAbsolutePath",
+        "rm",
+        "stringify",
+        "tmpdir",
+        "toISOString",
+        "trimRemakeSource",
+        "validateExternalMediaPath",
+        "writeFile",
+        "FFmpeg"
+      ],
+      "status": "VERIFIED_IN_SOURCE",
+      "runtime": "NOT_VERIFIED",
+      "output": "планы, тайминги, кадры и звук",
+      "API": "no mandatory key identified in handler",
+      "cost": "no direct tariff identified; compute excluded",
+      "offline": "local file only; URL triggers download",
+      "use": "candidate: ingest or finishing"
+    },
+    {
+      "name": "opentv_inspect_media",
+      "scope": "standard",
+      "purpose": "Inspect Media with FFprobe",
+      "source": "server/mcp/tools.ts",
+      "line": 2650,
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "projectId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "canvasId": {
+            "type": "string"
+          },
+          "nodeId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "relativePath": {
+            "type": "string",
+            "minLength": 1
+          },
+          "filePath": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [],
+        "additionalProperties": false
+      },
+      "zod": "{\n      projectId: z.string().min(1).optional(),\n      canvasId: z.string().optional(),\n      nodeId: z.string().min(1).optional(),\n      relativePath: z.string().min(1).optional(),\n      filePath: z.string().min(1).optional(),\n    }",
+      "dependencies": [
+        "all",
+        "deps.projectStore",
+        "every",
+        "find",
+        "getCanvas",
+        "inspectLocalMediaFile",
+        "resolveAssetAbsolutePath",
+        "validateExternalMediaPath",
+        "ffprobe"
+      ],
+      "status": "VERIFIED_IN_SOURCE",
+      "runtime": "NOT_VERIFIED",
+      "output": "метаданные медиа",
+      "API": "no mandatory key identified in handler",
+      "cost": "no direct tariff identified; compute excluded",
+      "offline": "local inputs possible; no isolation proof",
+      "use": "priority: metadata",
+      "handlerConstraint": "filePath or projectId with relativePath or nodeId"
+    },
+    {
+      "name": "opentv_stitch_video",
+      "scope": "standard",
+      "purpose": "Stitch Video with FFmpeg",
+      "source": "server/mcp/tools.ts",
+      "line": 2713,
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "projectId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "canvasId": {
+            "type": "string"
+          },
+          "clipPaths": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 1
+          },
+          "audioPaths": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "path": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "role": {
+                  "type": "string",
+                  "enum": [
+                    "voiceover",
+                    "bgm",
+                    "sfx"
+                  ]
+                },
+                "startSec": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "volume": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 4
+                },
+                "loop": {
+                  "type": "boolean"
+                }
+              },
+              "required": [
+                "path"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "outputFilename": {
+            "type": "string"
+          },
+          "width": {
+            "type": "integer",
+            "exclusiveMinimum": 0
+          },
+          "height": {
+            "type": "integer",
+            "exclusiveMinimum": 0
+          },
+          "fps": {
+            "type": "number",
+            "exclusiveMinimum": 0,
+            "maximum": 60
+          },
+          "subtitlesSrt": {
+            "type": "string"
+          },
+          "subtitles": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "startSec": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "endSec": {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                },
+                "text": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "startSec",
+                "endSec",
+                "text"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "keepClipAudio": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "projectId",
+          "clipPaths"
+        ],
+        "additionalProperties": false
+      },
+      "zod": "{\n      projectId: z.string().min(1),\n      canvasId: z.string().optional(),\n      clipPaths: z.array(z.string().min(1)).min(1),\n      audioPaths: z\n        .array(\n          z.object({\n            path: z.string().min(1),\n            role: z.enum(['voiceover', 'bgm', 'sfx']).optional(),\n            startSec: z.number().nonnegative().optional(),\n            volume: z.number().nonnegative().max(4).optional(),\n            loop: z.boolean().optional(),\n          }),\n        )\n        .optional(),\n      outputFilename: z.string().optional(),\n      width: z.number().int().positive().optional(),\n      height: z.number().int().positive().optional(),\n      fps: z.number().positive().max(60).optional(),\n      subtitlesSrt: z.string().optional(),\n      subtitles: z\n        .array(\n          z.object({\n            startSec: z.number().nonnegative(),\n            endSec: z.number().positive(),\n            text: z.string().min(1),\n          }),\n        )\n        .optional(),\n      keepClipAudio: z.boolean().optional(),\n    }",
+      "dependencies": [
+        "all",
+        "assertValidMediaInputs",
+        "basename",
+        "deps.projectStore",
+        "deps.signal",
+        "deps.tracker",
+        "deps.trackingContext",
+        "deps.turn",
+        "dirname",
+        "emitEvent",
+        "endsWith",
+        "extname",
+        "ffmpegMedia.stitchClips",
+        "getProject",
+        "has",
+        "join",
+        "mkdir",
+        "now",
+        "randomUUID",
+        "registerExistingAsset",
+        "resolveAssetAbsolutePath",
+        "resolveDefaultDimensions",
+        "sanitizeFilename",
+        "slice",
+        "throwIfAborted",
+        "toLowerCase",
+        "trackExportFinished",
+        "FFmpeg"
+      ],
+      "status": "VERIFIED_IN_SOURCE",
+      "runtime": "NOT_VERIFIED",
+      "output": "собранный MP4",
+      "API": "no mandatory key identified in handler",
+      "cost": "no direct tariff identified; compute excluded",
+      "offline": "local inputs possible; no isolation proof",
+      "use": "candidate: ingest or finishing"
+    },
+    {
+      "name": "opentv_extract_entities",
+      "scope": "standard",
+      "purpose": "Extract Story Entities",
+      "source": "server/mcp/tools.ts",
+      "line": 2880,
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "projectId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "canvasId": {
+            "type": "string"
+          },
+          "nodeId": {
+            "type": "string"
+          },
+          "text": {
+            "type": "string"
+          },
+          "createCharacterNodes": {
+            "type": "boolean"
+          },
+          "createMaterialPresets": {
+            "type": "boolean"
+          },
+          "model": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "projectId"
+        ],
+        "additionalProperties": false
+      },
+      "zod": "{\n      projectId: z.string().min(1),\n      canvasId: z.string().optional(),\n      nodeId: z.string().optional(),\n      text: z.string().optional(),\n      createCharacterNodes: z.boolean().optional(),\n      createMaterialPresets: z.boolean().optional(),\n      model: z.string().optional(),\n    }",
+      "dependencies": [
+        "clientProject",
+        "createWorkflowProviderAdapter",
+        "deps.conversationKey",
+        "deps.projectStore",
+        "deps.providers",
+        "deps.signal",
+        "extractProjectEntities",
+        "find",
+        "getCanvas",
+        "join",
+        "rememberCurrent",
+        "trim"
+      ],
+      "status": "VERIFIED_IN_SOURCE",
+      "runtime": "NOT_VERIFIED",
+      "output": "извлечённые сущности",
+      "API": "provider dependent",
+      "cost": "unknown; deny",
+      "offline": "unverified remote dependency",
+      "use": "block at $0"
+    },
+    {
+      "name": "opentv_list_templates",
+      "scope": "standard",
+      "purpose": "List Workflow Templates",
+      "source": "server/mcp/tools.ts",
+      "line": 2938,
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "category": {
+            "type": "string",
+            "enum": [
+              "short-drama",
+              "comic-drama",
+              "pet-ip",
+              "game-ad",
+              "lipsync",
+              "commercial",
+              "3d-stage",
+              "mv",
+              "custom"
+            ]
+          }
+        },
+        "required": [],
+        "additionalProperties": false
+      },
+      "zod": "{\n      category: z.enum(WORKFLOW_TEMPLATE_CATEGORIES).optional(),\n    }",
+      "dependencies": [
+        "TemplateStore",
+        "deps.templateStore",
+        "listTemplates"
+      ],
+      "status": "VERIFIED_IN_SOURCE",
+      "runtime": "NOT_VERIFIED",
+      "output": "список шаблонов",
+      "API": "no mandatory key identified in handler",
+      "cost": "no direct tariff identified; compute excluded",
+      "offline": "local inputs possible; no isolation proof",
+      "use": "optional; outside smoke scope"
+    },
+    {
+      "name": "opentv_instantiate_template",
+      "scope": "standard",
+      "purpose": "Instantiate Workflow Template",
+      "source": "server/mcp/tools.ts",
+      "line": 2955,
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "templateId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "projectId": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "templateId"
+        ],
+        "additionalProperties": false
+      },
+      "zod": "{\n      templateId: z.string().min(1),\n      projectId: z.string().optional(),\n      name: z.string().optional(),\n    }",
+      "dependencies": [
+        "TemplateStore",
+        "createMcpProject",
+        "deps.projectStore",
+        "deps.providers",
+        "deps.templateStore",
+        "deps.tracker",
+        "deps.trackingContext",
+        "deps.turn",
+        "emitEvent",
+        "instantiateCanvas",
+        "instantiateProject",
+        "rememberCurrent",
+        "trackWorkCreated"
+      ],
+      "status": "VERIFIED_IN_SOURCE",
+      "runtime": "NOT_VERIFIED",
+      "output": "проект по шаблону",
+      "API": "no mandatory key identified in handler",
+      "cost": "no direct tariff identified; compute excluded",
+      "offline": "local inputs possible; no isolation proof",
+      "use": "optional; outside smoke scope"
+    },
+    {
+      "name": "opentv_get_job",
+      "scope": "standard",
+      "purpose": "Get Workflow Job Status",
+      "source": "server/mcp/tools.ts",
+      "line": 3009,
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "jobId": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "jobId"
+        ],
+        "additionalProperties": false
+      },
+      "zod": "{\n      jobId: z.string().min(1),\n    }",
+      "dependencies": [
+        "deps.executor",
+        "getJob",
+        "projectAccess"
+      ],
+      "status": "VERIFIED_IN_SOURCE",
+      "runtime": "NOT_VERIFIED",
+      "output": "карточка задания",
+      "API": "no mandatory key identified in handler",
+      "cost": "no direct tariff identified; compute excluded",
+      "offline": "local inputs possible; no isolation proof",
+      "use": "optional; outside smoke scope"
+    },
+    {
+      "name": "opentv_list_jobs",
+      "scope": "standard",
+      "purpose": "List Workflow Jobs",
+      "source": "server/mcp/tools.ts",
+      "line": 3029,
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "projectId": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "queued",
+              "running",
+              "waiting",
+              "completed",
+              "error",
+              "cancelled"
+            ]
+          },
+          "limit": {
+            "type": "integer",
+            "exclusiveMinimum": 0,
+            "maximum": 200
+          }
+        },
+        "required": [],
+        "additionalProperties": false
+      },
+      "zod": "{\n      projectId: z.string().optional(),\n      status: z.enum(['queued', 'running', 'waiting', 'completed', 'error', 'cancelled']).optional(),\n      limit: z.number().int().positive().max(200).optional(),\n    }",
+      "dependencies": [
+        "allowed",
+        "canAccessJob",
+        "deps.executor",
+        "deps.turn",
+        "listJobs",
+        "projectAccess",
+        "slice"
+      ],
+      "status": "VERIFIED_IN_SOURCE",
+      "runtime": "NOT_VERIFIED",
+      "output": "список заданий",
+      "API": "no mandatory key identified in handler",
+      "cost": "no direct tariff identified; compute excluded",
+      "offline": "local inputs possible; no isolation proof",
+      "use": "optional; outside smoke scope"
+    },
+    {
+      "name": "opentv_cancel_job",
+      "scope": "standard",
+      "purpose": "Cancel Workflow Job",
+      "source": "server/mcp/tools.ts",
+      "line": 3057,
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "jobId": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "jobId"
+        ],
+        "additionalProperties": false
+      },
+      "zod": "{\n      jobId: z.string().min(1),\n    }",
+      "dependencies": [
+        "cancelJob",
+        "deps.executor",
+        "getJob",
+        "projectAccess"
+      ],
+      "status": "VERIFIED_IN_SOURCE",
+      "runtime": "NOT_VERIFIED",
+      "output": "результат запроса отмены",
+      "API": "no mandatory key identified in handler",
+      "cost": "no direct tariff identified; compute excluded",
+      "offline": "local inputs possible; no isolation proof",
+      "use": "optional; outside smoke scope"
+    },
+    {
+      "name": "opentv_build_3d_sculta",
+      "scope": "standard",
+      "purpose": "Build 3D Scene/Prop with Sculta",
+      "source": "server/mcp/tools.ts",
+      "line": 3079,
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "projectId": {
+            "type": "string",
+            "description": "Target project ID (defaults to active MCP project)."
+          },
+          "canvasId": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string",
+            "description": "Asset filename stem (e.g. \"cyber-street-lamp\")."
+          },
+          "presetId": {
+            "type": "string",
+            "description": "Optional built-in preset ID (cyber-street-lamp, tang-pavilion-base, scifi-airlock-door, interior-stage-room, hero-prop-pedestal)."
+          },
+          "code": {
+            "type": "string",
+            "description": "Sculta-Pipe source code. Required if presetId is omitted."
+          },
+          "unit": {
+            "type": "string",
+            "enum": [
+              "m",
+              "mm"
+            ]
+          },
+          "views": {
+            "type": "string",
+            "enum": [
+              "quad",
+              "front",
+              "back",
+              "right",
+              "left",
+              "top",
+              "iso"
+            ]
+          },
+          "strict": {
+            "type": "boolean"
+          },
+          "drawBlueprint": {
+            "type": "boolean"
+          }
+        },
+        "required": [],
+        "additionalProperties": false
+      },
+      "zod": "{\n      projectId: z.string().optional().describe('Target project ID (defaults to active MCP project).'),\n      canvasId: z.string().optional(),\n      name: z.string().optional().describe('Asset filename stem (e.g. \"cyber-street-lamp\").'),\n      presetId: z\n        .string()\n        .optional()\n        .describe(\n          'Optional built-in preset ID (cyber-street-lamp, tang-pavilion-base, scifi-airlock-door, interior-stage-room, hero-prop-pedestal).',\n        ),\n      code: z.string().optional().describe('Sculta-Pipe source code. Required if presetId is omitted.'),\n      unit: z.enum(['m', 'mm']).optional(),\n      views: z.enum(['quad', 'front', 'back', 'right', 'left', 'top', 'iso']).optional(),\n      strict: z.boolean().optional(),\n      drawBlueprint: z.boolean().optional(),\n    }",
+      "dependencies": [
+        "buildScultaAsset",
+        "deps.projectStore",
+        "deps.signal",
+        "deps.state",
+        "deps.tracker",
+        "deps.trackingContext",
+        "deps.turn",
+        "find",
+        "join",
+        "now",
+        "trackGenerationFinished",
+        "trim"
+      ],
+      "status": "VERIFIED_IN_SOURCE",
+      "runtime": "NOT_VERIFIED",
+      "output": "3D-ресурс GLB",
+      "API": "no mandatory key identified in handler",
+      "cost": "no direct tariff identified; compute excluded",
+      "offline": "local inputs possible; no isolation proof",
+      "use": "exclude custom Sculta code"
+    },
+    {
+      "name": "opentv_render_3d_views",
+      "scope": "standard",
+      "purpose": "Render 3D GLB Studio Views",
+      "source": "server/mcp/tools.ts",
+      "line": 3166,
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "projectId": {
+            "type": "string"
+          },
+          "canvasId": {
+            "type": "string"
+          },
+          "glbRelativePath": {
+            "type": "string",
+            "description": "Project-relative path to the .glb asset (e.g. \"assets/3d/scene.glb\")."
+          },
+          "views": {
+            "type": "string",
+            "enum": [
+              "quad",
+              "front",
+              "back",
+              "right",
+              "left",
+              "top",
+              "iso"
+            ]
+          },
+          "outputName": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "glbRelativePath"
+        ],
+        "additionalProperties": false
+      },
+      "zod": "{\n      projectId: z.string().optional(),\n      canvasId: z.string().optional(),\n      glbRelativePath: z.string().describe('Project-relative path to the .glb asset (e.g. \"assets/3d/scene.glb\").'),\n      views: z.enum(['quad', 'front', 'back', 'right', 'left', 'top', 'iso']).optional(),\n      outputName: z.string().optional(),\n    }",
+      "dependencies": [
+        "deps.projectStore",
+        "deps.signal",
+        "deps.state",
+        "deps.tracker",
+        "deps.trackingContext",
+        "deps.turn",
+        "now",
+        "renderScultaGlbView",
+        "trackGenerationFinished"
+      ],
+      "status": "VERIFIED_IN_SOURCE",
+      "runtime": "NOT_VERIFIED",
+      "output": "виды 3D-сцены",
+      "API": "no mandatory key identified in handler",
+      "cost": "no direct tariff identified; compute excluded",
+      "offline": "local inputs possible; no isolation proof",
+      "use": "optional; outside smoke scope"
+    },
+    {
+      "name": "opentv_open_preview",
+      "scope": "standard",
+      "purpose": "Open OpenDesign TV Studio Preview",
+      "source": "server/mcp/tools.ts",
+      "line": 3226,
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "projectId": {
+            "type": "string",
+            "description": "OpenDesign TV project ID to preview on the infinite canvas."
+          },
+          "canvasId": {
+            "type": "string",
+            "description": "Optional canvas ID within the project."
+          },
+          "view": {
+            "type": "string",
+            "enum": [
+              "canvas",
+              "projects",
+              "assets",
+              "plugins",
+              "featured",
+              "settings",
+              "home"
+            ],
+            "description": "Target OpenDesign TV view when projectId is omitted (defaults to \"home\")."
+          },
+          "openBrowser": {
+            "type": "boolean",
+            "description": "When no active OpenDesign TV browser tab is connected, open the default OS browser (default: true)."
+          }
+        },
+        "required": [],
+        "additionalProperties": false
+      },
+      "zod": "{\n      projectId: z.string().optional().describe('OpenDesign TV project ID to preview on the infinite canvas.'),\n      canvasId: z.string().optional().describe('Optional canvas ID within the project.'),\n      view: z\n        .enum(['canvas', 'projects', 'assets', 'plugins', 'featured', 'settings', 'home'])\n        .optional()\n        .describe('Target OpenDesign TV view when projectId is omitted (defaults to \"home\").'),\n      openBrowser: z\n        .boolean()\n        .optional()\n        .describe('When no active OpenDesign TV browser tab is connected, open the default OS browser (default: true).'),\n    }",
+      "dependencies": [
+        "buildStudioPreviewUrl",
+        "emitEvent",
+        "openExternalBrowserDetached",
+        "resolveStudioOrigin",
+        "send",
+        "trim"
+      ],
+      "status": "VERIFIED_IN_SOURCE",
+      "runtime": "NOT_VERIFIED",
+      "output": "адрес Studio и действие",
+      "API": "no mandatory key identified in handler",
+      "cost": "no direct tariff identified; compute excluded",
+      "offline": "Studio or browser interaction; no isolation proof",
+      "use": "optional; outside smoke scope"
+    },
+    {
+      "name": "opentv_local_h3_status",
+      "scope": "standard",
+      "purpose": "Check or Start Local MiniMax H3 & Sculta Readiness",
+      "source": "server/mcp/tools.ts",
+      "line": 3306,
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "refresh": {
+            "type": "boolean"
+          },
+          "action": {
+            "type": "string",
+            "enum": [
+              "status",
+              "start",
+              "cancel"
+            ],
+            "description": "Default \"status\" (read-only). Pass \"start\" to launch resumable background MiniMax H3 setup/weight download."
+          },
+          "mirror": {
+            "type": "string",
+            "enum": [
+              "default",
+              "cn"
+            ],
+            "description": "Mirror to use when action=\"start\". \"cn\" prefers hf-mirror.com with Hugging Face fallback for FL2VA."
+          },
+          "engine": {
+            "type": "string",
+            "enum": [
+              "auto",
+              "freevideo",
+              "comfyui",
+              "h3c"
+            ],
+            "description": "Local H3 engine override when action=\"start\" (defaults to \"auto\")."
+          }
+        },
+        "required": [],
+        "additionalProperties": false
+      },
+      "zod": "{\n      refresh: z.boolean().optional(),\n      action: z\n        .enum(['status', 'start', 'cancel'])\n        .optional()\n        .describe('Default \"status\" (read-only). Pass \"start\" to launch resumable background MiniMax H3 setup/weight download.'),\n      mirror: z\n        .enum(['default', 'cn'])\n        .optional()\n        .describe('Mirror to use when action=\"start\". \"cn\" prefers hf-mirror.com with Hugging Face fallback for FL2VA.'),\n      engine: z\n        .enum(['auto', 'freevideo', 'comfyui', 'h3c'])\n        .optional()\n        .describe('Local H3 engine override when action=\"start\" (defaults to \"auto\").'),\n    }",
+      "dependencies": [
+        "all",
+        "cancelLocalH3",
+        "deps.providers",
+        "getLocalH3LaunchStatus",
+        "getScultaStatus",
+        "runLocalH3Doctor",
+        "startLocalH3"
+      ],
+      "status": "VERIFIED_IN_SOURCE",
+      "runtime": "NOT_VERIFIED",
+      "output": "состояние H3 или операции установки",
+      "API": "no mandatory key identified in handler",
+      "cost": "unknown; deny",
+      "offline": "start can download weights",
+      "use": "block at $0"
+    },
+    {
+      "name": "opentv_stage_update",
+      "scope": "standard",
+      "purpose": "Direct 3D Stage Node (Camera / Actors / Sculta Scene)",
+      "source": "server/mcp/tools.ts",
+      "line": 3355,
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "projectId": {
+            "type": "string"
+          },
+          "canvasId": {
+            "type": "string"
+          },
+          "nodeId": {
+            "type": "string",
+            "description": "Existing stage3d node ID; if omitted, creates a new stage3d node on the canvas."
+          },
+          "label": {
+            "type": "string"
+          },
+          "glbRelativePath": {
+            "type": "string"
+          },
+          "presetId": {
+            "type": "string"
+          },
+          "lightingPreset": {
+            "type": "string",
+            "enum": [
+              "studio",
+              "cyber",
+              "golden"
+            ]
+          },
+          "activeCameraId": {
+            "type": "string"
+          },
+          "cameras": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "label": {
+                  "type": "string"
+                },
+                "position": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  },
+                  "minItems": 3,
+                  "maxItems": 3,
+                  "description": "Three.js Y-up coordinates [x, height_y >= 0.4, depth_z]. Never use Z-up negative Y."
+                },
+                "target": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  },
+                  "minItems": 3,
+                  "maxItems": 3,
+                  "description": "Three.js Y-up look-at target [x, height_y, depth_z]."
+                },
+                "fov": {
+                  "type": "number"
+                }
+              },
+              "required": [
+                "id",
+                "label",
+                "position",
+                "target"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "actors": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "label": {
+                  "type": "string"
+                },
+                "color": {
+                  "type": "string"
+                },
+                "position": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  },
+                  "minItems": 3,
+                  "maxItems": 3,
+                  "description": "Three.js Y-up floor position [x, 0, depth_z]."
+                },
+                "rotationY": {
+                  "type": "number"
+                },
+                "height": {
+                  "type": "number"
+                }
+              },
+              "required": [
+                "id",
+                "label",
+                "color",
+                "position"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": [],
+        "additionalProperties": false
+      },
+      "zod": "{\n      projectId: z.string().optional(),\n      canvasId: z.string().optional(),\n      nodeId: z.string().optional().describe('Existing stage3d node ID; if omitted, creates a new stage3d node on the canvas.'),\n      label: z.string().optional(),\n      glbRelativePath: z.string().optional(),\n      presetId: z.string().optional(),\n      lightingPreset: z.enum(['studio', 'cyber', 'golden']).optional(),\n      activeCameraId: z.string().optional(),\n      cameras: z\n        .array(\n          z.object({\n            id: z.string(),\n            label: z.string(),\n            position: STAGE_VECTOR.describe('Three.js Y-up coordinates [x, height_y >= 0.4, depth_z]. Never use Z-up negative Y.'),\n            target: STAGE_VECTOR.describe('Three.js Y-up look-at target [x, height_y, depth_z].'),\n            fov: z.number().optional(),\n          }),\n        )\n        .optional(),\n      actors: z\n        .array(\n          z.object({\n            id: z.string(),\n            label: z.string(),\n            color: z.string(),\n            position: STAGE_VECTOR.describe('Three.js Y-up floor position [x, 0, depth_z].'),\n            rotationY: z.number().optional(),\n            height: z.number().optional(),\n          }),\n        )\n        .optional(),\n    }",
+      "dependencies": [
+        "abs",
+        "addNode",
+        "buildScultaAsset",
+        "deps.projectStore",
+        "deps.signal",
+        "deps.state",
+        "emitEvent",
+        "find",
+        "getCanvas",
+        "includes",
+        "isArray",
+        "max",
+        "min",
+        "throwIfAborted",
+        "updateNode",
+        "validCamId"
+      ],
+      "status": "VERIFIED_IN_SOURCE",
+      "runtime": "NOT_VERIFIED",
+      "output": "сцена и параметры вида",
+      "API": "no mandatory key identified in handler",
+      "cost": "no direct tariff identified; compute excluded",
+      "offline": "local inputs possible; no isolation proof",
+      "use": "optional; outside smoke scope"
+    },
+    {
+      "name": "opentv_read_tool_result",
+      "scope": "turn",
+      "purpose": "Read a partial result",
+      "source": "server/mcp/tools.ts",
+      "line": 3693,
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "callId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "offset": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "required": [
+          "callId"
+        ],
+        "additionalProperties": false
+      },
+      "zod": "{ callId: z.string().min(1), offset: z.number().int().nonnegative().optional() }",
+      "dependencies": [
+        "deps.turn",
+        "readPage"
+      ],
+      "status": "VERIFIED_IN_SOURCE",
+      "runtime": "NOT_VERIFIED",
+      "output": "страница результата вызова",
+      "API": "no mandatory key identified in handler",
+      "cost": "no direct tariff identified; compute excluded",
+      "offline": "local inputs possible; no isolation proof",
+      "use": "internal turn only"
+    },
+    {
+      "name": "opentv_adapt_analyze",
+      "scope": "standard",
+      "purpose": "Analyze Reference Into Reusable Adaptation Source",
+      "source": "server/mcp/adapt-tools.ts",
+      "line": 45,
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "videoUrl": {
+            "type": "string",
+            "format": "uri"
+          },
+          "filePath": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sampleId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "storyText": {
+            "type": "string",
+            "minLength": 1
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 160
+          },
+          "startSec": {
+            "type": "number",
+            "minimum": 0
+          },
+          "endSec": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "aspectRatio": {
+            "type": "string",
+            "enum": [
+              "9:16",
+              "16:9",
+              "1:1"
+            ]
+          },
+          "force": {
+            "type": "boolean"
+          }
+        },
+        "required": [],
+        "additionalProperties": false
+      },
+      "zod": "{\n        videoUrl: z.string().url().optional(),\n        filePath: z.string().min(1).optional(),\n        sampleId: z.string().min(1).optional(),\n        storyText: z.string().min(1).optional(),\n        title: z.string().min(1).max(160).optional(),\n        startSec: z.number().finite().nonnegative().optional(),\n        endSec: z.number().finite().positive().optional(),\n        aspectRatio: z.enum(['9:16', '16:9', '1:1']).optional(),\n        force: z.boolean().optional(),\n      }",
+      "dependencies": [
+        "analyzeReference",
+        "assertUnscopedForAdaptationMutation",
+        "basename",
+        "deps.projectStore",
+        "readFile",
+        "resolveMcpAdaptService",
+        "trim",
+        "validateExternalMediaPath"
+      ],
+      "status": "VERIFIED_IN_SOURCE",
+      "runtime": "NOT_VERIFIED",
+      "output": "analysis и reused",
+      "API": "provider dependent",
+      "cost": "unknown; deny",
+      "offline": "unverified remote dependency",
+      "use": "block at $0"
+    },
+    {
+      "name": "opentv_adapt_list_sources",
+      "scope": "standard",
+      "purpose": "List Reusable Adaptation Sources",
+      "source": "server/mcp/adapt-tools.ts",
+      "line": 97,
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "required": [],
+        "additionalProperties": false
+      },
+      "zod": "{}",
+      "dependencies": [
+        "deps.projectScope",
+        "deps.turn",
+        "getScopedAnalysisId",
+        "listSessions",
+        "resolveMcpAdaptService"
+      ],
+      "status": "VERIFIED_IN_SOURCE",
+      "runtime": "NOT_VERIFIED",
+      "output": "sources и totalCount",
+      "API": "no mandatory key identified in handler",
+      "cost": "no direct tariff identified; compute excluded",
+      "offline": "local inputs possible; no isolation proof",
+      "use": "optional; outside smoke scope"
+    },
+    {
+      "name": "opentv_adapt_get_source",
+      "scope": "standard",
+      "purpose": "Get Adaptation Source & Versions",
+      "source": "server/mcp/adapt-tools.ts",
+      "line": 112,
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "analysisId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "runId": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "analysisId"
+        ],
+        "additionalProperties": false
+      },
+      "zod": "{\n        analysisId: z.string().min(1),\n        runId: z.string().min(1).optional(),\n      }",
+      "dependencies": [
+        "deps.projectScope",
+        "deps.turn",
+        "getScopedAnalysisId",
+        "getSession",
+        "resolveMcpAdaptService"
+      ],
+      "status": "VERIFIED_IN_SOURCE",
+      "runtime": "NOT_VERIFIED",
+      "output": "детали анализа",
+      "API": "no mandatory key identified in handler",
+      "cost": "no direct tariff identified; compute excluded",
+      "offline": "local inputs possible; no isolation proof",
+      "use": "optional; outside smoke scope"
+    },
+    {
+      "name": "opentv_adapt_draft_script",
+      "scope": "standard",
+      "purpose": "Create or Duplicate Adaptation Script Version",
+      "source": "server/mcp/adapt-tools.ts",
+      "line": 138,
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "analysisId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "suggestionId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "useCustomOnly": {
+            "type": "boolean"
+          },
+          "customDirection": {
+            "type": "string",
+            "maxLength": 4000
+          },
+          "targetStyle": {
+            "type": "string",
+            "maxLength": 240
+          },
+          "videoModel": {
+            "type": "string",
+            "minLength": 1
+          },
+          "shotCount": {
+            "type": "integer",
+            "minimum": 4,
+            "maximum": 12
+          },
+          "aspectRatio": {
+            "type": "string",
+            "enum": [
+              "9:16",
+              "16:9",
+              "1:1"
+            ]
+          },
+          "duplicateFromRunId": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "analysisId"
+        ],
+        "additionalProperties": false
+      },
+      "zod": "{\n        analysisId: z.string().min(1),\n        suggestionId: z.string().min(1).optional(),\n        useCustomOnly: z.boolean().optional(),\n        customDirection: z.string().max(4000).optional(),\n        targetStyle: z.string().max(240).optional(),\n        videoModel: z.string().min(1).optional(),\n        shotCount: z.number().int().min(4).max(12).optional(),\n        aspectRatio: z.enum(['9:16', '16:9', '1:1']).optional(),\n        duplicateFromRunId: z.string().min(1).optional(),\n      }",
+      "dependencies": [
+        "assertUnscopedForAdaptationMutation",
+        "draftScript",
+        "duplicateRun",
+        "resolveMcpAdaptService"
+      ],
+      "status": "VERIFIED_IN_SOURCE",
+      "runtime": "NOT_VERIFIED",
+      "output": "draft и возможный duplicatedFromRunId",
+      "API": "provider dependent",
+      "cost": "unknown; deny",
+      "offline": "unverified remote dependency",
+      "use": "block at $0"
+    },
+    {
+      "name": "opentv_adapt_build_workflow",
+      "scope": "standard",
+      "purpose": "Build OpenDesign TV Workflow Project From Adaptation Version",
+      "source": "server/mcp/adapt-tools.ts",
+      "line": 175,
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "analysisId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "runId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "imageModel": {
+            "type": "string",
+            "minLength": 1
+          },
+          "videoModel": {
+            "type": "string",
+            "minLength": 1
+          },
+          "audioModel": {
+            "type": "string",
+            "minLength": 1
+          },
+          "audioSyncMode": {
+            "type": "string",
+            "enum": [
+              "native",
+              "tts"
+            ]
+          },
+          "burnSubtitles": {
+            "type": "boolean"
+          },
+          "aspectRatio": {
+            "type": "string",
+            "enum": [
+              "9:16",
+              "16:9",
+              "1:1"
+            ]
+          }
+        },
+        "required": [
+          "analysisId"
+        ],
+        "additionalProperties": false
+      },
+      "zod": "{\n        analysisId: z.string().min(1),\n        runId: z.string().min(1).optional(),\n        imageModel: z.string().min(1).optional(),\n        videoModel: z.string().min(1).optional(),\n        audioModel: z.string().min(1).optional(),\n        audioSyncMode: z.enum(['native', 'tts']).optional(),\n        burnSubtitles: z.boolean().optional(),\n        aspectRatio: z.enum(['9:16', '16:9', '1:1']).optional(),\n      }",
+      "dependencies": [
+        "assertUnscopedForAdaptationMutation",
+        "buildWorkflow",
+        "deps.onProjectCreated",
+        "deps.state",
+        "deps.trackingContext",
+        "deps.turn",
+        "resolveMcpAdaptService"
+      ],
+      "status": "VERIFIED_IN_SOURCE",
+      "runtime": "NOT_VERIFIED",
+      "output": "workflow",
+      "API": "no mandatory key identified in handler",
+      "cost": "no direct tariff identified; compute excluded",
+      "offline": "local inputs possible; no isolation proof",
+      "use": "optional; outside smoke scope"
+    }
+  ]
+}

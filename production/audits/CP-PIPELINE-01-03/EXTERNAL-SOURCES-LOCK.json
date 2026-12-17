@@ -1,0 +1,1385 @@
+{
+  "asOf": "2026-12-17",
+  "fileColumns": [
+    "path",
+    "gitBlob",
+    "textLengthIfAvailable"
+  ],
+  "historyColumns": [
+    "sha",
+    "subject",
+    "date",
+    "isPR"
+  ],
+  "scope": "4 commits, 3 releases, up to 5 open issues per primary external source; branch samples <=100; original nexu-io/opendesign-tv redirected to nexu-io/opentv",
+  "sources": [
+    {
+      "repo": "Murkin1980/AI-serial-v2",
+      "ref": "main",
+      "sha": "352f2ce81303f54220692ade1e8e3b42beb5707f",
+      "date": "2026-11-15T11:19:42Z",
+      "subject": "feat(studio): protected production control center",
+      "url": "https://github.com/Murkin1980/AI-serial-v2/tree/352f2ce81303f54220692ade1e8e3b42beb5707f",
+      "branches": [
+        [
+          "arena/0e41102b-ai-serial-v2",
+          "e99ce61fa459ee4fec01d87031b657f22bb55c37"
+        ],
+        [
+          "codex/pilot-scene-e01-s006",
+          "1157abe5b3ec82ff6c4cd9f3fff8cbd3388b3191"
+        ],
+        [
+          "docs/google-flow-production-guide-20261113",
+          "b4fef1178850acd534cac4d37d4533271feabacb"
+        ],
+        [
+          "feat/studio-portal-mvp",
+          "9388364e0ae579116481e06eb30a1d0ff42d478a"
+        ],
+        [
+          "feature/ai-serial-studio-scaffold",
+          "bbe1b57d938f3b21c3e7602efc9f63a272a10276"
+        ],
+        [
+          "main",
+          "352f2ce81303f54220692ade1e8e3b42beb5707f"
+        ]
+      ],
+      "testSample": [],
+      "files": [
+        [
+          "AI_SERIAL_BIBLE.md",
+          "5502d0799948b88059bee5626a352b2ed91daf28",
+          12769
+        ],
+        [
+          "episodes/03_LAWYERS/SCREENPLAY_DRAFT_V1.md",
+          "faeb9448d719936b6371783147e57979763167b8",
+          16947
+        ],
+        [
+          "production/STORYBOARD_SHOT_TEMPLATE.md",
+          "29f6dc0fa5bbd7ca2347dbebf866f90a10870036",
+          729
+        ],
+        [
+          "studio/worker.js",
+          "7713d09adeac9c934b6cbf62fd83f14bf2018138",
+          4276
+        ],
+        [
+          "production/workflows/comfyui/README.md",
+          "039fb8f0ecdaef46352b3c49a5ad16e806a63d2b",
+          887
+        ],
+        [
+          "README.md",
+          "1624a35ab8e37b96ce9eefb828059c4000aaa62e",
+          831
+        ],
+        [
+          "characters/ARMAN_SEITOV.md",
+          "e2178b8f8fc48c18b9bf23fd83f83ec85a00b588",
+          5519
+        ]
+      ]
+    },
+    {
+      "repo": "nexu-io/opentv",
+      "ref": "main",
+      "sha": "979c2eb0afb5dcd727b1d38895527fbc0f5c6e78",
+      "date": "2026-12-17T08:30:52Z",
+      "subject": "fix(editor): 支持社区模板远程素材直接合成并提示缺失文件 (OPEND-7525) (#478)",
+      "url": "https://github.com/nexu-io/opentv/tree/979c2eb0afb5dcd727b1d38895527fbc0f5c6e78",
+      "history": [
+        [
+          "979c2eb0afb5dcd727b1d38895527fbc0f5c6e78",
+          "fix(editor): 支持社区模板远程素材直接合成并提示缺失文件 (OPEND-7525) (#478)",
+          "2026-12-17T08:30:52Z",
+          false
+        ],
+        [
+          "a25a4215ad72143bedc3fed6a059ed7f27aef3f9",
+          "fix(agents): add macOS isolated keychain safeguard and click-to-inspect minimal UI (OPEND-7487, OPEND-7482) (#482)",
+          "2026-12-17T08:16:54Z",
+          false
+        ],
+        [
+          "9abb9d06b85bcea6db1087f75df7d13534a26d68",
+          "fix(canvas): reuse finished template media and route Run All by input capabilities (OPEND-7499, OPEND-7524) (#479)",
+          "2026-12-17T07:56:06Z",
+          false
+        ],
+        [
+          "01efc364f1bde3fca7a72409093d1aedb903b560",
+          "fix(remake): restore source drafts after leaving Drama Adaptation (#465)",
+          "2026-12-17T07:54:06Z",
+          false
+        ]
+      ],
+      "releases": [
+        [
+          "v0.1.3-test.3",
+          null,
+          "2026-12-17T07:30:47Z",
+          false
+        ],
+        [
+          "v0.1.3-test.2",
+          null,
+          "2026-12-17T05:17:22Z",
+          false
+        ],
+        [
+          "v0.1.3-test.1",
+          null,
+          "2026-12-17T02:40:48Z",
+          false
+        ]
+      ],
+      "issues": [
+        [
+          "https://github.com/nexu-io/opentv/issues/345",
+          "[Providers] Add BYOK adapters for local & cloud video/image/audio providers (ComfyUI, Replicate, RunPod)"
+        ],
+        [
+          "https://github.com/nexu-io/opentv/issues/344",
+          "[3D Sets] Contribute new zero-GPU Rust Sculta 3D white-box sets (.sculta / .glb)"
+        ],
+        [
+          "https://github.com/nexu-io/opentv/issues/343",
+          "[Skills] Community Director Skills — share SKILL.md playbooks for genres & localization"
+        ],
+        [
+          "https://github.com/nexu-io/opentv/issues/342",
+          "[Templates] Contribute new 9:16 Short Drama, Motion Comic & Commercial Ad workflow templates"
+        ],
+        [
+          "https://github.com/nexu-io/opentv/issues/341",
+          "[i18n] Add Japanese, Korean, Spanish & Italian UI locales to Studio Web App"
+        ]
+      ],
+      "testSample": [
+        "tests/ux-usage-voice-polish.test.ts",
+        "tests/verify-public.test.ts",
+        "tests/workbench-inset-preview.test.ts",
+        "tests/workbenches-timeline.test.ts"
+      ],
+      "files": [
+        [
+          "mcp/index.ts",
+          "c55f842be908b4242427e6183a4cca0f00161b42",
+          2325
+        ],
+        [
+          "server/mcp/tools.ts",
+          "06e19a475d347ff3cc8c8c08b679f3a15a382605",
+          151233
+        ],
+        [
+          "server/mcp/adapt-tools.ts",
+          "f9b1c79e4c86aa9e03b1b0984d9536093469944f",
+          10406
+        ],
+        [
+          "docs/MCP.md",
+          "d1d0f9c99949139334dfa8a3a55e8e2e6dcf7352",
+          1972
+        ],
+        [
+          "server/mcp/http.ts",
+          "eb20e1da3e9b8b428ee61b0124bfbc7e26c8670e",
+          28593
+        ],
+        [
+          "package.json",
+          "539a6a0e43d7acffa996c9518b11f714f35462da",
+          4678
+        ],
+        [
+          "README.md",
+          "2931b4b27e7f016d0e70465a7bf021fda715d7e9",
+          33899
+        ],
+        [
+          "LICENSE",
+          "99bb0903b188247994ea287bb6f7b0bed08f8ec7",
+          10732
+        ],
+        [
+          "shared/model-capabilities.ts",
+          "052698ade1bd92811040955fbfbaa3aeda877e3d",
+          45110
+        ],
+        [
+          "server/media/ffmpeg.ts",
+          "2f49c3597a2dbf4f51157b24f9595f2669574c8e",
+          65013
+        ],
+        [
+          "server/tracking.ts",
+          "3483061bd434dfe521063415bb0fb97640d38025",
+          39939
+        ],
+        [
+          "tests/mcp-agent.test.ts",
+          "0c908b78557f1272382b76e8356bd78eef1a948b",
+          196078
+        ],
+        [
+          "server/mcp/preset-schema.ts",
+          "3b00b9d03b27694b97ccd3ff2b4ca4ad6c60c173",
+          650
+        ],
+        [
+          "server/workflows/executor.ts",
+          "353b84d564975bf37287435fd5594a63d83e195a",
+          190409
+        ],
+        [
+          "server/providers/store.ts",
+          "81b51676afd2f54910bf875a424e520db2c86c7e",
+          159682
+        ],
+        [
+          "server/mcp/hosts.ts",
+          "e0705fbd8d0cccf46cb96c3cee07e6fd12f1d9c4",
+          78653
+        ],
+        [
+          "mcp/desktop-bridge.ts",
+          "c8b6b10dee414d29c57abd3acfc5fcc522069267",
+          2860
+        ],
+        [
+          "package-lock.json",
+          "fa09e9a2255a151b66201e38e1e409134e7196e4",
+          356649
+        ],
+        [
+          "scripts/local-h3/prepare-weights.ts",
+          "819b3ec5c5c9f0bb76871d7511d911b06448a2a9",
+          1167
+        ],
+        [
+          "shared/types.ts",
+          "6368fc2abd5c995c83b21f502d3f05088a5109c6",
+          29586
+        ]
+      ]
+    },
+    {
+      "repo": "wexloops/openfield",
+      "ref": "main",
+      "sha": "1c364121cd299da3959d7c8e77e12e9295a37943",
+      "date": "2026-11-03T15:52:53Z",
+      "subject": "Video: H3 turbo presets on the page and in generate_video (#8)",
+      "url": "https://github.com/wexloops/openfield/tree/1c364121cd299da3959d7c8e77e12e9295a37943",
+      "history": [
+        [
+          "1c364121cd299da3959d7c8e77e12e9295a37943",
+          "Video: H3 turbo presets on the page and in generate_video (#8)",
+          "2026-11-03T15:52:53Z",
+          false
+        ],
+        [
+          "f2ffe43784d894636bbc7bc514a01a38c4dd3ed0",
+          "Setup > Video decode: whole clip or in chunks, automatic by GPU (AMD decodes in chunks) (#6)",
+          "2026-11-03T15:52:26Z",
+          false
+        ],
+        [
+          "e9bd2ea9f66465027fb78867a144d7a81eb7bafc",
+          "Unload ComfyUI's models before a render that needs a different large model (--highvram only) (#5)",
+          "2026-11-03T15:51:47Z",
+          false
+        ],
+        [
+          "660bd2368d016d9dcfe6a007cfc581f91a639cc6",
+          "LTX-2.5: other weights through OPENFIELD_LTX25_* (transformer, text encoder, video and audio VAE) (#4)",
+          "2026-11-03T15:51:11Z",
+          false
+        ]
+      ],
+      "releases": [],
+      "issues": [
+        [
+          "https://github.com/wexloops/openfield/issues/9",
+          "Idea: one continuous take that follows a story, with a new prompt for every round"
+        ],
+        [
+          "https://github.com/wexloops/openfield/issues/7",
+          "Concept: choose model files per slot in Setup instead of in code"
+        ]
+      ],
+      "testSample": [
+        "mcp/smoke.ts",
+        "scripts/sdk-smoke.ts"
+      ],
+      "files": [
+        [
+          "mcp/server.ts",
+          "b434e361c0eff1b96cfca93704a806cb1ad5de05",
+          74452
+        ],
+        [
+          "mcp/bodies.ts",
+          "e2cb310d9bf878626c6d1d15bc3d508f1e68d22a",
+          29798
+        ],
+        [
+          "mcp/client.ts",
+          "0bd5cd358f4313fe1338bca34aa4b9b2d84b9570",
+          12774
+        ],
+        [
+          "package.json",
+          "baa3118d042029794f1a74336fdb324f1133d5ff",
+          2450
+        ],
+        [
+          "README.md",
+          "11189b65aa559328a8e9b0739615b643efdb3ff2",
+          18699
+        ],
+        [
+          "LICENSE",
+          "a068daa62901115b8e4fbfe419afbce8c0f972b2",
+          1439
+        ],
+        [
+          "docs/MCP.md",
+          "496d3b7d511bd3a32df28d7c6290c405b709f66b",
+          12276
+        ],
+        [
+          "mcp/smoke.ts",
+          "88a87e9773922a32da7d556bf8b8b93bdc5a6d47",
+          5679
+        ],
+        [
+          "package-lock.json",
+          "54e9f1c77c11011a0dccf506037fdf99824e2384",
+          182033
+        ]
+      ]
+    },
+    {
+      "repo": "openfilm/openfilm",
+      "ref": "main",
+      "sha": "9805ce6e8f192032c3327a2e2dbe2272d972859d",
+      "date": "2026-12-16T17:28:12Z",
+      "subject": "macOS: show a HEIC photo's picture in the media pane in the desktop app (#685)",
+      "url": "https://github.com/openfilm/openfilm/tree/9805ce6e8f192032c3327a2e2dbe2272d972859d",
+      "history": [
+        [
+          "9805ce6e8f192032c3327a2e2dbe2272d972859d",
+          "macOS: show a HEIC photo's picture in the media pane in the desktop app (#685)",
+          "2026-12-16T17:28:12Z",
+          false
+        ],
+        [
+          "5bc347c5191237f01d9eaab7762bf8b2966c4915",
+          "Windows: serialize master playback copies when less than 4 GiB is free (#677)",
+          "2026-12-16T12:51:49Z",
+          false
+        ],
+        [
+          "f11614d863887cc5df9988e06e105d734b6bdea8",
+          "Cut: a caption cue trims its own edge, and the cues after it keep their words (#667)",
+          "2026-12-16T06:28:31Z",
+          false
+        ],
+        [
+          "045f438da8aa996c806af6246f559e089a5b8037",
+          "Cut: Keep source chapters and metadata out of exported movies (#666)",
+          "2026-12-16T06:28:22Z",
+          false
+        ]
+      ],
+      "releases": [
+        [
+          "v0.5.7",
+          null,
+          "2026-12-14T22:29:01Z",
+          false
+        ],
+        [
+          "v0.5.5",
+          null,
+          "2026-12-08T07:38:27Z",
+          false
+        ],
+        [
+          "v0.5.4",
+          null,
+          "2026-12-08T00:48:48Z",
+          false
+        ]
+      ],
+      "issues": [
+        [
+          "https://github.com/openfilm/openfilm/issues/692",
+          "在codex网页端制作的视频在桌面端不会同步出现"
+        ],
+        [
+          "https://github.com/openfilm/openfilm/issues/691",
+          "claude code可以不登录账号吗"
+        ],
+        [
+          "https://github.com/openfilm/openfilm/issues/690",
+          "社区&产品使用问题反馈和功能建议"
+        ],
+        [
+          "https://github.com/openfilm/openfilm/issues/689",
+          "导出工程问题"
+        ],
+        [
+          "https://github.com/openfilm/openfilm/issues/683",
+          "导出至外置exFAT格式硬盘卡96%进度与编辑中遇到的bug。"
+        ]
+      ],
+      "testSample": [
+        "plugins/pixabay/pixabay.test.mjs",
+        "plugins/tavily/tavily.test.mjs",
+        "plugins/volcengine/volcengine.test.mjs",
+        "scripts/pr.test.mjs"
+      ],
+      "files": [
+        [
+          "packages/openfilm/src/mcp-server.mjs",
+          "c5ad918d472496ddaf8976e305554567d59af841",
+          6409
+        ],
+        [
+          "apps/desktop/src/ffmpeg-runtime.mjs",
+          "06bec6ce9ca68ff91c4e8deadf696e5302155659",
+          14236
+        ],
+        [
+          "packages/openfilm/package.json",
+          "efbc7b78b2aaf8213ba66c149a823589d2f84ab1",
+          7602
+        ],
+        [
+          "README.md",
+          "99322f952c658bad3baf9e56ee8323dd4d9d2538",
+          8117
+        ],
+        [
+          "LICENSE",
+          "084981bef79a4e43e883db9964220e717f6de9c3",
+          1078
+        ],
+        [
+          "packages/openfilm/LICENSE",
+          "084981bef79a4e43e883db9964220e717f6de9c3",
+          1078
+        ],
+        [
+          "packages/openfilm/src/actions.mjs",
+          "893ddd3c54bca3b24fb64edab023e71259a408aa",
+          21249
+        ]
+      ]
+    },
+    {
+      "repo": "synvia-corp/Open-Higgsfield",
+      "ref": "main",
+      "sha": "3a97b780d096dff6b6cd51fb0bba018dfbd0594b",
+      "date": "2026-12-15T02:27:29Z",
+      "subject": "Version 0.1.1 (#63)",
+      "url": "https://github.com/synvia-corp/Open-Higgsfield/tree/3a97b780d096dff6b6cd51fb0bba018dfbd0594b",
+      "history": [
+        [
+          "3a97b780d096dff6b6cd51fb0bba018dfbd0594b",
+          "Version 0.1.1 (#63)",
+          "2026-12-15T02:27:29Z",
+          false
+        ],
+        [
+          "9713d7ae51ad68e8842ed4891aa401ca0e9e6dbf",
+          "Merge pull request #61 from synvia-corp/sync-agent-1213",
+          "2026-12-15T02:17:23Z",
+          false
+        ],
+        [
+          "3c4f3fd93457c775d0b015fb9af31270f3fd96e7",
+          "AI Agent: translations for the new landing and attach panel",
+          "2026-12-13T08:53:04Z",
+          false
+        ],
+        [
+          "a77f1a481c983121b2e4b92d575bc7f34bfd2283",
+          "AI Video Editor in the AI Agent: free inspect_video / edit_video tools, new landing and attach panel",
+          "2026-12-13T08:51:14Z",
+          false
+        ]
+      ],
+      "releases": [
+        [
+          "v0.1.1",
+          null,
+          "2026-12-15T02:28:14Z",
+          false
+        ],
+        [
+          "v0.1.0",
+          null,
+          "2026-12-06T07:58:26Z",
+          false
+        ]
+      ],
+      "issues": [],
+      "testSample": [],
+      "files": [
+        [
+          "oh.py",
+          "04512ceba11584db314c0cdc5b705f0547c170ed",
+          50730
+        ],
+        [
+          "app.py",
+          "e4af8df6fa155f97da7be2356d3639a2e42b7aea",
+          31294
+        ],
+        [
+          "localgen/wan2gp.py",
+          "32c05b86ec3c5c6c9d59d33e87491fcd70dd85f2",
+          15082
+        ],
+        [
+          "requirements.txt",
+          "d916063284afe804fd8ca73877daf0988aa27abf",
+          100
+        ],
+        [
+          "README.md",
+          "17c2077e3dc511233123cac3244322e996bba591",
+          48081
+        ],
+        [
+          "LICENSE",
+          "c5ac491f421ada9fe0d0d3838a0141304755d133",
+          1068
+        ],
+        [
+          "localgen/worker.py",
+          "587c711f4a8783ee622d0efdaabb8dd95b582d7b",
+          1082
+        ]
+      ]
+    },
+    {
+      "repo": "ashish-frozo/OpenMontage",
+      "ref": "main",
+      "sha": "da43ad3693eba71dad610dd47d01816d48c4205c",
+      "date": "2026-11-19T03:46:41Z",
+      "subject": "feat: add creator studio and production workflows",
+      "url": "https://github.com/ashish-frozo/OpenMontage/tree/da43ad3693eba71dad610dd47d01816d48c4205c",
+      "history": [
+        [
+          "da43ad3693eba71dad610dd47d01816d48c4205c",
+          "feat: add creator studio and production workflows",
+          "2026-11-19T03:46:41Z",
+          false
+        ],
+        [
+          "2e003e65fa99a0f329478a2c1cdcf26bc481933a",
+          "docs: add updated OpenMontage Instagram link",
+          "2026-11-16T06:55:20Z",
+          false
+        ],
+        [
+          "fecb9a1e3cc23ef84de30b272059457a427f16f8",
+          "feat(video): add Pika H3 Flex hosted provider via the Pika API (#905)",
+          "2026-11-09T06:23:54Z",
+          false
+        ],
+        [
+          "356b5fa92474998c9f9a0782fd5547d05837d284",
+          "Merge pull request #906 from paulimfavarato/feat/backlot-series-grouping",
+          "2026-11-08T00:41:51Z",
+          false
+        ]
+      ],
+      "releases": [],
+      "issues": [],
+      "testSample": [
+        "tests/tools/test_video_trimmer_workspaces.py",
+        "tests/tools/test_video_understand_sampling.py",
+        "tests/trends/test_trends.py",
+        "tests/voiceover/test_local_tts.py"
+      ],
+      "files": [
+        [
+          "scripts/content_factory_mcp.py",
+          "23aefd2f5345a81ace85263bf1894f5864f68e43",
+          296
+        ],
+        [
+          "requirements-mcp.txt",
+          "117e16495de14eaff4aa35beae4083bf4a437a1a",
+          89
+        ],
+        [
+          "README.md",
+          "a4bfe9fb7e9ba9775495126196c63ec9fbbaa822",
+          44008
+        ],
+        [
+          "LICENSE",
+          "be3f7b28e564e7dd05eaf59d64adba1a4065ac0e",
+          34523
+        ],
+        [
+          "requirements.txt",
+          "7cbac3b06f75348348df17963d71bf4f75ce47f5",
+          692
+        ],
+        [
+          "content_factory/server.py",
+          "b934d2f6b988bddb784dd50bb5c7da69f816d160",
+          42118
+        ],
+        [
+          "tests/voiceover/test_local_tts.py",
+          "febac1a33a681f41469b238589fb2cad2deb213d",
+          2841
+        ]
+      ]
+    },
+    {
+      "repo": "Murkin1980/Murat-AI-serial",
+      "ref": "codex/blender-animation",
+      "sha": "63662dd504b0d433def32529f4b7786da06a8558",
+      "date": "2026-12-15T14:58:50Z",
+      "subject": "Add E01-S004 Blender draft, frame recovery tests and Arena checkpoints",
+      "url": "https://github.com/Murkin1980/Murat-AI-serial/tree/63662dd504b0d433def32529f4b7786da06a8558",
+      "branches": [
+        [
+          "codex/blender-animation",
+          "63662dd504b0d433def32529f4b7786da06a8558"
+        ],
+        [
+          "codex/trailer",
+          "647993fdb5621ff9dfef6bd02a8df2f8d010bce8"
+        ],
+        [
+          "main",
+          "59835a01184e7ae2cd130a2a4bdf4896f701f1b6"
+        ]
+      ],
+      "testSample": [
+        "blender_draft/test_resume.py"
+      ],
+      "files": [
+        [
+          "blender_draft/run.py",
+          "877600e56f3cf06ddf57aacf4f4ca9bf84792185",
+          1949
+        ],
+        [
+          "blender_draft/draft.py",
+          "0ff809da7f50a93ca6ffd82d640c868fdb80918b",
+          3470
+        ],
+        [
+          "blender_draft/test_resume.py",
+          "b599fb9f19dc5b8f6d8eb6feacd93b872f82620b",
+          915
+        ],
+        [
+          "assets/README.md",
+          "e77d0de922a11e6f2e0e29f984c2e5f170ffdf72",
+          1030
+        ],
+        [
+          "production/COMFYUI_TECHNICAL_SPEC.md",
+          "9dd37239047e39f45e89bd7c272f70bf6e01a4d4",
+          2333
+        ]
+      ]
+    },
+    {
+      "repo": "Murkin1980/murat-project-engineer",
+      "ref": "codex/character-face-cp-char-01",
+      "sha": "ebf5d0c2ac429c9929390690c482d502919840be",
+      "date": "2026-12-16T14:24:13Z",
+      "subject": "feat CP-CHAR-01.11 calibrate facial realism",
+      "url": "https://github.com/Murkin1980/murat-project-engineer/tree/ebf5d0c2ac429c9929390690c482d502919840be",
+      "branches": [
+        [
+          "agent/developer-readiness",
+          "0b1695f690bc238116edf06ba0b429f7cb0d7a25"
+        ],
+        [
+          "archive/fifo-pr-25-20261120",
+          "77930fb383bcc72e014744c46fa0c2c61b6c98c1"
+        ],
+        [
+          "archive/fifo-pr-102-20261120",
+          "089e2873ced13893d0dc7282e187811f472f7b5a"
+        ],
+        [
+          "archive/fifo-pr-120-20261120",
+          "c946e50cc03ec0e9160ec4a2b6ad07379c97cb47"
+        ],
+        [
+          "archive/pr-32-exp-19-724ea01",
+          "724ea01ccf7d83f9ed89beb600c582924767d8a6"
+        ],
+        [
+          "arena/a244d1b4-murat-project-engineer",
+          "e6fab827f5c771353d8ac9325bee8e6488db2415"
+        ],
+        [
+          "arena/aa09db6a-murat-project-engineer",
+          "d529bd64cae613e066ac19bf0d283ff2c0b62334"
+        ],
+        [
+          "arena/ab3c01d8-murat-project-engineer",
+          "170e2978520f5041e6511ce02ea06db4499fa483"
+        ],
+        [
+          "arena/be7b80bc-murat-project-engineer",
+          "d13867bd1eb4e52b5035224081af92c11f945c13"
+        ],
+        [
+          "arena/cdf0ab3a-murat-project-engineer",
+          "5c65532a55cd9b56cdbe0ab1b37d3b85ea484c60"
+        ],
+        [
+          "arena/da37d1bf-murat-project-engineer",
+          "57a0531a180f55404c507e0ec4f3db4ef1b144be"
+        ],
+        [
+          "arena/dce03808-murat-project-engineer",
+          "23a0b1ba7f069c59edb1c1bb1a4b0c54bab433df"
+        ],
+        [
+          "arena/ddd6961d-murat-project-engineer",
+          "6f1f5321f47f03410af7c6a22867cedd85e1d9df"
+        ],
+        [
+          "arena/dee34657-murat-project-engineer",
+          "464d6b8d67a31c116381b023292805ac9f7512a6"
+        ],
+        [
+          "arena/e51ab251-murat-project-engineer",
+          "537005441649ae238785a84b51b9059821110f6a"
+        ],
+        [
+          "arena/f7827bc6-murat-project-engineer",
+          "3d88564c520c5a128e70e200acf08867ecca10b1"
+        ],
+        [
+          "arena/0ed937e3-murat-project-engineer",
+          "87e0bfac78fe81e3cc3575ca8c5985829876e22f"
+        ],
+        [
+          "arena/01a0aa5d-murat-project-engineer",
+          "58834768f095493c15a8b287c1505442591bfbfc"
+        ],
+        [
+          "arena/01a0e965-murat-project-engineer",
+          "96257a6976c800add6e8b03f2a2d190a48cf1d59"
+        ],
+        [
+          "arena/01a0eb5b-murat-project-engineer",
+          "4c906804b0dd129cb8d2872597c7c3c79821f241"
+        ],
+        [
+          "arena/01a0eb33-murat-project-engineer",
+          "c1997669ac3ebaa879c2fa39b436fb038e2e9c84"
+        ],
+        [
+          "arena/01a0ebfe-murat-project-engineer",
+          "486cda39f8e615c68a93e950e0eb3932c0a1579c"
+        ],
+        [
+          "arena/01a0ec0f-murat-project-engineer",
+          "c83ccc308dfc2611af600950a58a9d75b0f904b0"
+        ],
+        [
+          "arena/01a0ec09-murat-project-engineer",
+          "c2761911e3f8ba0c535bf92d2e188383e39de5b1"
+        ],
+        [
+          "arena/01a0ec16-murat-project-engineer",
+          "d72d32190d93493bb0dca6f59bd9215083466a9f"
+        ],
+        [
+          "arena/01a0ed50-murat-project-engineer",
+          "32d83eaa5e135fb708a8b4bcd12aed3bf91ae098"
+        ],
+        [
+          "arena/01a0f0e0-murat-project-engineer",
+          "edf1fee4f64a903758b59af941da574ee52cd886"
+        ],
+        [
+          "arena/01a0f3b0-murat-project-engineer",
+          "3ee656c86309b3370c1dfe16975b5fb1aa687538"
+        ],
+        [
+          "arena/01a0f07b-murat-project-engineer",
+          "d9c4056469820a6242700023a19b9858e98f7eae"
+        ],
+        [
+          "arena/01a0f09e-murat-project-engineer",
+          "c26986c4b207bff3182ac559c8518a6fca42cc08"
+        ],
+        [
+          "arena/01a0f188-murat-project-engineer",
+          "d6e9e693970c934b2f9d3e973b9761372d506125"
+        ],
+        [
+          "arena/01a0f375-murat-project-engineer",
+          "1b515fa878b809835a344999381b4ae017bbbc44"
+        ],
+        [
+          "arena/01a0f391-murat-project-engineer",
+          "b1265e4b8fc297a3ed51219bea6c0a51ace69267"
+        ],
+        [
+          "arena/01a01b93-murat-project-engineer",
+          "167ac0230045a9c930a4c898256b0d8547b79adc"
+        ],
+        [
+          "arena/01a07d0d-murat-project-engineer",
+          "59ef7b05e3dd6411d11f376493bf361fca8c7ecc"
+        ],
+        [
+          "arena/01a07dac-murat-project-engineer",
+          "919095ce7a777fbc09779667d93897ae7687256e"
+        ],
+        [
+          "arena/01a08c4d-murat-project-engineer",
+          "0a212aaab783f6a4ec13bfd3941df45bde077a48"
+        ],
+        [
+          "arena/01a10a3e-murat-project-engineer",
+          "068b4da54a3e37e2b8ab05f0f7373268d575b6cd"
+        ],
+        [
+          "arena/01a02411-murat-project-engineer",
+          "65bcd8c2ffa932c23063b3484e32b15020783bc9"
+        ],
+        [
+          "arena/01a09748-murat-project-engineer",
+          "4383b55fe5b3b30aaccd3395f3fcfb1e948d1742"
+        ],
+        [
+          "arena/01a09769-murat-project-engineer",
+          "f1c372887677621086bd8fbb2afe0fd766b41edb"
+        ],
+        [
+          "arena/1c6d4a4f-murat-project-engineer",
+          "32c8aa01bd23f55b6c3bd185243871e7fa3f61d0"
+        ],
+        [
+          "arena/1d43d7c6-murat-project-engineer",
+          "34827c9dfc2e17e8454114f1d339c902e54f7c00"
+        ],
+        [
+          "arena/4c9d8b8c-murat-project-engineer",
+          "3f4f9ae9cabcc4bf4e3ef8483a4c092240cdcaef"
+        ],
+        [
+          "arena/4d9540dc-murat-project-engineer",
+          "34827c9dfc2e17e8454114f1d339c902e54f7c00"
+        ],
+        [
+          "arena/06f1c9e2-murat-project-engineer",
+          "e3c82522cd37d0b2d1ff480be836c8db88ed48e0"
+        ],
+        [
+          "arena/6f37b26a-murat-project-engineer",
+          "f5600c23600cd7537bcb888f73f151000e943610"
+        ],
+        [
+          "arena/13fe2dd8-murat-project-engineer",
+          "106273873f6bd74f564942b7c01431382fa70b02"
+        ],
+        [
+          "arena/19e8a6f6-murat-project-engineer",
+          "31a3679879112a3fc43f421a77bc13ed7219ab87"
+        ],
+        [
+          "arena/19fa71aa-murat-project-engineer",
+          "51b08ee0c6b5fdf9d1f44f4a8fc38948d341eb3b"
+        ],
+        [
+          "arena/75c6ba59-murat-project-engineer",
+          "378aade80163c1a3554b7706a34a30654deb4527"
+        ],
+        [
+          "arena/83ab8bb3-murat-project-engineer",
+          "f2042946eab2a3d7613daf6dc1634c33418055dd"
+        ],
+        [
+          "arena/369e6b0a-murat-project-engineer",
+          "ae6c55badd48179165ae549c9250fa92deb04854"
+        ],
+        [
+          "arena/480eb267-murat-project-engineer",
+          "d2abe9e730e16733ddae96a2cf4eeba5f8410aa2"
+        ],
+        [
+          "arena/673eac20-murat-project-engineer",
+          "e4d8018e6260289e92c929cc792a3f09d0471b21"
+        ],
+        [
+          "arena/4020ab5a-murat-project-engineer",
+          "47d676fcff337806db2326396c8a1f9339043312"
+        ],
+        [
+          "arena/9196ade0-murat-project-engineer",
+          "8721a3b7ba313c16c8a428d9a285f69fe3cf69aa"
+        ],
+        [
+          "arena/42502a3d-murat-project-engineer",
+          "6d71c3001fc243a432d2391baa131b11358722b7"
+        ],
+        [
+          "arena/2497787f-murat-project-engineer",
+          "c417bb29fb434a89c6f1a8c0eaa64ca289319250"
+        ],
+        [
+          "assets",
+          "b5d639b956ddf02e21318d6f592d8f0733704e9a"
+        ],
+        [
+          "audit/cp-mpe-stability-01-20261115",
+          "65a085e9bacf0074478bf7ccf7b378db44ef33f6"
+        ],
+        [
+          "audit/fifo-recovery-20261120",
+          "6e657824e08d543fed59d0eb830b8fe250e86a61"
+        ],
+        [
+          "codex/blender-director-local-validation",
+          "5724f1732fa7d76ac748b38bf82cbdc28c38035e"
+        ],
+        [
+          "codex/blender-director-motion-library",
+          "442716a8343a9811f4bb20feaf9b28180200fe9c"
+        ],
+        [
+          "codex/character-face-cp-char-01",
+          "ebf5d0c2ac429c9929390690c482d502919840be"
+        ],
+        [
+          "codex/cp-registry-fifo-integration",
+          "61b91059e5b70b8fba266f48b987c7d65f5ce4fd"
+        ],
+        [
+          "codex/exp13-codex-rollout-usage",
+          "6a70b9b4cef194b2d53afb4c765ca71e591b4817"
+        ],
+        [
+          "codex/exp13-pilot-t008-evidence",
+          "630f0f5675f6f5122510e2e741adf9068512eefb"
+        ],
+        [
+          "codex/exp13-router-usage-import",
+          "88d52635774de01351f3928f356a569581c5264c"
+        ],
+        [
+          "codex/exp13-telemetry-honesty",
+          "fc3083822f521d20eda79fb90decf74daf907ed0"
+        ],
+        [
+          "codex/exp18-model-artifact-resilience-policy",
+          "67612899c90e856aba4a8cf3f9d9c8ddb4435976"
+        ],
+        [
+          "codex/experiment-registration-gate",
+          "19cc135b58dd1bd9df5d524144e0e5a4a0006a2f"
+        ],
+        [
+          "codex/issue-22-experiments-registry",
+          "fef3b28ca2d63fdcaf450655e1a801fbb27552f8"
+        ],
+        [
+          "docs/cloudflare-sourcemaps-agent-awareness",
+          "c50989ca4d01b1a8b2c5f14ba252d3e319e24d90"
+        ],
+        [
+          "docs/cp09-postmerge-status-20261030",
+          "f5d53aac5dfca5a28291bb53baddbaefc73d3cc3"
+        ],
+        [
+          "docs/cp09-recovery-arena-instruction",
+          "15ac8d91f9100af658c67c3b68b1c94dc3b2f3a5"
+        ],
+        [
+          "docs/exp14-model-gateway-bakeoff",
+          "3bb14aeb774df4b20532ada8e3a5cc16fe12c962"
+        ],
+        [
+          "docs/exp29-cp08-arena-instruction",
+          "7b6d8a7b19396a5cfecbac5bd23018241ef9b8c9"
+        ],
+        [
+          "docs/exp41-deepseek-superagent-intake",
+          "21c65e73fe092e83339fc8d08fbb7fafd7c4f6f4"
+        ],
+        [
+          "docs/experiment-pr-collision-audit-20261030",
+          "047c0a492ce726f849f53ab583cc5e1e9fbc3337"
+        ],
+        [
+          "docs/experiment-registry-reconciliation-2026-10-16",
+          "1f8897adf3b5b8006bfe3289e2d87cc170abada5"
+        ],
+        [
+          "docs/self-improving-harness-intake-20261030",
+          "3a568ff404b205f35c7b8f440e024e90b0d33254"
+        ],
+        [
+          "docs/style-dna-engine-spec",
+          "2656a3dbf4207500dd31d0ab53294430e01f9138"
+        ],
+        [
+          "exp-24-ai-serial-trailer",
+          "95f7eb45b052c8efff9c13cb3e1aaed9b73afcd3"
+        ],
+        [
+          "exp-24-salamat-mebel-promo",
+          "2da8aba003381e6fe3e4a1d6daa386a1fd4e151f"
+        ],
+        [
+          "experiment/ai-search-entity-readiness",
+          "77930fb383bcc72e014744c46fa0c2c61b6c98c1"
+        ],
+        [
+          "experiment/arena-coding-quality-2026-10",
+          "fb7ba76c4d38ba6dcced4da9d7fd1c85986152b0"
+        ],
+        [
+          "experiment/content-production-cloudflare",
+          "632276a4a0a7c41212fc798e41e9482a3d746b4a"
+        ],
+        [
+          "experiment/exp-07-strix-retry-2026-09-26",
+          "1f3930b7d72de1704caba3cc7ecfaaec59fd15db"
+        ],
+        [
+          "experiment/exp-14-anyjev",
+          "f61acc84e98cd434c23a32ca42e15d1cfde3dbbe"
+        ],
+        [
+          "experiment/exp-16-minimalist-skills",
+          "4aa3b8325084eb924de340a81f61d746fd815b9d"
+        ],
+        [
+          "experiment/exp-18-pirateface-model-resilience",
+          "b163f834d389cef585b10c97dd46c36d32b7027a"
+        ],
+        [
+          "experiment/exp-19-shirman-trend-intake",
+          "724ea01ccf7d83f9ed89beb600c582924767d8a6"
+        ],
+        [
+          "experiment/exp-27-paperclip-control-plane",
+          "63923ee50b5b978eb0407ef81d2ad3eef889b9ab"
+        ],
+        [
+          "experiment/exp-27-paperclip-orchestration-patterns-v2",
+          "8984d4b550f32b73b3e21f7a388c34c11ce8e896"
+        ],
+        [
+          "experiment/exp-30-ai-process-discovery",
+          "af910cbebae466989a76407925ea3e5ac93875bf"
+        ],
+        [
+          "experiment/exp-30-crisp-diagrams",
+          "25c8c37673d17e28680c627b5d6a913c8d2e60ab"
+        ],
+        [
+          "experiment/exp-30-htmlvr-seven-minutes",
+          "da885e39a701f6fe8facc11e12d46bce361409bf"
+        ],
+        [
+          "experiment/exp-30-openmuse-component-evaluation",
+          "4a798f4ed7e47c090adc26ddcccffcddb922eb12"
+        ],
+        [
+          "experiment/harness2-self-improvement-lab",
+          "b4b2b0c65d1dfa0ee712c7cd86d12448b87f997c"
+        ]
+      ],
+      "testSample": [
+        "tests/test_triage_engine.py",
+        "tests/test_usage_from_codex_rollout.py",
+        "tests/test_usage_from_router_log.py",
+        "tests/test_usage_instrumentation.py"
+      ],
+      "files": [
+        [
+          "AGENTS.md",
+          "4fcd0b0b7b7e5e07a8b184ce6ca7e7046583d664",
+          7984
+        ],
+        [
+          "SIKOSH_KAGGLE_HANDOFF.md",
+          "01efe0317a627ce08ec886852721a33e5da09432",
+          6529
+        ],
+        [
+          "skills/blender-director/schemas/job.schema.json",
+          "2953cd86a9ae9c4eba50b8b7339b4d9aece4aa78",
+          14092
+        ],
+        [
+          "skills/blender-director/schemas/handoff.schema.json",
+          "ebfa88d2552f12a6bec1904abc05ae7938336bc1",
+          6607
+        ],
+        [
+          "skills/blender-director/scripts/assemble_video.py",
+          "f5ec41487c681314730dcdb5c7082d0e1c245bc9",
+          7698
+        ],
+        [
+          "skills/blender-director/scripts/build_test_scene.py",
+          "d8849a0a6c1b06c680d2933a29a9c067b51206e1",
+          28564
+        ],
+        [
+          "experiments/blender-director/character-face-cp-char-01/build_animation_demo.py",
+          "58126152772a467a936eeb586677810c2683dee5",
+          4134
+        ],
+        [
+          "experiments/blender-director/character-face-cp-char-01/complete_character_rig_probe.py",
+          "594af6a821c19df00bf265dc7e0ee4a821845b1a",
+          5466
+        ],
+        [
+          "experiments/blender-director/character-face-cp-char-01/build_cp0111_v2.py",
+          "46c8d761ed06d3421fc0a599813428e0eaa97bcc",
+          11081
+        ],
+        [
+          "experiments/blender-director/character-face-cp-char-01/test_mouth_close.py",
+          "d3cae24f4b7dba65554963fdc5a13145cae2f32f",
+          1223
+        ],
+        [
+          "experiments/blender-director/CP6_WAN_VACE_CAPABILITY_NOTES.md",
+          "f95a230f3fbdd738e0e42858e1dcb47ed61f1f6f",
+          5605
+        ],
+        [
+          "README.md",
+          "51701839ae327254212a3db5dcec92239baf2242",
+          2889
+        ],
+        [
+          "experiments/blender-director/character-face-cp-char-01/SMILE_ROOT_CAUSE_REPORT.md",
+          "a2d4f0ece209a2a8cff930129c565eacead27700",
+          1800
+        ],
+        [
+          "experiments/blender-director/character-face-cp-char-01/FACIAL_REALISM_VALIDATION.md",
+          "2895f9a790b1f948750279a52d46319a1767e0a0",
+          1199
+        ],
+        [
+          "experiments/blender-director/character-face-cp-char-01/CP_CHAR_01_QUALITY_GATE.md",
+          "2219df4c32cc2d5a93bcff1aa9c0ab2f2c978e25",
+          1225
+        ],
+        [
+          "experiments/blender-director/character-face-cp-char-01/LIPSYNC_VALIDATION_REPORT.md",
+          "7730078482355d3ded8249b42a33891d59ae45f2",
+          2242
+        ],
+        [
+          "experiments/blender-director/character-face-cp-char-01/build_expression_library.py",
+          "2966840f3435d631191d8fc559612bb0866ffa9d",
+          6855
+        ],
+        [
+          "experiments/blender-director/character-face-cp-char-01/build_arman_candidates.py",
+          "bdf4956863d04f1b36a504fc5cc67e930239088e",
+          4619
+        ],
+        [
+          "skills/blender-director/scripts/build_rig_demo.py",
+          "46a66b039f337b93bcca0b7f6517af0996287b0f",
+          16870
+        ],
+        [
+          "docs/governance/SCOPE-CHANGE-CONTROL.md",
+          "3dd11dbf802387075315b78b1cc4f6409362b5b4",
+          13069
+        ]
+      ]
+    },
+    {
+      "repo": "Murkin1980/AI-serial-v2",
+      "ref": "codex/pilot-scene-e01-s006",
+      "sha": "1157abe5b3ec82ff6c4cd9f3fff8cbd3388b3191",
+      "date": "2026-12-16T11:51:54Z",
+      "subject": "chore(cp5.12): include handoff package checksums",
+      "url": "https://github.com/Murkin1980/AI-serial-v2/tree/1157abe5b3ec82ff6c4cd9f3fff8cbd3388b3191",
+      "testSample": [],
+      "files": [
+        [
+          "production/pilot-preproduction/BLENDER_PRODUCTION_JOBS.json",
+          "8be69c480f2d92b15047403f19a4ab6f144b3c4c",
+          16893
+        ],
+        [
+          "production/pilot-preproduction/GEMINI_TASKS_E01_S006.json",
+          "edd5a2665fdeae7ce2e17ccb73137077fcb3fe86",
+          9955
+        ],
+        [
+          "production/pilot-preproduction/PILOT_DIRECTOR_SHOT_LIST.json",
+          "9ee8aa9e01dc8a8eb2e861d781e50edddff93756",
+          87597
+        ],
+        [
+          "production/pilot-preproduction/VIDEO_GENERATION_JOBS.json",
+          "5194b9ba39ec983ba8c36e0516df8c39480ee2d3",
+          9647
+        ],
+        [
+          "production/pilot-preproduction/blender_scene/build_e01_s006_control.py",
+          "0b48759c50c13feccf2ee29992a1ccf07d8279f8",
+          8163
+        ],
+        [
+          "production/pilot-preproduction/results/E01-S006-BLENDER-PREVIEW/E01-S006-KAGGLE-HANDOFF.md",
+          "d0c607ecb4fff517eb0ebce934c932f9101b0646",
+          603
+        ],
+        [
+          "production/pilot-preproduction/results/E01-S006-BLENDER-PREVIEW/control-frames/poses/pose_000240.json",
+          "316db0109fa3c23e1a25997cf63f4a96fccaebfa",
+          2945
+        ],
+        [
+          "production/pilot-preproduction/results/E01-S006-BLENDER-PREVIEW/control-frames/rig_manifest.json",
+          "6ec5ccfce10c3f0d1c0766d43c8a804456ef884f",
+          4232
+        ],
+        [
+          "production/pilot-preproduction/blender_scene/E01-S006-control-job.json",
+          "534aef1d60a606db8220b6883e53936b199a9c9c",
+          1784
+        ],
+        [
+          "production/pilot-preproduction/results/E01-S006-control-frames-v2/control_maps.json",
+          "dce3dcaee203ff2bd8b916b5c76ba1412153d98f",
+          527
+        ],
+        [
+          "production/pilot-preproduction/results/E01-S006-control-frames-v2/poses/pose_000240.json",
+          "316db0109fa3c23e1a25997cf63f4a96fccaebfa",
+          2945
+        ],
+        [
+          "episodes/01_SEVEN_MINUTES/TEASER_SCENE_SHEETS.md",
+          "fd049ca5faafc31203cde607fbdb17bd6b17789b",
+          20959
+        ],
+        [
+          "production/pilot-preproduction/results/E01-S006-BLENDER-PREVIEW/E01-S006-VALIDATION-REPORT.md",
+          "79b3769347a569d74a6e94ce88d90f61d97cf9bb",
+          2541
+        ],
+        [
+          "production/pilot-preproduction/results/E01-S006-control-frames-v2/frames/rgb/frame_000240.png",
+          "cf2b8097f6af8402453758bf811225d01df04341"
+        ],
+        [
+          "production/pilot-preproduction/results/E01-S006-control-frames-v2/frames/depth/frame_000240.exr",
+          "659af8af09351b8527a206e89c53db69a9deb701"
+        ],
+        [
+          "production/pilot-preproduction/results/E01-S006-control-frames-v2/frames/normal/frame_000240.exr",
+          "626dfd087330de3ca53c8ad65c68a12c4ae48a53"
+        ]
+      ]
+    },
+    {
+      "repo": "Wan-Video/Wan2.1",
+      "ref": "main",
+      "sha": "9737cba9c1c3c4d04b33fcad41c111989865d315",
+      "date": "2026-03-05T09:38:07Z",
+      "subject": "Update README with community projects using Wan2.1 (#582)",
+      "url": "https://github.com/Wan-Video/Wan2.1/tree/9737cba9c1c3c4d04b33fcad41c111989865d315",
+      "testSample": [],
+      "files": [
+        [
+          "LICENSE.txt",
+          "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+          11357
+        ],
+        [
+          "README.md",
+          "b7300c98605447b2d9f268fd36d033b7d105ceae",
+          42867
+        ],
+        [
+          "wan/vace.py",
+          "8a4f744257c20188e58a46e0b3274304cc80f2d5",
+          32116
+        ]
+      ]
+    },
+    {
+      "repo": "ali-vilab/VACE",
+      "ref": "main",
+      "sha": "48eb44f1c4be87cc65a98bff985a26976841e9f3",
+      "date": "2025-10-17T05:46:57Z",
+      "subject": "Update README.md",
+      "url": "https://github.com/ali-vilab/VACE/tree/48eb44f1c4be87cc65a98bff985a26976841e9f3",
+      "testSample": [],
+      "files": [
+        [
+          "LICENSE.txt",
+          "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+          11357
+        ],
+        [
+          "vace/vace_pipeline.py",
+          "aca4a2c2cb6368d19cd4a2255e17f29e476f88e4",
+          2017
+        ],
+        [
+          "README.md",
+          "0da89e00e6018b53e22aa1a9c5ed5fcd93feb5aa",
+          12750
+        ]
+      ]
+    },
+    {
+      "repo": "DanielSWolf/rhubarb-lip-sync",
+      "ref": "master",
+      "sha": "9b9573cd21b253c9ba58739bbd1aa0b50b991bff",
+      "date": "2025-03-29T14:19:27Z",
+      "subject": "Version 1.14.0",
+      "url": "https://github.com/DanielSWolf/rhubarb-lip-sync/tree/9b9573cd21b253c9ba58739bbd1aa0b50b991bff",
+      "testSample": [],
+      "files": [
+        [
+          "LICENSE.md",
+          "7df0e0ae0d4da971909c3774410b1ee80685f891",
+          27808
+        ],
+        [
+          "README.adoc",
+          "e2bf071c78ebeb9127018ba127a54b87ff1baccd",
+          23164
+        ]
+      ]
+    }
+  ]
+}

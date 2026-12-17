@@ -1,0 +1,13 @@
+PASS 12 snapshots, 41+1 unique names, 42 JSON Schema meta-checks, 5 schema examples, 20 mapping rows. Static only.
+depth.bin:  OpenEXR image data, version 2, storage: scanline, compression: zip, dataWindow: (0 0)-(831 479), displayWindow: (0 0)-(831 479), lineOrder: increasing y
+normal.bin: OpenEXR image data, version 2, storage: scanline, compression: zip, dataWindow: (0 0)-(831 479), displayWindow: (0 0)-(831 479), lineOrder: increasing y
+rgb.bin:    PNG image data, 832 x 480, 8-bit/color RGB, non-interlaced
+[STREAM]
+width=832
+height=480
+duration=15.000000
+nb_frames=240
+[/STREAM]
+cf2b8097f6af8402453758bf811225d01df04341
+659af8af09351b8527a206e89c53db69a9deb701
+626dfd087330de3ca53c8ad65c68a12c4ae48a53

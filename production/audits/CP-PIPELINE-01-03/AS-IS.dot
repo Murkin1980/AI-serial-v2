@@ -1,0 +1,14 @@
+digraph G {
+graph [bgcolor="#f3f6fa",pad=.25,ranksep=.27,nodesep=.25]
+node [shape=box style="rounded,filled" color="#d6e2ef" fillcolor="white" fontname="DejaVu Sans" fontsize=12 margin=".2,.12"]
+edge [color="#426584" arrowsize=.7]
+a[label="AI-serial-v2   /   Канон и планы"]
+b[label="E01-S006   /   480 кадров"]
+c[label="Gemini\nJSON заданий"]
+d[label="Blender Director\nRGB · EXR · Pose"]
+e[label="Wan / VACE · Kaggle\nДопуск не подтверждён" fillcolor="#ffead5"]
+f[label="MPFB · Rigify\nПроверка лица"]
+g[label="FFmpeg\nЧерновая сборка"]
+h[label="Kaggle v2 · Wan T2V\n7 тестовых MP4" fillcolor="#cdeee8"]
+a->b;b->{c d};d->e[style=dashed];c->e[style=dashed];f->g;{rank=same;c;d;f};{rank=same;e;g;h}
+}

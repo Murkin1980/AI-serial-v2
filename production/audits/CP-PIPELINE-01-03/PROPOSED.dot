@@ -1,0 +1,13 @@
+digraph G {
+graph [bgcolor="#f3f6fa",pad=.25,ranksep=.24,nodesep=.23]
+node [shape=box style="rounded,filled" color="#d6e2ef" fillcolor="white" fontname="DejaVu Sans" fontsize=12 margin=".2,.1"]
+edge [color="#426584" arrowsize=.7 fontname="DejaVu Sans" fontsize=10]
+a[label="Сценарий → планы → эталоны"]
+b[label="Задание сегмента · ID + SHA"]
+c[label="Blender Director\nRGB · Depth · Pose"]
+d[label="Простой план\nРеференс"]
+e[label="Разрешённый генератор\nWan / VACE или другой" fillcolor="#ffead5"]
+f[label="Голос и губы → независимая проверка"]
+g[label="Принятые клипы → FFmpeg → мастер" fillcolor="#cdeee8"]
+a->b;b->{c d};{c d}->e;e->f;f->g;f->b[label="  только брак" color="#c0553d" constraint=false]
+}
