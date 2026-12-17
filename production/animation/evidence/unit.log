@@ -1,0 +1,9 @@
+test_camera_library_contains_all_requested_presets (__main__.MotionCameraRigTests.test_camera_library_contains_all_requested_presets) ... ok
+test_invalid_parameters_fail_closed (__main__.MotionCameraRigTests.test_invalid_parameters_fail_closed) ... ok
+test_motion_library_contains_all_requested_names (__main__.MotionCameraRigTests.test_motion_library_contains_all_requested_names) ... ok
+test_sequence_frames_are_ordered_and_parameterized (__main__.MotionCameraRigTests.test_sequence_frames_are_ordered_and_parameterized) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.001s
+
+OK

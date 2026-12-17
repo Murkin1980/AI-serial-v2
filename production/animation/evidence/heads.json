@@ -1,0 +1,266 @@
+{
+  "heads": [
+    {
+      "repo_full_name": "Murkin1980/AI-serial-v2",
+      "branch": "feature/ai-serial-studio-scaffold",
+      "sha": "bbe1b57d938f3b21c3e7602efc9f63a272a10276",
+      "n": 71,
+      "truncated": false,
+      "paths": []
+    },
+    {
+      "repo_full_name": "Murkin1980/AI-serial-v2",
+      "branch": "arena/0e41102b-ai-serial-v2",
+      "sha": "e99ce61fa459ee4fec01d87031b657f22bb55c37",
+      "n": 166,
+      "truncated": false,
+      "paths": []
+    },
+    {
+      "repo_full_name": "Murkin1980/AI-serial-v2",
+      "branch": "feat/studio-portal-mvp",
+      "sha": "9388364e0ae579116481e06eb30a1d0ff42d478a",
+      "n": 135,
+      "truncated": false,
+      "paths": []
+    },
+    {
+      "repo_full_name": "Murkin1980/AI-serial-v2",
+      "branch": "docs/google-flow-production-guide-20261113",
+      "sha": "b4fef1178850acd534cac4d37d4533271feabacb",
+      "n": 119,
+      "truncated": false,
+      "paths": []
+    },
+    {
+      "repo_full_name": "Murkin1980/AI-serial-v2",
+      "branch": "main",
+      "sha": "352f2ce81303f54220692ade1e8e3b42beb5707f",
+      "n": 152,
+      "truncated": false,
+      "paths": []
+    },
+    {
+      "repo_full_name": "Murkin1980/AI-serial-v2",
+      "branch": "codex/pilot-scene-e01-s006",
+      "sha": "1157abe5b3ec82ff6c4cd9f3fff8cbd3388b3191",
+      "n": 267,
+      "truncated": false,
+      "paths": [
+        "production/pilot-preproduction/results/E01-S006-BLENDER-PREVIEW/E01-S006-KAGGLE-HANDOFF.md",
+        "production/pilot-preproduction/results/E01-S006-BLENDER-PREVIEW/control-frames/E01-S006-provisional-control.blend",
+        "production/pilot-preproduction/results/E01-S006-KAGGLE-HANDOFF.md",
+        "production/pilot-preproduction/results/E01-S006-control-frames-v2/E01-S006-provisional-control.blend",
+        "production/pilot-preproduction/results/E01-S006-control-frames/E01-S006-provisional-control.blend"
+      ]
+    },
+    {
+      "repo_full_name": "Murkin1980/murat-project-engineer",
+      "branch": "main",
+      "sha": "3c456b2a97d45237542ec766c12e22e50a2c45ac",
+      "n": 1108,
+      "truncated": false,
+      "paths": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "repo_full_name": "Murkin1980/murat-project-engineer",
+      "branch": "codex/blender-director-local-validation",
+      "sha": "5724f1732fa7d76ac748b38bf82cbdc28c38035e",
+      "n": 1167,
+      "truncated": false,
+      "paths": [
+        "AGENTS.md",
+        "SIKOSH_KAGGLE_HANDOFF.md",
+        "experiments/blender-director/CP6_WAN_VACE_CAPABILITY_NOTES.md",
+        "skills/blender-director/docs/SIKOSH_KAGGLE_HANDOFF.md",
+        "skills/blender-director/docs/checkpoints/CP6_WAN_VACE_CAPABILITY_NOTES.md"
+      ]
+    },
+    {
+      "repo_full_name": "Murkin1980/murat-project-engineer",
+      "branch": "codex/blender-director-motion-library",
+      "sha": "442716a8343a9811f4bb20feaf9b28180200fe9c",
+      "n": 1182,
+      "truncated": false,
+      "paths": [
+        "AGENTS.md",
+        "SIKOSH_KAGGLE_HANDOFF.md",
+        "experiments/blender-director/CP6_WAN_VACE_CAPABILITY_NOTES.md",
+        "skills/blender-director/docs/SIKOSH_KAGGLE_HANDOFF.md",
+        "skills/blender-director/docs/checkpoints/CP6_WAN_VACE_CAPABILITY_NOTES.md",
+        "skills/blender-director/scripts/build_rig_demo.py",
+        "skills/blender-director/scripts/motion_library.py"
+      ]
+    },
+    {
+      "repo_full_name": "Murkin1980/murat-project-engineer",
+      "branch": "codex/character-face-cp-char-01",
+      "sha": "ebf5d0c2ac429c9929390690c482d502919840be",
+      "n": 1225,
+      "truncated": false,
+      "paths": [
+        "AGENTS.md",
+        "SIKOSH_KAGGLE_HANDOFF.md",
+        "experiments/blender-director/CP6_WAN_VACE_CAPABILITY_NOTES.md",
+        "experiments/blender-director/character-face-cp-char-01/build_cp0111_v2.py",
+        "experiments/blender-director/character-face-cp-char-01/compose_cp0111_sheets.ps1",
+        "skills/blender-director/docs/SIKOSH_KAGGLE_HANDOFF.md",
+        "skills/blender-director/docs/checkpoints/CP6_WAN_VACE_CAPABILITY_NOTES.md",
+        "skills/blender-director/scripts/build_rig_demo.py",
+        "skills/blender-director/scripts/motion_library.py"
+      ]
+    },
+    {
+      "repo_full_name": "Murkin1980/murat-project-engineer",
+      "branch": "exp-24-ai-serial-trailer",
+      "sha": "95f7eb45b052c8efff9c13cb3e1aaed9b73afcd3",
+      "n": 669,
+      "truncated": false,
+      "paths": [
+        "AGENTS.md"
+      ]
+    }
+  ],
+  "characterTree": [
+    {
+      "path": "AGENTS.md",
+      "sha": "4fcd0b0b7b7e5e07a8b184ce6ca7e7046583d664"
+    },
+    {
+      "path": "SIKOSH_KAGGLE_HANDOFF.md",
+      "sha": "01efe0317a627ce08ec886852721a33e5da09432"
+    },
+    {
+      "path": "experiments/blender-director/CP6_WAN_VACE_CAPABILITY_NOTES.md",
+      "sha": "f95a230f3fbdd738e0e42858e1dcb47ed61f1f6f"
+    },
+    {
+      "path": "experiments/blender-director/character-face-cp-char-01/ARMAN_CANDIDATES_SPEC.md",
+      "sha": "cfccda94935d58e078df36983af0e668a5c105e7"
+    },
+    {
+      "path": "experiments/blender-director/character-face-cp-char-01/CP_CHAR_01_QUALITY_GATE.md",
+      "sha": "2219df4c32cc2d5a93bcff1aa9c0ab2f2c978e25"
+    },
+    {
+      "path": "experiments/blender-director/character-face-cp-char-01/CP_CHAR_01_SOURCE_AUDIT.md",
+      "sha": "8fc317470d5ad7d97280b577fdb292a7b76bcae7"
+    },
+    {
+      "path": "experiments/blender-director/character-face-cp-char-01/CP_CHAR_02_BODY_HANDOFF.md",
+      "sha": "6d51593c28e853d519af79a76660036815d40966"
+    },
+    {
+      "path": "experiments/blender-director/character-face-cp-char-01/EXPRESSION_LIBRARY_VALIDATION.md",
+      "sha": "4cde6ccd78e5c1bb61f3e7d28160dd0260614122"
+    },
+    {
+      "path": "experiments/blender-director/character-face-cp-char-01/FACE_CAPABILITY_MATRIX.md",
+      "sha": "2aa49e8097fa387797b50e6fcb1de2638e6e8c70"
+    },
+    {
+      "path": "experiments/blender-director/character-face-cp-char-01/FACE_VALIDATION_REPORT.md",
+      "sha": "ec5bed1340e12d41a7cc1cd436a76e37b672edd2"
+    },
+    {
+      "path": "experiments/blender-director/character-face-cp-char-01/FACIAL_REALISM_VALIDATION.md",
+      "sha": "2895f9a790b1f948750279a52d46319a1767e0a0"
+    },
+    {
+      "path": "experiments/blender-director/character-face-cp-char-01/LIPSYNC_VALIDATION_REPORT.md",
+      "sha": "7730078482355d3ded8249b42a33891d59ae45f2"
+    },
+    {
+      "path": "experiments/blender-director/character-face-cp-char-01/REUSABLE_CHARACTER_TEMPLATE.md",
+      "sha": "00de3513a0745fe271b209c887b11e2c26ed0e9f"
+    },
+    {
+      "path": "experiments/blender-director/character-face-cp-char-01/SMILE_ROOT_CAUSE_REPORT.md",
+      "sha": "a2d4f0ece209a2a8cff930129c565eacead27700"
+    },
+    {
+      "path": "experiments/blender-director/character-face-cp-char-01/THIRD_PARTY_LICENSES.md",
+      "sha": "2efdcce6e4f07b9328b7eee0713912c402fb05be"
+    },
+    {
+      "path": "experiments/blender-director/character-face-cp-char-01/build_animation_demo.py",
+      "sha": "58126152772a467a936eeb586677810c2683dee5"
+    },
+    {
+      "path": "experiments/blender-director/character-face-cp-char-01/build_arman_candidates.py",
+      "sha": "bdf4956863d04f1b36a504fc5cc67e930239088e"
+    },
+    {
+      "path": "experiments/blender-director/character-face-cp-char-01/build_cp0111_v2.py",
+      "sha": "46c8d761ed06d3421fc0a599813428e0eaa97bcc"
+    },
+    {
+      "path": "experiments/blender-director/character-face-cp-char-01/build_expression_library.py",
+      "sha": "2966840f3435d631191d8fc559612bb0866ffa9d"
+    },
+    {
+      "path": "experiments/blender-director/character-face-cp-char-01/complete_character_rig_probe.py",
+      "sha": "594af6a821c19df00bf265dc7e0ee4a821845b1a"
+    },
+    {
+      "path": "experiments/blender-director/character-face-cp-char-01/compose_animation_controls.ps1",
+      "sha": "b841a8390bb0a8a1044a11e085d60ee757014421"
+    },
+    {
+      "path": "experiments/blender-director/character-face-cp-char-01/compose_arman_comparison.ps1",
+      "sha": "ee1a305dfa42da93a1dcd02abc83368fef87bc74"
+    },
+    {
+      "path": "experiments/blender-director/character-face-cp-char-01/compose_cp0111_sheets.ps1",
+      "sha": "8455a0c1d4a442c5ed553e40406f17559466ff99"
+    },
+    {
+      "path": "experiments/blender-director/character-face-cp-char-01/face_capability_probe.py",
+      "sha": "b1d9996aa037512f8e1e58a2f88882d622a82368"
+    },
+    {
+      "path": "experiments/blender-director/character-face-cp-char-01/render_expression_quality_grid.py",
+      "sha": "bbbd0b44245daa3789af4dc44bdb35413222fb5f"
+    },
+    {
+      "path": "experiments/blender-director/character-face-cp-char-01/repair_expression_frame.py",
+      "sha": "18e45e8bb6bccf17839641844f4372aabc859728"
+    },
+    {
+      "path": "experiments/blender-director/character-face-cp-char-01/test_mouth_close.py",
+      "sha": "d3cae24f4b7dba65554963fdc5a13145cae2f32f"
+    },
+    {
+      "path": "skills/blender-director/SKILL.md",
+      "sha": "25a7483de6b333c962b73e862f028c8d553ec5f6"
+    },
+    {
+      "path": "skills/blender-director/scripts/build_rig_demo.py",
+      "sha": "46a66b039f337b93bcca0b7f6517af0996287b0f"
+    },
+    {
+      "path": "skills/blender-director/scripts/motion_library.py",
+      "sha": "4f43d49f21ba8481e981cbf11e1094a1b981623d"
+    }
+  ],
+  "motionTree": [
+    {
+      "path": "skills/blender-director/scripts/build_rig_demo.py",
+      "sha": "46a66b039f337b93bcca0b7f6517af0996287b0f"
+    },
+    {
+      "path": "skills/blender-director/scripts/camera_library.py",
+      "sha": "9de92c04f9c4a8a5b0714b810629f59179f8bf9b"
+    },
+    {
+      "path": "skills/blender-director/scripts/motion_library.py",
+      "sha": "4f43d49f21ba8481e981cbf11e1094a1b981623d"
+    },
+    {
+      "path": "skills/blender-director/tests/test_motion_camera_rig.py",
+      "sha": "7cf58feb5acce6b9d7806263ba73de0d0beb215e"
+    }
+  ]
+}
