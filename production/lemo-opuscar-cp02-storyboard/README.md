@@ -1,10 +1,15 @@
 # AI SERIAL — CP-LEMO-02 STORYBOARD
 
-**Status:** STORYBOARD / CANONICAL VISUAL DEVELOPMENT ONLY  
-**MPE disposition:** EXTEND_EXISTING  
-**Branch:** `experiment/lemo-opuscar-cp01`  
-**Episode:** E01 «Семь минут»  
-**Coverage:** first 30 seconds, E01-S001–E01-S006  
+**Status:** STORYBOARD / CANONICAL VISUAL DEVELOPMENT ONLY
+
+**MPE disposition:** EXTEND_EXISTING
+
+**Branch:** `experiment/lemo-opuscar-cp01`
+
+**Episode:** E01 «Семь минут»
+
+**Coverage:** first 30 seconds, E01-S001–E01-S006
+
 **Animation:** deliberately not started; owner approval required first
 
 This package extends the existing AI Serial production line. It does not create
