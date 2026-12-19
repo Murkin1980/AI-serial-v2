@@ -1,0 +1,32 @@
+{
+  "checkpoint": "CP-HISTORICAL-01B",
+  "status": "PARTIAL / OWNER APPROVAL REQUIRED",
+  "date": "2000-12-31",
+  "source_registry": "VISUAL_SOURCE_REGISTRY.csv",
+  "downloaded_source_images": 26,
+  "derived_map_images": 2,
+  "contact_sheets": "visual_library/contact_sheets",
+  "classifications": {
+    "A": "confirmed target-period source",
+    "B": "reliable close-period source",
+    "C": "indirect or secondary evidence",
+    "D": "modern comparison or model listing",
+    "E": "artistic reconstruction; none added"
+  },
+  "leading_bridge_candidate": {
+    "corridor": "Republic Avenue / Baraev / Tashenov, old standard Ishim crossing",
+    "confidence": "provisional",
+    "locked": false
+  },
+  "continuity_issue": {
+    "call": "08:09 Almaty",
+    "newsroom": "08:17",
+    "status": "OPEN — OWNER/SCREENPLAY CHECK REQUIRED"
+  },
+  "blocked_or_unverified": [
+    "Exact 31.12.2000 bridge photograph and lane geometry",
+    "Reusable 1997–2001 city topographic map",
+    "Video source and licence behind the 1999 thumbnail",
+    "Reuse licences for most publisher-hosted images"
+  ]
+}
