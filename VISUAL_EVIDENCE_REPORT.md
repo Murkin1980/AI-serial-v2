@@ -15,8 +15,8 @@ This is not yet a complete 30–50 image Astana archive or a proof that the acci
 
 | Group | Files | Current status |
 |---|---:|---|
-| Astana | 7 | Real images; dates range from 1999 to later/uncertain; one video still is marked unverified |
-| Almaty | 3 | Real close-period images from approximately 1995–1996 |
+| Astana | 6 | Real images; dates range from 1999 to later/uncertain; one video still is marked unverified |
+| Almaty | 4 | Real close-period images from 1995–1999 |
 | Government | 2 | First-residence evidence and 1998 archival planning photograph |
 | Bridge | 2 | Older Ishim bridge and historic pedestrian bridge; indirect for 2000 |
 | Television | 2 | Real TV control-room and 1996 interview still |
