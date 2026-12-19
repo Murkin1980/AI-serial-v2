@@ -1,0 +1,22 @@
+# Historical accuracy checklist — CP-HISTORICAL-01
+
+- [x] Date locked to 31 December 2000, Sunday.
+- [x] City naming checked: Astana, not Nur-Sultan.
+- [x] Modern Akorda excluded from 2000.
+- [x] First presidential residence identified as the right-bank 1997–2004 residence.
+- [x] Modern Karotkel bridge excluded as anachronistic.
+- [x] Old bridge corridor identified as provisional lead.
+- [x] Scene times preserved without self-directed plot rewrite.
+- [x] Time-zone/DST issue identified.
+- [x] Pre-dawn lighting warning recorded.
+- [x] Existing character and bedroom masters treated as controls, not re-created.
+- [ ] Exact historical bridge footprint independently proven.
+- [ ] Exact current coordinates derived from historical footprint.
+- [ ] Period road geometry and signals proven.
+- [ ] Exact state-TV building proven.
+- [ ] Vehicle models and Kazakhstan availability proven.
+- [ ] 2000 plate format proven from period source.
+- [ ] Phone/CRT/fax models proven locally available.
+- [ ] Archival image licenses cleared.
+- [ ] Owner approves provisional location.
+- [ ] JPG reference contact sheets populated with licensed/allowed imagery.
