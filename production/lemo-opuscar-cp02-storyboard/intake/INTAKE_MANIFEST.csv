@@ -1,0 +1,14 @@
+shot,scene,filename,status,required_references
+SH01,E01-S001,SH01.png,missing,ENV-01;aide;driver;Mercedes;folder
+SH02,E01-S001,SH02.png,missing,SH01;aide;driver;Mercedes interior;folder;phone
+SH03,E01-S001,SH03.png,missing,SH02;aide;driver;phone;folder;watch;mirror
+SH04,E01-S002,SH04.png,missing,ENV-02;black Mercedes;white Lada;second sedan;daughter
+SH05,E01-S002,SH05.png,missing,SH02;aide;watch;folder;wet traffic bokeh
+SH06,E01-S003,SH06.png,missing,ENV-03;TV senior editor;courier;envelope
+SH07,E01-S003,SH07.png,missing,SH06;envelope;stamp ОТКРЫТЬ В 11:45;desk phone
+SH08,E01-S004,SH08.png,missing,SH06;TV cleaner;SH07 envelope;cloth;paper stack
+SH09,E01-S004,SH09.png,missing,SH08;TV cleaner;SH07 envelope;floor;neighbor desk
+SH10,E01-S005,SH10.png,missing,ENV-03;young producer;SH07 envelope;clock
+SH11,E01-S005,SH11.png,missing,SH10;young producer;document;phone;door
+SH12,E01-S006,SH12.png,reference,ENV-04;Arman master;existing control frames
+SH13,E01-S006,SH13.png,reference,ENV-04;Arman master;existing control frames
