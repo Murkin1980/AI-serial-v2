@@ -1,0 +1,684 @@
+{
+  "blender": "4.3.2",
+  "results": [
+    {
+      "blend": "01_soviet_five_storey.blend",
+      "dimensions_xyz_m": [
+        24.5,
+        10.5,
+        15.25
+      ],
+      "glb": "01_soviet_five_storey.glb",
+      "materials": [
+        "#243748",
+        "#243748.001",
+        "#65625d",
+        "#6c6b67",
+        "concrete"
+      ],
+      "mesh_objects": 5,
+      "meshes_with_uv": 0,
+      "normals": {
+        "corner_normal_count": 1908,
+        "finite_unit_vectors": true
+      },
+      "pbr": [
+        {
+          "metallic": 0.0,
+          "name": "concrete",
+          "roughness": 0.8600000143051147
+        },
+        {
+          "metallic": 0.0,
+          "name": "#243748",
+          "roughness": 0.3400000035762787
+        },
+        {
+          "metallic": 0.0,
+          "name": "#243748.001",
+          "roughness": 0.3400000035762787
+        },
+        {
+          "metallic": 0.0,
+          "name": "#6c6b67",
+          "roughness": 0.8999999761581421
+        },
+        {
+          "metallic": 0.0,
+          "name": "#65625d",
+          "roughness": 0.8999999761581421
+        }
+      ],
+      "topology": [
+        {
+          "edges_after_weld": 18,
+          "name": "body",
+          "non_manifold_edges_after_weld": 0,
+          "polygons": 12,
+          "raw_edges": 30,
+          "vertices_after_weld": 8
+        },
+        {
+          "edges_after_weld": 630,
+          "name": "front_windows",
+          "non_manifold_edges_after_weld": 0,
+          "polygons": 420,
+          "raw_edges": 1050,
+          "vertices_after_weld": 280
+        },
+        {
+          "edges_after_weld": 270,
+          "name": "side_windows",
+          "non_manifold_edges_after_weld": 0,
+          "polygons": 180,
+          "raw_edges": 450,
+          "vertices_after_weld": 120
+        },
+        {
+          "edges_after_weld": 18,
+          "name": "roof",
+          "non_manifold_edges_after_weld": 0,
+          "polygons": 12,
+          "raw_edges": 30,
+          "vertices_after_weld": 8
+        },
+        {
+          "edges_after_weld": 18,
+          "name": "base",
+          "non_manifold_edges_after_weld": 0,
+          "polygons": 12,
+          "raw_edges": 30,
+          "vertices_after_weld": 8
+        }
+      ]
+    },
+    {
+      "blend": "02_astana_bus_stop_2000.blend",
+      "dimensions_xyz_m": [
+        4.800000190734863,
+        2.0,
+        2.7100000381469727
+      ],
+      "glb": "02_astana_bus_stop_2000.glb",
+      "materials": [
+        "#173a48",
+        "#315a57",
+        "#343a3a",
+        "#4b5554",
+        "#76543a",
+        "#87a19a"
+      ],
+      "mesh_objects": 6,
+      "meshes_with_uv": 0,
+      "normals": {
+        "corner_normal_count": 360,
+        "finite_unit_vectors": true
+      },
+      "pbr": [
+        {
+          "metallic": 0.6499999761581421,
+          "name": "#4b5554",
+          "roughness": 0.41999998688697815
+        },
+        {
+          "metallic": 0.0,
+          "name": "#315a57",
+          "roughness": 0.5600000023841858
+        },
+        {
+          "metallic": 0.0,
+          "name": "#87a19a",
+          "roughness": 0.7200000286102295
+        },
+        {
+          "metallic": 0.0,
+          "name": "#76543a",
+          "roughness": 0.699999988079071
+        },
+        {
+          "metallic": 0.44999998807907104,
+          "name": "#343a3a",
+          "roughness": 0.5
+        },
+        {
+          "metallic": 0.0,
+          "name": "#173a48",
+          "roughness": 0.4000000059604645
+        }
+      ],
+      "topology": [
+        {
+          "edges_after_weld": 72,
+          "name": "posts",
+          "non_manifold_edges_after_weld": 0,
+          "polygons": 48,
+          "raw_edges": 120,
+          "vertices_after_weld": 32
+        },
+        {
+          "edges_after_weld": 18,
+          "name": "roof",
+          "non_manifold_edges_after_weld": 0,
+          "polygons": 12,
+          "raw_edges": 30,
+          "vertices_after_weld": 8
+        },
+        {
+          "edges_after_weld": 18,
+          "name": "back_panel",
+          "non_manifold_edges_after_weld": 0,
+          "polygons": 12,
+          "raw_edges": 30,
+          "vertices_after_weld": 8
+        },
+        {
+          "edges_after_weld": 18,
+          "name": "bench_seat",
+          "non_manifold_edges_after_weld": 0,
+          "polygons": 12,
+          "raw_edges": 30,
+          "vertices_after_weld": 8
+        },
+        {
+          "edges_after_weld": 36,
+          "name": "bench_supports",
+          "non_manifold_edges_after_weld": 0,
+          "polygons": 24,
+          "raw_edges": 60,
+          "vertices_after_weld": 16
+        },
+        {
+          "edges_after_weld": 18,
+          "name": "sign",
+          "non_manifold_edges_after_weld": 0,
+          "polygons": 12,
+          "raw_edges": 30,
+          "vertices_after_weld": 8
+        }
+      ]
+    },
+    {
+      "blend": "03_street_lamp_2000.blend",
+      "dimensions_xyz_m": [
+        1.8949999660253525,
+        0.47999998927116394,
+        7.0
+      ],
+      "glb": "03_street_lamp_2000.glb",
+      "materials": [
+        "#303432",
+        "#4c514f",
+        "#4c514f.001",
+        "#b8b6aa",
+        "#f2e9cc"
+      ],
+      "mesh_objects": 5,
+      "meshes_with_uv": 0,
+      "normals": {
+        "corner_normal_count": 900,
+        "finite_unit_vectors": true
+      },
+      "pbr": [
+        {
+          "metallic": 0.7200000286102295,
+          "name": "#4c514f",
+          "roughness": 0.3799999952316284
+        },
+        {
+          "metallic": 0.550000011920929,
+          "name": "#303432",
+          "roughness": 0.550000011920929
+        },
+        {
+          "metallic": 0.7200000286102295,
+          "name": "#4c514f.001",
+          "roughness": 0.3799999952316284
+        },
+        {
+          "metallic": 0.0,
+          "name": "#b8b6aa",
+          "roughness": 0.41999998688697815
+        },
+        {
+          "metallic": 0.0,
+          "name": "#f2e9cc",
+          "roughness": 0.2800000011920929
+        }
+      ],
+      "topology": [
+        {
+          "edges_after_weld": 138,
+          "name": "pole",
+          "non_manifold_edges_after_weld": 0,
+          "polygons": 92,
+          "raw_edges": 210,
+          "vertices_after_weld": 48
+        },
+        {
+          "edges_after_weld": 138,
+          "name": "base",
+          "non_manifold_edges_after_weld": 0,
+          "polygons": 92,
+          "raw_edges": 210,
+          "vertices_after_weld": 48
+        },
+        {
+          "edges_after_weld": 138,
+          "name": "arm",
+          "non_manifold_edges_after_weld": 0,
+          "polygons": 92,
+          "raw_edges": 222,
+          "vertices_after_weld": 48
+        },
+        {
+          "edges_after_weld": 18,
+          "name": "head",
+          "non_manifold_edges_after_weld": 0,
+          "polygons": 12,
+          "raw_edges": 30,
+          "vertices_after_weld": 8
+        },
+        {
+          "edges_after_weld": 18,
+          "name": "lamp",
+          "non_manifold_edges_after_weld": 0,
+          "polygons": 12,
+          "raw_edges": 30,
+          "vertices_after_weld": 8
+        }
+      ]
+    },
+    {
+      "blend": "04_crt_television.blend",
+      "dimensions_xyz_m": [
+        0.6200000047683716,
+        0.5774999856948853,
+        0.6349999904632568
+      ],
+      "glb": "04_crt_television.glb",
+      "materials": [
+        "#11191b",
+        "#171918",
+        "#262827",
+        "#454846",
+        "#bbb8aa",
+        "glass"
+      ],
+      "mesh_objects": 6,
+      "meshes_with_uv": 0,
+      "normals": {
+        "corner_normal_count": 504,
+        "finite_unit_vectors": true
+      },
+      "pbr": [
+        {
+          "metallic": 0.0,
+          "name": "#262827",
+          "roughness": 0.33000001311302185
+        },
+        {
+          "metallic": 0.05000000074505806,
+          "name": "#11191b",
+          "roughness": 0.18000000715255737
+        },
+        {
+          "metallic": 0.0,
+          "name": "glass",
+          "roughness": 0.11999999731779099
+        },
+        {
+          "metallic": 0.0,
+          "name": "#454846",
+          "roughness": 0.44999998807907104
+        },
+        {
+          "metallic": 0.30000001192092896,
+          "name": "#bbb8aa",
+          "roughness": 0.5
+        },
+        {
+          "metallic": 0.0,
+          "name": "#171918",
+          "roughness": 0.4000000059604645
+        }
+      ],
+      "topology": [
+        {
+          "edges_after_weld": 90,
+          "name": "cabinet",
+          "non_manifold_edges_after_weld": 0,
+          "polygons": 60,
+          "raw_edges": 138,
+          "vertices_after_weld": 32
+        },
+        {
+          "edges_after_weld": 18,
+          "name": "screen",
+          "non_manifold_edges_after_weld": 0,
+          "polygons": 12,
+          "raw_edges": 30,
+          "vertices_after_weld": 8
+        },
+        {
+          "edges_after_weld": 18,
+          "name": "screen_glass",
+          "non_manifold_edges_after_weld": 0,
+          "polygons": 12,
+          "raw_edges": 30,
+          "vertices_after_weld": 8
+        },
+        {
+          "edges_after_weld": 18,
+          "name": "controls",
+          "non_manifold_edges_after_weld": 0,
+          "polygons": 12,
+          "raw_edges": 30,
+          "vertices_after_weld": 8
+        },
+        {
+          "edges_after_weld": 90,
+          "name": "button",
+          "non_manifold_edges_after_weld": 0,
+          "polygons": 60,
+          "raw_edges": 138,
+          "vertices_after_weld": 32
+        },
+        {
+          "edges_after_weld": 18,
+          "name": "foot",
+          "non_manifold_edges_after_weld": 0,
+          "polygons": 12,
+          "raw_edges": 30,
+          "vertices_after_weld": 8
+        }
+      ]
+    },
+    {
+      "blend": "05_kupe_1800x2400x600.blend",
+      "dimensions_xyz_m": [
+        1.7999999523162842,
+        0.6000000238418579,
+        2.4000000953674316
+      ],
+      "glb": "05_kupe_1800x2400x600.glb",
+      "materials": [
+        "#7c7d7d",
+        "#b7a58c",
+        "#b7a58c.001",
+        "#c8c0b0",
+        "#c8c0b0.001",
+        "#c8c0b0.002",
+        "#c8c0b0.003",
+        "#c8c0b0.004",
+        "#c8c0b0.005",
+        "#c8c0b0.006",
+        "#d7d0c1",
+        "#d7d0c1.001",
+        "#d7d0c1.002",
+        "#d7d0c1.003",
+        "#d7d0c1.004",
+        "#d7d0c1.005",
+        "#ddd8ca",
+        "#ddd8ca.001",
+        "#ddd8ca.002"
+      ],
+      "mesh_objects": 19,
+      "meshes_with_uv": 0,
+      "normals": {
+        "corner_normal_count": 972,
+        "finite_unit_vectors": true
+      },
+      "pbr": [
+        {
+          "metallic": 0.0,
+          "name": "#ddd8ca",
+          "roughness": 0.7799999713897705
+        },
+        {
+          "metallic": 0.0,
+          "name": "#d7d0c1",
+          "roughness": 0.7200000286102295
+        },
+        {
+          "metallic": 0.0,
+          "name": "#d7d0c1.001",
+          "roughness": 0.7200000286102295
+        },
+        {
+          "metallic": 0.0,
+          "name": "#d7d0c1.002",
+          "roughness": 0.7200000286102295
+        },
+        {
+          "metallic": 0.0,
+          "name": "#d7d0c1.003",
+          "roughness": 0.7200000286102295
+        },
+        {
+          "metallic": 0.0,
+          "name": "#b7a58c",
+          "roughness": 0.4000000059604645
+        },
+        {
+          "metallic": 0.0,
+          "name": "#b7a58c.001",
+          "roughness": 0.4000000059604645
+        },
+        {
+          "metallic": 0.0,
+          "name": "#c8c0b0",
+          "roughness": 0.699999988079071
+        },
+        {
+          "metallic": 0.0,
+          "name": "#c8c0b0.001",
+          "roughness": 0.699999988079071
+        },
+        {
+          "metallic": 0.0,
+          "name": "#c8c0b0.002",
+          "roughness": 0.699999988079071
+        },
+        {
+          "metallic": 0.800000011920929,
+          "name": "#7c7d7d",
+          "roughness": 0.2800000011920929
+        },
+        {
+          "metallic": 0.0,
+          "name": "#d7d0c1.004",
+          "roughness": 0.7200000286102295
+        },
+        {
+          "metallic": 0.0,
+          "name": "#d7d0c1.005",
+          "roughness": 0.7200000286102295
+        },
+        {
+          "metallic": 0.0,
+          "name": "#ddd8ca.001",
+          "roughness": 0.7799999713897705
+        },
+        {
+          "metallic": 0.0,
+          "name": "#ddd8ca.002",
+          "roughness": 0.7799999713897705
+        },
+        {
+          "metallic": 0.0,
+          "name": "#c8c0b0.003",
+          "roughness": 0.699999988079071
+        },
+        {
+          "metallic": 0.0,
+          "name": "#c8c0b0.004",
+          "roughness": 0.699999988079071
+        },
+        {
+          "metallic": 0.0,
+          "name": "#c8c0b0.005",
+          "roughness": 0.699999988079071
+        },
+        {
+          "metallic": 0.0,
+          "name": "#c8c0b0.006",
+          "roughness": 0.699999988079071
+        }
+      ],
+      "topology": [
+        {
+          "edges_after_weld": 18,
+          "name": "back",
+          "non_manifold_edges_after_weld": 0,
+          "polygons": 12,
+          "raw_edges": 30,
+          "vertices_after_weld": 8
+        },
+        {
+          "edges_after_weld": 18,
+          "name": "left_side",
+          "non_manifold_edges_after_weld": 0,
+          "polygons": 12,
+          "raw_edges": 30,
+          "vertices_after_weld": 8
+        },
+        {
+          "edges_after_weld": 18,
+          "name": "right_side",
+          "non_manifold_edges_after_weld": 0,
+          "polygons": 12,
+          "raw_edges": 30,
+          "vertices_after_weld": 8
+        },
+        {
+          "edges_after_weld": 18,
+          "name": "top",
+          "non_manifold_edges_after_weld": 0,
+          "polygons": 12,
+          "raw_edges": 30,
+          "vertices_after_weld": 8
+        },
+        {
+          "edges_after_weld": 18,
+          "name": "bottom",
+          "non_manifold_edges_after_weld": 0,
+          "polygons": 12,
+          "raw_edges": 30,
+          "vertices_after_weld": 8
+        },
+        {
+          "edges_after_weld": 18,
+          "name": "left_door",
+          "non_manifold_edges_after_weld": 0,
+          "polygons": 12,
+          "raw_edges": 30,
+          "vertices_after_weld": 8
+        },
+        {
+          "edges_after_weld": 18,
+          "name": "right_door",
+          "non_manifold_edges_after_weld": 0,
+          "polygons": 12,
+          "raw_edges": 30,
+          "vertices_after_weld": 8
+        },
+        {
+          "edges_after_weld": 18,
+          "name": "divider",
+          "non_manifold_edges_after_weld": 0,
+          "polygons": 12,
+          "raw_edges": 30,
+          "vertices_after_weld": 8
+        },
+        {
+          "edges_after_weld": 18,
+          "name": "upper_shelf",
+          "non_manifold_edges_after_weld": 0,
+          "polygons": 12,
+          "raw_edges": 30,
+          "vertices_after_weld": 8
+        },
+        {
+          "edges_after_weld": 18,
+          "name": "lower_shelf",
+          "non_manifold_edges_after_weld": 0,
+          "polygons": 12,
+          "raw_edges": 30,
+          "vertices_after_weld": 8
+        },
+        {
+          "edges_after_weld": 90,
+          "name": "rail",
+          "non_manifold_edges_after_weld": 0,
+          "polygons": 60,
+          "raw_edges": 138,
+          "vertices_after_weld": 32
+        },
+        {
+          "edges_after_weld": 18,
+          "name": "plinth_front",
+          "non_manifold_edges_after_weld": 0,
+          "polygons": 12,
+          "raw_edges": 30,
+          "vertices_after_weld": 8
+        },
+        {
+          "edges_after_weld": 18,
+          "name": "plinth_back",
+          "non_manifold_edges_after_weld": 0,
+          "polygons": 12,
+          "raw_edges": 30,
+          "vertices_after_weld": 8
+        },
+        {
+          "edges_after_weld": 18,
+          "name": "drawer_floor_a",
+          "non_manifold_edges_after_weld": 0,
+          "polygons": 12,
+          "raw_edges": 30,
+          "vertices_after_weld": 8
+        },
+        {
+          "edges_after_weld": 18,
+          "name": "drawer_floor_b",
+          "non_manifold_edges_after_weld": 0,
+          "polygons": 12,
+          "raw_edges": 30,
+          "vertices_after_weld": 8
+        },
+        {
+          "edges_after_weld": 36,
+          "name": "drawer_walls_a",
+          "non_manifold_edges_after_weld": 0,
+          "polygons": 24,
+          "raw_edges": 60,
+          "vertices_after_weld": 16
+        },
+        {
+          "edges_after_weld": 36,
+          "name": "drawer_walls_b",
+          "non_manifold_edges_after_weld": 0,
+          "polygons": 24,
+          "raw_edges": 60,
+          "vertices_after_weld": 16
+        },
+        {
+          "edges_after_weld": 36,
+          "name": "drawer_ends_a",
+          "non_manifold_edges_after_weld": 0,
+          "polygons": 24,
+          "raw_edges": 60,
+          "vertices_after_weld": 16
+        },
+        {
+          "edges_after_weld": 36,
+          "name": "drawer_ends_b",
+          "non_manifold_edges_after_weld": 0,
+          "polygons": 24,
+          "raw_edges": 60,
+          "vertices_after_weld": 16
+        }
+      ]
+    }
+  ]
+}

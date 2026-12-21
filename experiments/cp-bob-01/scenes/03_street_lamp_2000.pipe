@@ -1,0 +1,9 @@
+# Period-neutral late-1990s/early-2000s street light, no LED fixture.
+pole = cyl(0.075,7.0,z0=0,segs=24) | mat("#4c514f",metallic=0.72,roughness=0.38)
+base = cyl(0.24,0.36,z0=0,segs=24) | mat("#303432",metallic=0.55,roughness=0.55)
+arm = tube([(0,0,6.55),(0.35,0,6.82),(0.85,0,6.92),(1.25,0,6.80)],r=0.055) | mat("#4c514f",metallic=0.72,roughness=0.38)
+head = box(0.75,0.34,0.18,at=(1.28,0,6.68)) | mat("#b8b6aa",roughness=0.42)
+lamp = box(0.56,0.24,0.035,at=(1.28,0,6.57)) | mat("#f2e9cc",emission=0.8,roughness=0.28)
+camera((7,-9,6),(0,0,3.2),fov=36)
+light("area",at=(-4,-4,9),look=(0,0,3),power=800,size=4)
+render(size=(640,360),spp=8)
