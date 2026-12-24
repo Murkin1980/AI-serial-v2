@@ -17,7 +17,7 @@
 
 - Live access/authentication at `ai.salamat-mebel.kz` or `studio.salamat-mebel.kz`.
 - Blender Director, ComfyUI, Bob, Physika/Jolt, Character Face and Wan VACE execution.
-- HyperFrames and Pimenov Music Video Studio were not integrated.
+- HyperFrames was checked against its official repository: Apache-2.0 and local HTML/CSS/JS → deterministic MP4 via FFmpeg; it was not integrated because the current FFmpeg animatic script already satisfies this pilot without a new dependency. Pimenov Music Video Studio could not be inspected: `pmenov.ai` returned `ERR_HTTP2_PROTOCOL_ERROR` in the available browser, so its journal/take workflow remains NOT_CHECKED.
 - Independent recovery by a separate session was not performed; this package includes a locator below.
 
 ## Locator prompt for independent recovery
