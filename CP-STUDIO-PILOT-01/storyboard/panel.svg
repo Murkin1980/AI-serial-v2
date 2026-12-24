@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#11151c"/>
+  <rect x="42" y="42" width="1196" height="636" rx="12" fill="#1c2530" stroke="#7e9ab1" stroke-width="3"/>
+  <rect x="74" y="74" width="760" height="510" fill="#263746" stroke="#d1e2ef" stroke-width="2"/>
+  <rect x="102" y="102" width="704" height="454" fill="#344b5b"/>
+  <circle cx="455" cy="300" r="88" fill="#b6c0c8"/>
+  <path d="M350 540 Q455 390 560 540" fill="#34424c" stroke="#b6c0c8" stroke-width="5"/>
+  <rect x="600" y="420" width="118" height="64" rx="8" fill="#11151c" stroke="#98d1ff" stroke-width="4"/>
+  <path d="M625 432 L692 432 M625 450 L692 450" stroke="#98d1ff" stroke-width="4"/>
+  <text x="870" y="150" fill="#dcecf7" font-family="Arial, sans-serif" font-size="32" font-weight="700">E01-S006</text>
+  <text x="870" y="200" fill="#98d1ff" font-family="Arial, sans-serif" font-size="25">SHOT_PLACEHOLDER</text>
+  <text x="870" y="270" fill="#dcecf7" font-family="Arial, sans-serif" font-size="22">АРМАН ПРОСЫПАЕТСЯ</text>
+  <text x="870" y="330" fill="#aebdca" font-family="Arial, sans-serif" font-size="20">Алматы · 08:09</text>
+  <text x="870" y="400" fill="#aebdca" font-family="Arial, sans-serif" font-size="20">Storyboard animatic</text>
+  <text x="870" y="470" fill="#aebdca" font-family="Arial, sans-serif" font-size="18">Approved canon: unchanged</text>
+  <text x="870" y="530" fill="#98d1ff" font-family="Arial, sans-serif" font-size="18">AI SERIAL STUDIO</text>
+</svg>
