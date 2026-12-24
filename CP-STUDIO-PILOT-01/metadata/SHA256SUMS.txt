@@ -1,0 +1,3 @@
+522a886583628d9bc8684d9f9822b8ff7c07f99a0e224f9054caec5e1bc2a8be  storyboard/shot-manifest.json
+a46988e729c51424a3276a65dd4aa03e2aa5672c6568f81959bf02dd513cc19b  director-log/E01-S006-director-log.md
+ae11ca46188c9c479214bf5ce8e03db0f53c6a45ae07b956aecbe8a240f5189c  artifacts/E01-S006-storyboard-animatic.mp4
