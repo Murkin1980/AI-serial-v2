@@ -1,0 +1,10 @@
+{
+  "actual_cost_usd": 0,
+  "render_environment": "local ffmpeg",
+  "production_time_seconds": null,
+  "manual_operations": 4,
+  "reused_components": ["AI Serial Studio source structure", "canonical E01 scene map", "teaser scene sheets", "approved Arman character source", "repository-native production framework"],
+  "new_components": ["pilot storyboard manifest", "director log", "deterministic animatic build script", "verify script"],
+  "known_blockers": ["no full animation render", "no live protected-domain check in this execution", "independent recovery session not performed"],
+  "measurement_note": "production_time_seconds is intentionally null because wall-clock timing of the complete Work session is not a reliable reproducible metric. Build time is recorded by verify.sh."
+}
