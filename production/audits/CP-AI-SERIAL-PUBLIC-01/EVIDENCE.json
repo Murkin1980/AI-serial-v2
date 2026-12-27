@@ -1,0 +1,96 @@
+{
+  "checkpoint": "CP-AI-SERIAL-PUBLIC-01",
+  "decision": "BLOCKED",
+  "scope": {
+    "reachable_commits": 257,
+    "unique_trees": 252,
+    "unique_blobs": 524,
+    "history_method": "GitHub API reconstructed Git history; synthetic commit IDs",
+    "unreachable_objects": "not checked"
+  },
+  "tools": {
+    "gitleaks": "8.30.1",
+    "trufflehog": "3.101.0",
+    "verification": "offline, no credential validation",
+    "archive_depth": 5
+  },
+  "findings": {
+    "gitleaks_unique_blob_matches": 2,
+    "trufflehog_unique_blob_matches": 1,
+    "classification": "Access audience IDs and external Git commit SHA; no confirmed live credential",
+    "personal_email_patterns": 2,
+    "rights": "UNKNOWN_NO_REUSE present",
+    "archive_complete": 8,
+    "archive_incomplete": 4
+  },
+  "archives": [
+    {
+      "sha": "0018671487f015d83626c9ecf96330e769c00eaa",
+      "status": "complete",
+      "entries": 28
+    },
+    {
+      "sha": "1cc543cf619edb71a2d53ede749ff537b7847e46",
+      "status": "complete",
+      "entries": 19
+    },
+    {
+      "sha": "2588dbcbf1a4550e168f3856122614189c6fc168",
+      "status": "complete",
+      "entries": 11
+    },
+    {
+      "sha": "5291751b3cca45470adac21f38a436f9297c3f68",
+      "status": "invalid_missing_central_directory",
+      "recovered_entries": 7
+    },
+    {
+      "sha": "567c0b9403a5bd8d7037783ab424af304da66aac",
+      "status": "complete",
+      "entries": 18
+    },
+    {
+      "sha": "5d866cf1d057a299897b7f254f78102881ed616e",
+      "status": "complete",
+      "entries": 5
+    },
+    {
+      "sha": "71385e42888b64492cd305db17259cadbdab0ab3",
+      "status": "complete",
+      "entries": 55
+    },
+    {
+      "sha": "8e8cb76602f7ef72f55f683b89d892c062c7ec9f",
+      "status": "invalid_missing_central_directory",
+      "recovered_entries": 5
+    },
+    {
+      "sha": "9a9555e91dce3be7a09111713f5afa466e97fed8",
+      "status": "complete",
+      "entries": 18
+    },
+    {
+      "sha": "aa10bc9ad4e265af90f2f248d66a6923395c0aeb",
+      "status": "invalid_missing_central_directory",
+      "recovered_entries": 7
+    },
+    {
+      "sha": "be30daeac54c17dc1dd66891b35cd13297843832",
+      "status": "complete",
+      "entries": 29
+    },
+    {
+      "sha": "ec209b9329caaf3b1df97f4900cfa1435357c8d5",
+      "status": "invalid_missing_central_directory",
+      "recovered_entries": 20
+    }
+  ],
+  "production": {
+    "access_google": true,
+    "unauthenticated_http_status": 302,
+    "worker_dev_enabled": false,
+    "previews_enabled": false,
+    "deployed_source_verified": false
+  },
+  "visibility": "private; unchanged"
+}
