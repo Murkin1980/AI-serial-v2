@@ -1,0 +1,2 @@
+error: native link failed for bloodshot.bridge_probe.main -> /workspace/scratch/24ff9f4b0583/bloodshot-upstream/target/.compile.BMSrxK/bridge_probe
+native compile: could not start clang

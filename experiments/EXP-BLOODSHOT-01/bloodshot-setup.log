@@ -1,0 +1,22 @@
+Downloading blood-0.0.23-linux-x86_64.tar.gz from anomalyco/blood (v0.0.23)...
+Downloading pinned pkg/ snapshot (f3fc22cb0) from anomalyco/blood...
+Blood 0.0.23-f3fc22cb0 ready (linux-x86_64).
+bloodshot setup: NOT ready — missing 17 required Linux build dependencies:
+  - clang (install Clang with C23 #embed or set BLOOD_CC)
+  - libavcodec (libavcodec/avcodec.h)
+  - libavformat (libavformat/avformat.h)
+  - libavutil (libavutil/mem.h)
+  - libswscale (libswscale/swscale.h)
+  - libpng (png.h)
+  - cairo (cairo/cairo.h)
+  - freetype2 (ft2build.h)
+  - fontconfig (fontconfig/fontconfig.h)
+  - harfbuzz (hb-ft.h)
+  - fribidi (fribidi/fribidi.h)
+  - libexif (libexif/exif-data.h)
+  - glu (GL/glu.h)
+  - icu-uc (unicode/utf8.h)
+  - wgpu-native header (webgpu/webgpu.h)
+  - wgpu-native header (webgpu/wgpu.h)
+  - wgpu-native library (libwgpu_native.a or libwgpu_native.so in WGPU_HOME/lib or /usr/local/lib)
+See docs/setup.md#linux-headless for install instructions.

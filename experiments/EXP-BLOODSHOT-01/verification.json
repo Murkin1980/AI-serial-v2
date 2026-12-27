@@ -1,0 +1,42 @@
+[
+  {
+    "left": "frame_00.png",
+    "right": "frame_00.png",
+    "equal_pixels": true,
+    "mean_absolute_rgb": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "left": "frame_01.png",
+    "right": "frame_01.png",
+    "equal_pixels": true,
+    "mean_absolute_rgb": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "left": "frame_02.png",
+    "right": "frame_02.png",
+    "equal_pixels": true,
+    "mean_absolute_rgb": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "left": "frame_01.png",
+    "right": "frame_01_repeat.png",
+    "equal_pixels": true,
+    "mean_absolute_rgb": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  }
+]
